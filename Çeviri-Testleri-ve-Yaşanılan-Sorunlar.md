@@ -1,13 +1,12 @@
 ## Beklenmeyen Hatalar
 ### Kamerayla Çekim Yaparken Donma Sorunu
 * Çeviriyi ne kadar test etsem de bazı Materyaller yanlış aktardığım için kamerayla çekim yaptığınız sırada oyununuz donabilir ve bu beklenmeyen bir hatadır, bu sorunla karşılaştığınız yerleri bildirirseniz düzelteceğim. Eğer sorun yaşanmaya devam ediyorsa bu materyali devre dışı bırakacağım
-* **Infinite Loop sorunu:** Örneğin TF2'de scout.cfg dosyasına "exec scout" komutunu eklerseniz buna benzer bir çökme hatasıyla karşılaşacaksınız. Aynı sorun bahsettiğim Material replacement için yaşanıyor
+* **Infinite Loop sorunu:** Örneğin TF2'de scout.cfg dosyasına "exec scout" komutunu eklerseniz buna benzer bir çökme hatasıyla karşılaşacaksınız
 
 ## Bilinen Sorunlar
 ### Bazı Türkçe dokular İngilizce görünebilir
 * Oyundayken Ana Menüye dönerseniz Türkçe dokular İngilizce görünebilir
-* **Örnek Hatalar:** Ana Ekranda: PRESS ANY BUTTON, Girişte: Powered by Unreal Engine, Dead Bird'de Filming in Progress, Kuşlar Giremez posterleri, Etap 5
-
+* **Örnek Hatalar:** Ana Ekranda: PRESS ANY BUTTON, Girişte: Powered by Unreal Engine, Dead Bird'de Filming in Progress, posterler, Stage 5, Studio yazısı, Mafya Şehrindeki bazı posterler
 
 ### Bazı Türkçe harfler küçük görünebilir
 Nerede Karşılaşıldı?: Kalıntılar, Edinilen Eşyalar, Bölüm Yükleme Ekranındaki Başlıklarda, Metro Yiyecek Başlıklarında
@@ -15,6 +14,7 @@ Nerede Karşılaşıldı?: Kalıntılar, Edinilen Eşyalar, Bölüm Yükleme Ekr
 * **Örnek Hatalar:** (KOşU YUMAğI, MAFYA şEHRiNE HOşGELDiN...) Bu sorunu tüm harfleri büyük yazarak düzeltmeye çalıştım
 
 ## Diğer
+
 ### Eski TRK sürümünün yaşattığı sorunlar
 Oyun eskiden TRK formatını desteklemediğinden şunları göstermiyordu:
 * Alpine Skyline'ın bazı metinlerini tanımıyordu
