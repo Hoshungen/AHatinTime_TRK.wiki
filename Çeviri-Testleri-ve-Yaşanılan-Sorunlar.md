@@ -5,7 +5,7 @@
 
 ## Bilinen Sorunlar
 ### Bazı Türkçe dokular İngilizce görünebilir
-* Oyundayken Ana Menüye dönerseniz dokular İngilizceye dönüşebilir
+* Oyundayken Ana Menüye dönerseniz Türkçe dokular İngilizce görünebilir
 * **Örnek Hatalar:** Ana Ekranda: PRESS ANY BUTTON, Girişte: Powered by Unreal Engine, Dead Bird'de Filming in Progress, Kuşlar Giremez posterleri, Etap 5
 
 
