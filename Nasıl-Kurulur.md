@@ -16,6 +16,7 @@ Bu işlemi kolaylaştırmak için seçmeniz gereken butonları Türkçeye çevir
 - **BANA TIKLA** yazan yerlere tıkla
 - **Dil Ayarını Buradan Değiştiriyorsunuz** yazısına tıkla
 - En altta **Türkçe** seçeneğini bul ve ona tıkla
+- Bundan başka işlem yapmana gerek yok
 
 ### Mods Klasörü Yok Mu?
 * **HatinTime\HatinTimeGame** dizinine gel
