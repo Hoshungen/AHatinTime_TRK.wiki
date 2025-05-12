@@ -6,11 +6,11 @@ Yazılar kare veya soru işaretli görünebilir, oyununuz bir süre sonra çöke
 
 * Modu oyun kapalıyken yükle
 * Oyun açıkken yüklediysen oyunu kapatıp yeniden aç
-* Çeviri modunun güncel sürümünü kullan, eski sürümlerini kullanma. [Kullandığın sürümü kontrol et](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur%3F#i̇ndirdiğiniz-sürümü-kontrol-etme)
-* Eski sürümü kullanıyorsan [çevirinin güncel sürümünü yükle](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur%3F)
+* Çeviri modunun güncel sürümünü kullan, eski sürümlerini kullanma. [Kullandığın sürümü kontrol et](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#i̇ndirdiğiniz-sürümü-kontrol-etme)
+* Eski sürümü kullanıyorsan [çevirinin güncel sürümünü yükle](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur)
 
 ### 2) Türkçe Çevirinin Eski Sürümünü Kullanıyorsun
-* [Çevirinin güncel sürümünü yükle](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur%3F)
+* [Çevirinin güncel sürümünü yükle](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur)
 * Çeviri modunun eski sürümleri, oyunun yeni sürümüyle Cooked edilmediği çalışmaz. Güncel sürümü yükleyin
 
 ### 3) Oyunun Eski Sürümünü Kullanıyorsun
