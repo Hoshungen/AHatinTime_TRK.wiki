@@ -15,7 +15,8 @@ Yazılar kare veya soru işaretli görünebilir, oyununuz bir süre sonra çöke
 
 ### 3) Oyunun Eski Sürümünü Kullanıyorsun
 Nyakuza Metro ve öncesi sürümlerde bu sorunla karşılaşılmıştı
-* Modun Cooked edildiği sürüm ile ilgili. Oyunun eski sürümleri güncel Cooked edilmiş modlarla sorun yaşadığı için göstermez. Build sürümünü değiştirmeniz veya oyununuzun sürümüne uygun AHIT Modding Tools ile Cook etmeniz gerekiyor
+* Modun Cooked edildiği Build ile ilgili.
+* Oyunun eski sürümleri güncel Cooked edilmiş modlarla sorun yaşadığı için göstermez. Build sürümünü değiştirmeniz veya oyununuzun sürümüne uygun AHIT Modding Tools ile Cook etmeniz gerekiyor
 
 ### 4) Mods Klasörüne Kurmadınız
 Localization dizinine kurduysanız bu sorunu yaşamanız olasıdır. Oyun Türkçe Harfleri desteklemediği için modlama ile Türkçe font eklenmiştir bu yüzden mod ile birlikte kurulmalıdır
