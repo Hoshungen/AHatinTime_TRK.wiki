@@ -9,6 +9,8 @@ GOG gibi Steam dışı bir yerden indirdiysen yap
 - TurkceCeviri klasörünü "**HatinTime\HatinTimeGame\Mods**" dizinine yerleştir
 - *ADIM 2* ye geç
 
+## Ek
+
 ### ADIM 2
 - **BANA TIKLA** yazan yerlere tıkla
 - **Dil Ayarını Buradan Değiştiriyorsunuz** yazısına tıkla
@@ -19,3 +21,7 @@ GOG gibi Steam dışı bir yerden indirdiysen yap
 * Yeni Klasör oluştur
 * Yeni oluşturduğun klasöre **Mods** adını ver
 * ZIP içindeki **TurkceCeviri** klasörünü **Mods** dizinine yerleştir
+
+### Diğer
+* İndirdiğin sürüme bakmak için **modinfo.ini** dosyasındaki, **version=** kısmına bakabilirsin. Çevirinin yeni sürümleri oyunun eski sürümlerinde de çalışır
+* [Releases](https://github.com/Hoshungen/AHatinTime_TUR/releases) bölümünden indireceğin dosyaya bakabilirsin
