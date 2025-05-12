@@ -27,9 +27,8 @@ Oyun eskiden TRK formatını desteklemediğinden şunları göstermiyordu:
 Ancak oyun şimdi bu formatı destekliyor
 
 ### "Nyakuza Metro'nun Son Bölümünde Hasar Alırsanız Oyununuz Çöküyor"
-Kullanıcının biri bu sorunu yaşadığından söz etmiş ancak yazının çıktığı dönemde yaptığım çeviri testlerinde^ bu hatayla karşılaşmadım, üstüne üstlük çökme yaratacak bir modlama (Doku çevirisi vb.) yoktu. Bilginize.
+Kullanıcının biri bu sorunu yaşadığından söz etmiş ancak yazının çıktığı dönemde yaptığım çeviri testlerinde bu hatayla karşılaşmadım, üstüne üstlük çökme yaratacak bir modlama (Doku çevirisi vb.) yoktu. Bilginize.
 
-^
 * Çevirinin güncel ve eski sürümleriyle test ettim
 * Hata bulmak için Nyakuza Metro bölümünü baştan aşağı oynadım
 * Son Bölümü defalarca bitirdim
