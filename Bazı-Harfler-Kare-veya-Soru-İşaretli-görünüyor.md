@@ -6,19 +6,19 @@ Yazılar kare veya soru işaretli görünebilir, oyununuz bir süre sonra çöke
 
 * Modu oyun kapalıyken yükle
 * Oyun açıkken yüklediysen oyunu kapatıp yeniden aç
-* Çeviri modunun güncel sürümünü kullan, eski sürümlerini kullanma. [Kullandığın sürümü kontrol et](https://github.com/Hoshungen/AHatinTime_TUR/wiki/Nasıl-Kurulur%3F#i̇ndirdiğiniz-sürümü-kontrol-etme)
-* Eski sürümü kullanıyorsan [çevirinin güncel sürümünü yükle](https://github.com/Hoshungen/AHatinTime_TUR/wiki/Nasıl-Kurulur%3F)
+* Çeviri modunun güncel sürümünü kullan, eski sürümlerini kullanma. [Kullandığın sürümü kontrol et](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur%3F#i̇ndirdiğiniz-sürümü-kontrol-etme)
+* Eski sürümü kullanıyorsan [çevirinin güncel sürümünü yükle](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur%3F)
 
 ### 2) Türkçe Çevirinin Eski Sürümünü Kullanıyorsun
-* [Çevirinin güncel sürümünü yükle](https://github.com/Hoshungen/AHatinTime_TUR/wiki/Nasıl-Kurulur%3F)
+* [Çevirinin güncel sürümünü yükle](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur%3F)
 * Çeviri modunun eski sürümleri, oyunun yeni sürümüyle Cooked edilmediği çalışmaz. Güncel sürümü yükleyin
 
 ### 3) Oyunun Eski Sürümünü Kullanıyorsun
 Nyakuza Metro ve öncesi sürümlerde bu sorunla karşılaşılmıştı
-* Modun Cooked edildiği sürüm ile ilgili. Oyunun eski sürümleri güncel Cooked edilmiş modlarla sorun yaşadığı için göstermez. Build sürümünü değiştirmeniz gerekiyor
+* Modun Cooked edildiği sürüm ile ilgili. Oyunun eski sürümleri güncel Cooked edilmiş modlarla sorun yaşadığı için göstermez. Build sürümünü değiştirmeniz veya oyununuzun sürümüne uygun AHIT Modding Tools ile Cook etmeniz gerekiyor
 
 ### 4) Mods Klasörüne Kurmadınız
-Localization dizinine kurduysanız bu sorunu yaşamanız olasıdır. Oyun Türkçe Harfleri desteklemediği için modlama ile Türkçe font eklenmiştir bu yüzden mod ile yükleyin
+Localization dizinine kurduysanız bu sorunu yaşamanız olasıdır. Oyun Türkçe Harfleri desteklemediği için modlama ile Türkçe font eklenmiştir bu yüzden mod ile birlikte kurulmalıdır
 
 ### ?) Diğer
 Karşılaştığınız sorun üstteki başlıklarda bulunmuyorsa [Hatalar](https://steamcommunity.com/workshop/filedetails/discussion/2066537900/4698886342113099111/) kısmından yaşadığınız sorununuzu bize iletebilirsiniz
