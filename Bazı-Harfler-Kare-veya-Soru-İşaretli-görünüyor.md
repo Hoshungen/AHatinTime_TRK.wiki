@@ -7,9 +7,10 @@ Yazılar kare veya soru işaretli görünebilir, oyununuz bir süre sonra çöke
 * Modu oyun kapalıyken yükle
 * Oyun açıkken yüklediysen oyunu kapatıp yeniden aç
 * Çeviri modunun güncel sürümünü kullan, eski sürümlerini kullanma. [Kullandığın sürümü kontrol et](https://github.com/Hoshungen/AHatinTime_TUR/wiki/Nasıl-Kurulur%3F#i̇ndirdiğiniz-sürümü-kontrol-etme)
+* Eski sürümü kullanıyorsan [çevirinin en güncel sürümünü yükle](https://github.com/Hoshungen/AHatinTime_TUR/wiki/Nasıl-Kurulur%3F)
 
 ### 2) Türkçe Çevirinin Eski Sürümünü Kullanıyorsun
-* Çevirinin son sürümünü yüklersen düzelecektir
+* [Çevirinin güncel sürümünü yükle](https://github.com/Hoshungen/AHatinTime_TUR/wiki/Nasıl-Kurulur%3F)
 * Oyun TRK formatını önceden desteklenmiyordu ancak oyun artık bu format ile sorunsuz çalışıyor
 
 ### 3) Oyunun Eski Sürümünü Kullanıyorsun
