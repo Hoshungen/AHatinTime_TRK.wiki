@@ -20,4 +20,4 @@ Nyakuza Metro ve öncesi sürümlerde bu sorunla karşılaşılmıştı
 Localization dizinine kurduysanız bu sorunu yaşamanız olasıdır. Oyun Türkçe Fontu desteklemediği için modlama ile Asset Replacement eklenmiştir
 
 ### ?) Diğer
-Karşılaştığınız sorun üstteki başlıklarla eşleşmiyorsa [Hatalar](https://steamcommunity.com/workshop/filedetails/discussion/2066537900/4698886342113099111/) kısmından yaşadığınız sorununuzu bize bildirebilirsiniz
+Karşılaştığınız sorun üstteki başlıklarla eşleşmiyorsa [Hatalar](https://steamcommunity.com/workshop/filedetails/discussion/2066537900/4698886342113099111/) kısmından yaşadığınız sorununuzu bize iletebilirsiniz
