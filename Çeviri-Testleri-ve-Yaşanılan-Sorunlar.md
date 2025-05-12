@@ -5,20 +5,23 @@
 ## Bilinen Sorunlar
 ### Bazı Türkçe dokular İngilizce görünebilir
 * Oyundayken Ana Menüye dönerseniz dokular İngilizceye dönüşebilir
+* **Örnek Hatalar:** Ana Ekranda: PRESS ANY BUTTON, Girişte: Powered by Unreal Engine, Dead Bird'de Filming in Progress, Kuşlar Giremez posterleri, Etap 5
 
 
 ### Bazı Türkçe harfler küçük görünebilir
-* (KOşU YUMAğI, MAFYA şEHRiNE HOşGELDiN). Bu sorunu tüm harfleri büyük yazarak düzeltmeye çalıştım
-* Kalıntılar, Eşyalar, Bölüm Yüklenirkenki Başlıklar
+Nerede Karşılaşıldı?: Kalıntılar, Edinilen Eşyalar, Bölüm Yükleme Ekranındaki Başlıklarda, Metro Yiyecek Başlıklarında
+* Bu hatayla karşılaşmanız pek olası değildir ancak düzeltilmeyen yerlerde bu hatayla karşılaşabilirsiniz
+* **Örnek Hatalar:** (KOşU YUMAğI, MAFYA şEHRiNE HOşGELDiN...) Bu sorunu tüm harfleri büyük yazarak düzeltmeye çalıştım
 
 ## Diğer
 ### Eski TRK sürümünün yaşattığı sorunlar
 Oyun eskiden TRK formatını desteklemediğinden şunları göstermiyordu:
-* Alpin Manzarasının bazı metinlerinini tanımıyordu
-* contract_deathwish'in tüm metinlerini tanımıyordu
-* Modların açıklamaları görünmüyordu
-* Vanessa's Curse'nin başlıkları görünmüyordu
-* Günlük (Hat_Diary) görünmüyordu
+* Alpine Skyline'ın bazı metinlerinini tanımıyordu
+* **contract_deathwish**'in tüm metinlerini tanımıyordu
+* **Modların açıklamaları** görünmüyordu
+* **Vanessa's Curse**'nin başlıkları görünmüyordu
+* Günlük (**Hat_Diary**) görünmüyordu
+* Bazı Collectibles'lar ve Bazı metinler
 
 Ancak oyun şimdi bu formatı destekliyor
 
