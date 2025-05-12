@@ -14,8 +14,8 @@
 ## Diğer
 ### Eski TRK sürümünün yaşattığı sorunlar
 Oyun eskiden TRK formatını desteklemediğinden şunları göstermiyordu:
-* Alpin Manzarasının bazı metinlerini tanımıyordu
-* contract_deathwish'in tüm metinleri tanımıyordu
+* Alpin Manzarasının bazı metinlerinini tanımıyordu
+* contract_deathwish'in tüm metinlerini tanımıyordu
 * Modların açıklamaları görünmüyordu
 * Vanessa's Curse'nin başlıkları görünmüyordu
 * Günlük (Hat_Diary) görünmüyordu
