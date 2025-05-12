@@ -1,1 +1,1 @@
-test
+[Bazı Harfler Kare veya Soru İşaretli Görünüyor](https://github.com/Hoshungen/AHatinTime_TUR/wiki/Bazı-Harfler-Kare-veya-Soru-İşaretli-görünüyor)
