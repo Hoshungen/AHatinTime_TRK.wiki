@@ -1,5 +1,5 @@
 ## Steam Atölyesi
-- [Steam Atölyesinden abone ol tuşuna bas](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
+- [Steam Atölyesinden **Abone Ol** tuşuna bas](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
 - *ADIM 2* ye geç
 
 
