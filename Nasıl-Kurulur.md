@@ -3,7 +3,7 @@
 - *ADIM 2* ye geç
 
 
-## .ZIP Sürümü
+## ZIP Sürümü
 GOG gibi Steam dışı bir yerden indirdiysen uygula
 - [ZIP dosyasını indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip) ve dosyayı aç
 - TurkceCeviri klasörünü **HatinTime\HatinTimeGame\Mods** dizinine yerleştir
