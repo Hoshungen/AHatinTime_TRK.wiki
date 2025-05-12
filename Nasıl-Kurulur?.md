@@ -5,7 +5,7 @@
 
 ## .ZIP Sürümü
 GOG gibi Steam dışı bir yerden indirdiysen uygula
-- [ZIP dosyasını indir](https://github.com/Hoshungen/AHatinTime_TUR/releases/latest/download/AHatinTimeTurkce.zip) ve dosyayı aç
+- [ZIP dosyasını indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip) ve dosyayı aç
 - TurkceCeviri klasörünü "**HatinTime\HatinTimeGame\Mods**" dizinine yerleştir
 - *ADIM 2* ye geç
 
@@ -24,8 +24,8 @@ Bu işlemi kolaylaştırmak için seçmeniz gereken butonları Türkçeye çevir
 * ZIP içindeki **TurkceCeviri** klasörünü **Mods** dizinine yerleştir
 
 ### Diğer
-* [Releases](https://github.com/Hoshungen/AHatinTime_TUR/releases) bölümünden indireceğin dosyayı inceleyecebilirsin
+* [Releases](https://github.com/Hoshungen/AHatinTime_TRK/releases) bölümünden indireceğin dosyayı inceleyecebilirsin
 
 ### İndirdiğiniz Sürümü Kontrol Etme
 * İndirdiğin sürüme bakmak için **modinfo.ini** dosyasındaki **version=** kısmını aratabilirsin.
-* Çevirinin yeni sürümleri oyunun eski sürümlerinde de çalışır. ([Nyakuza Metro ve Öncesi Sürümler hariç](https://github.com/Hoshungen/AHatinTime_TUR/wiki/Bazı-Harfler-Kare-veya-Soru-İşaretli-görünüyor#3-oyunun-eski-sürümünü-kullanıyorsun))
+* Çevirinin yeni sürümleri oyunun eski sürümlerinde de çalışır. ([Nyakuza Metro ve Öncesi Sürümler hariç](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Bazı-Harfler-Kare-veya-Soru-İşaretli-görünüyor#3-oyunun-eski-sürümünü-kullanıyorsun))
