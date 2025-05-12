@@ -15,7 +15,7 @@ Nerede Karşılaşıldı?: Kalıntılar, Edinilen Eşyalar, Bölüm Yükleme Ekr
 
 ## Diğer
 
-### Eski TRK sürümünün yaşattığı sorunlar
+### Eski TRK formatının yaşattığı sorunlar
 Oyun eskiden TRK formatını desteklemediğinden şunları göstermiyordu:
 * Alpine Skyline'ın bazı metinlerini tanımıyordu
 * **contract_deathwish**'in tüm metinlerini tanımıyordu
