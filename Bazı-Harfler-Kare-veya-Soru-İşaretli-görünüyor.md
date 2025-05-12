@@ -4,9 +4,9 @@ Bazı olasılıklar:
 Yazılar kare veya soru işaretli görünebilir, oyununuz bir süre sonra çökebilir
 * Oyunu kapatıp yeniden başlat
 
-* Modu oyun kapalıyken yükleyin
+* Modu oyun kapalıyken yükle
 * Oyun açıkken yüklediysen oyunu kapatıp yeniden aç
-* Çeviri modunun güncel sürümünü kullan, eski sürümlerini kullanma. Kullandığın sürümü **modinfo.ini**'deki **version=** bölümünden görebilirsin
+* Çeviri modunun güncel sürümünü kullan, eski sürümlerini kullanma. [Kullandığın sürümü kontrol et](https://github.com/Hoshungen/AHatinTime_TUR/wiki/Nasıl-Kurulur%3F#i̇ndirdiğiniz-sürümü-kontrol-etme)
 
 ### 2) Türkçe Çevirinin Eski Sürümünü Kullanıyorsun
 * Çevirinin son sürümünü yüklersen düzelecektir
