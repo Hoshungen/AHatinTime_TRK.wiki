@@ -15,7 +15,7 @@ GOG gibi Steam dışı bir yerden indirdiysen uygula
 Bu işlemi kolaylaştırmak için seçmeniz gereken butonları Türkçeye çevirdim
 - **BANA TIKLA** yazan yerlere tıkla
 - **Dil Ayarını Buradan Değiştiriyorsunuz** yazısına tıkla
-- En alttaki **Türkçe** seçeneğine tıkla
+- En altta **Türkçe** seçeneğini bul ve ona tıkla
 
 ### Mods Klasörü Yok Mu?
 * **HatinTime\HatinTimeGame** dizinine gel
