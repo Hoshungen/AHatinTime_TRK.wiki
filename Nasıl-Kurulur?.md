@@ -10,7 +10,7 @@ GOG gibi Steam dışı bir yerden indirdiysen yap
 - *ADIM 2* ye geç
 
 ### ADIM 2
-- **BANA TIKLA** denilen yerlere tıkla
+- **BANA TIKLA** yazan yerlere tıkla
 - **Dil ayarını buradan değiştiriyorsunuz** yazısına tıkla
 - En alttaki **Türkçe** seçeneğine tıkla
 
