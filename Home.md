@@ -2,7 +2,7 @@ Ana Sayfaya hoş geldiniz
 
 ## Konu Başlıkları
 
-[Nasıl Kurulur]( https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur%3F)
+[Nasıl Kurulur]( https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur)
 
 [Bazı Harfler Kare veya Soru İşaretli Görünüyor](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Bazı-Harfler-Kare-veya-Soru-İşaretli-görünüyor)
 
