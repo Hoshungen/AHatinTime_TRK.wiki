@@ -26,4 +26,5 @@ GOG gibi Steam dışı bir yerden indirdiysen uygula
 * [Releases](https://github.com/Hoshungen/AHatinTime_TUR/releases) bölümünden indireceğin dosyaya bakabilirsin
 
 ### İndirdiğiniz Sürümü Kontrol Etme
-* İndirdiğin sürüme bakmak için **modinfo.ini** dosyasındaki, **version=** kısmını aratabilirsin. Çevirinin yeni sürümleri oyunun eski sürümlerinde de çalışır
+* İndirdiğin sürüme bakmak için **modinfo.ini** dosyasındaki, **version=** kısmını aratabilirsin.
+* Çevirinin yeni sürümleri oyunun eski sürümlerinde de çalışır. ([Nyakuza Metro ve Öncesi Sürümler hariç](https://github.com/Hoshungen/AHatinTime_TUR/wiki/Bazı-Harfler-Kare-veya-Soru-İşaretli-görünüyor#3-oyunun-eski-sürümünü-kullanıyorsun))
