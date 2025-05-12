@@ -15,6 +15,7 @@ Yazılar kare veya soru işaretli görünebilir, oyununuz bir süre sonra çöke
 
 ### 3) Oyunun Eski Sürümünü Kullanıyorsun
 Nyakuza Metro ve öncesi sürümlerde bu sorunla karşılaşılmıştı
+* Çevirinin yeni sürümleri oyunun eski sürümlerinde de çalışır. ([Nyakuza Metro ve Öncesi Sürümler hariç](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Bazı-Harfler-Kare-veya-Soru-İşaretli-görünüyor#3-oyunun-eski-sürümünü-kullanıyorsun))
 * Modun Cooked edildiği Build ile ilgili.
 * Oyunun eski sürümleri güncel Cooked edilmiş modlarla sorun yaşadığı için göstermez. Build sürümünü değiştirmeniz veya oyununuzun sürümüne uygun AHIT Modding Tools ile Cook etmeniz gerekiyor
 
