@@ -17,7 +17,7 @@ Nyakuza Metro ve öncesi sürümlerde bu sorunla karşılaşılmıştı
 * Modun Cooked edildiği sürüm ile ilgili. Oyunun eski sürümleri güncel Cooked edilmiş modlarla sorun yaşadığı için göstermez. Build sürümünü değiştirmeniz gerekiyor
 
 ### 4) Mods Klasörüne Kurmadınız
-Localization dizinine kurduysanız bu sorunu yaşamanız olasıdır. Oyun Türkçe Fontu desteklemediği için modlama ile Asset Replacement eklenmiştir
+Localization dizinine kurduysanız bu sorunu yaşamanız olasıdır. Oyun Türkçe Harfleri desteklemediği için modlama ile Türkçe font eklenmiştir
 
 ### ?) Diğer
 Karşılaştığınız sorun üstteki başlıklarla eşleşmiyorsa [Hatalar](https://steamcommunity.com/workshop/filedetails/discussion/2066537900/4698886342113099111/) kısmından yaşadığınız sorununuzu bize iletebilirsiniz
