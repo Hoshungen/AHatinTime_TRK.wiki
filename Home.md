@@ -1,1 +1,1 @@
-Welcome to the AHatinTime_TUR wiki!
+Ana Sayfaya hoş geldiniz
