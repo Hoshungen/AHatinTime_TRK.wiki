@@ -11,7 +11,7 @@ GOG gibi Steam dışı bir yerden indirdiysen yap
 
 ### ADIM 2
 - **BANA TIKLA** yazan yerlere tıkla
-- **Dil ayarını buradan değiştiriyorsunuz** yazısına tıkla
+- **Dil Ayarını Buradan Değiştiriyorsunuz** yazısına tıkla
 - En alttaki **Türkçe** seçeneğine tıkla
 
 ### Mods Klasörü Yok Mu?
