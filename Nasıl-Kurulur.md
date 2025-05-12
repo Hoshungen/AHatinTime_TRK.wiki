@@ -23,9 +23,7 @@ Bu işlemi kolaylaştırmak için seçmeniz gereken butonları Türkçeye çevir
 * Yeni oluşturduğun klasöre **Mods** adını ver
 * ZIP içindeki **TurkceCeviri** klasörünü **Mods** dizinine yerleştir
 
-### Diğer
-* [Releases](https://github.com/Hoshungen/AHatinTime_TRK/releases) bölümünden indireceğin dosyayı inceleyecebilirsin
-
 ### İndirdiğiniz Sürümü Kontrol Etme
 * İndirdiğin sürümü kontrol etmek için **modinfo.ini** dosyasındaki **version="** kısmını aratabilirsin.
+* [Releases](https://github.com/Hoshungen/AHatinTime_TRK/releases) bölümünden indireceğin dosyayı inceleyebilirsin
 * Çevirinin yeni sürümleri oyunun eski sürümlerinde de çalışır. ([Nyakuza Metro ve Öncesi Sürümler hariç](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Bazı-Harfler-Kare-veya-Soru-İşaretli-görünüyor#3-oyunun-eski-sürümünü-kullanıyorsun))
