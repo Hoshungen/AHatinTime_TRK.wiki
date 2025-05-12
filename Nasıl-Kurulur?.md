@@ -12,6 +12,7 @@ GOG gibi Steam dışı bir yerden indirdiysen uygula
 ## Ek
 
 ### ADIM 2
+Bu işlemi kolaylaştırmak için seçmeniz gereken butonları Türkçeye çevirdim
 - **BANA TIKLA** yazan yerlere tıkla
 - **Dil Ayarını Buradan Değiştiriyorsunuz** yazısına tıkla
 - En alttaki **Türkçe** seçeneğine tıkla
