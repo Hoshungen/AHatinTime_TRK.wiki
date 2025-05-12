@@ -27,5 +27,5 @@ Bu işlemi kolaylaştırmak için seçmeniz gereken butonları Türkçeye çevir
 * [Releases](https://github.com/Hoshungen/AHatinTime_TRK/releases) bölümünden indireceğin dosyayı inceleyecebilirsin
 
 ### İndirdiğiniz Sürümü Kontrol Etme
-* İndirdiğin sürüme bakmak için **modinfo.ini** dosyasındaki **version=** kısmını aratabilirsin.
+* İndirdiğin sürüme bakmak için **modinfo.ini** dosyasındaki **version="** kısmını aratabilirsin.
 * Çevirinin yeni sürümleri oyunun eski sürümlerinde de çalışır. ([Nyakuza Metro ve Öncesi Sürümler hariç](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Bazı-Harfler-Kare-veya-Soru-İşaretli-görünüyor#3-oyunun-eski-sürümünü-kullanıyorsun))
