@@ -1,10 +1,5 @@
 Bazı olasılıklar:
 
-1) Çeviriyi oyun çalışırken yükledin
-2) Türkçe Çeviri modunun eski bir sürümünü kullanıyorsun
-3) Oyunun eski sürümünü kullanıyorsun (Nyakuza Metro veya öncesi)
-4) Mods klasörüne kurmadınız
-
 ### 1) Çeviriyi Oyun Çalışırken Yüklediniz
 Yazılar kare veya soru işaretli görünebilir, oyununuz bir süre sonra çökebilir
 * Oyunu kapatıp yeniden başlat
@@ -13,7 +8,7 @@ Yazılar kare veya soru işaretli görünebilir, oyununuz bir süre sonra çöke
 * Oyun açıkken yüklediysen oyunu kapatıp yeniden aç
 * Çeviri modunun güncel sürümünü kullan, eski sürümlerini kullanma. Kullandığın sürümü **modinfo.ini**'deki **version=** bölümünden görebilirsin
 
-### Türkçe Çevirinin Eski Sürümünü Kullanıyorsun
+### 2) Türkçe Çevirinin Eski Sürümünü Kullanıyorsun
 * Çevirinin son sürümünü yüklersen düzelecektir
 * Oyun TRK formatını önceden desteklenmiyordu ancak oyun artık bu format ile sorunsuz çalışıyor
 
@@ -23,3 +18,6 @@ Nyakuza Metro ve öncesi sürümlerde bu sorunla karşılaşılmıştı
 
 ### 4) Mods Klasörüne Kurmadınız
 Localization dizinine kurduysanız bu sorunu yaşamanız olasıdır. Oyun Türkçe Fontu desteklemediği için modlama ile Asset Replacement eklenmiştir
+
+### ?) Diğer
+Karşılaştığınız sorun üstteki başlıklarla eşleşmiyorsa [Hatalar](https://steamcommunity.com/workshop/filedetails/discussion/2066537900/4698886342113099111/) kısmından yaşadığınız sorununuzu bize bildirebilirsiniz
