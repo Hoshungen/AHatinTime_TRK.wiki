@@ -1,0 +1,4 @@
+- TRK formatı artık hatasız görünüyor, bu yüzden playtesting'den sonra bu formata geçireceğim
+- Yeni ve düzelttiğim doku çevirilerini ekleyeceğim
+- Yeni doku çevirileri yapılabilir
+- Model çevirilerini sorunsuz biçimde aktarabilmek için çalışmalar yapmak ve(ya) yardım almak (FBX sorunları ft. Blender)
