@@ -17,7 +17,7 @@ Nerede Karşılaşıldı?: Kalıntılar, Edinilen Eşyalar, Bölüm Yükleme Ekr
 ## Diğer
 ### Eski TRK sürümünün yaşattığı sorunlar
 Oyun eskiden TRK formatını desteklemediğinden şunları göstermiyordu:
-* Alpine Skyline'ın bazı metinlerinini tanımıyordu
+* Alpine Skyline'ın bazı metinlerini tanımıyordu
 * **contract_deathwish**'in tüm metinlerini tanımıyordu
 * **Modların açıklamaları** görünmüyordu
 * **Vanessa's Curse**'nin başlıkları görünmüyordu
