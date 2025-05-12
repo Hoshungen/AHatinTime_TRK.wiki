@@ -24,7 +24,7 @@ Bu işlemi kolaylaştırmak için seçmeniz gereken butonları Türkçeye çevir
 * ZIP içindeki **TurkceCeviri** klasörünü **Mods** dizinine yerleştir
 
 ### Diğer
-* [Releases](https://github.com/Hoshungen/AHatinTime_TUR/releases) bölümünden indireceğin dosyaya bakabilirsin
+* [Releases](https://github.com/Hoshungen/AHatinTime_TUR/releases) bölümünden indireceğin dosyayı inceleyecebilirsin
 
 ### İndirdiğiniz Sürümü Kontrol Etme
 * İndirdiğin sürüme bakmak için **modinfo.ini** dosyasındaki **version=** kısmını aratabilirsin.
