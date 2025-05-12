@@ -26,4 +26,4 @@ GOG gibi Steam dışı bir yerden indirdiysen uygula
 * [Releases](https://github.com/Hoshungen/AHatinTime_TUR/releases) bölümünden indireceğin dosyaya bakabilirsin
 
 ### İndirdiğiniz Sürümü Kontrol Etme
-* İndirdiğin sürüme bakmak için **modinfo.ini** dosyasındaki, **version=** kısmına bakabilirsin. Çevirinin yeni sürümleri oyunun eski sürümlerinde de çalışır
+* İndirdiğin sürüme bakmak için **modinfo.ini** dosyasındaki, **version=** kısmını aratabilirsin. Çevirinin yeni sürümleri oyunun eski sürümlerinde de çalışır
