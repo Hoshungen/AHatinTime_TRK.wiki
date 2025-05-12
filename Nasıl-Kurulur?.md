@@ -15,7 +15,7 @@ GOG gibi Steam dışı bir yerden indirdiysen yap
 - En alttaki **Türkçe** seçeneğine tıkla
 
 ### Mods Klasörü Yok Mu?
-* **HatinTime\HatinTimeGame\** dizinine gel
+* **HatinTime\HatinTimeGame** dizinine gel
 * Yeni Klasör oluştur
 * Yeni oluşturduğun klasöre **Mods** adını ver
 * ZIP içindeki **TurkceCeviri** klasörünü **Mods** dizinine yerleştir
