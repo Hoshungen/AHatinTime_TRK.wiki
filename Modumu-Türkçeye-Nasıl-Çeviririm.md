@@ -34,4 +34,4 @@
 * Uzantısını değiştirdiğin dosyayı Gelişmiş Metin Editörüyle aç
 * Adım 2 'yi takip et
 
-* * Localizationda sadece TRK kullanmıyorsun değil mi? INT formatını kullanmayı sakın unutma! Yoksa sadece Türkçe kullanan kullanıcılara hitap edersin
+* * Localizationda sadece TRK kullanmıyorsun değil mi? INT formatını kullanmayı sakın unutma, yoksa sadece Türkçe kullanan kullanıcılara hitap edersin. Modunu kullanan %99 mod yazılarını ?INT? olarak olarak görür (Tanımsız Çeviri stringleri)
