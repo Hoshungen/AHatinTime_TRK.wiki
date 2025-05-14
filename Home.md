@@ -13,3 +13,7 @@ Ana Sayfaya hoş geldiniz
 [Modumu Nasıl Türkçe Yaparım?](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Modumu-Türkçeye-Nasıl-Çeviririm)
 
 [Çevrilemeyen Metinler](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Çevrilemeyen-Metinler)
+
+## Hızlı Bağlantılar
+* Nasıl Kuracağını biliyorsan [ZIP dosyasını indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
+* [Hata Bildirme Formu](https://forms.gle/vUr91ZXgQam8D4LC9)
