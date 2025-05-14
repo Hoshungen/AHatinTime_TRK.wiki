@@ -9,7 +9,8 @@
 
 
 ### Rastgele Semboller ve Kare Soru İşaretli Harfler
-* Çevirinin eski sürümünü kullanıyorsunuz. Çevirinin güncel sürümünü yükleyin (Encoding hatası)
+Encoding hatası
+* Çevirinin eski sürümünü kullanıyorsunuz. Çevirinin güncel sürümünü yükleyin
 * * Genelde çevirinin eski sürümünü kullananlar karşılaşıyor
 
 
