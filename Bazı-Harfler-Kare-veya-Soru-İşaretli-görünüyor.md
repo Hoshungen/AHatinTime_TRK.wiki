@@ -35,14 +35,14 @@ Karşılaştığınız sorun üstteki başlıklarda bulunmuyorsa [Hatalar](https
 
 ***
 
-## Soruna Göre
+## Soruna Göre Çözüm Önerileri
 
 ### Sadece Soru İşaretli Harfler, Font değişti
-* Oyun açıkken yüklemiş olabilirsiniz, oyununuzu yeniden başlatın (Özellikle Atölyeden yükleyenler için)
+* SIK KARŞILAŞILAN HATA: **Oyun açıkken yüklemiş olabilirsiniz, oyununuzu yeniden başlatın (Özellikle Atölyeden yükleyenler için)**
 * Oyun UPK dosyasını tanımamış olabilir
 * CookedPC klasörünü yanlış bir yere yüklediniz
-* Oyunun eski bir sürümünü kullanıyorsunuz (Oyunun Build sürümü)
+* Oyunun eski (Nyakuza Metro ve Öncesi) bir sürümünü kullanıyorsunuz, çeviri yeni sürümlerle çalışmak için tasarlanmıştır (Oyunun Build sürümü etken)
 
 ### Rastgele Semboller ve Kare Soru İşaretli Harfler
-* Çevirinin eski sürümünü kullanıyorsunuz. Çevirinin güncel sürümünü yükleyin (Encoding hatası)
-* Oyunun eski bir sürümünü kullanıyorsunuz (Oyunun Build sürümü)
+* Çevirinin eski sürümünü kullanıyorsunuz. Çevirinin güncel sürümünü yükleyin (Encoding hatası) ((Çevirinin eski ZIP sürümünü farklı bir kaynaktan indirenler/kullananlar için))
+* Oyunun eski (Nyakuza Metro ve Öncesi) bir sürümünü kullanıyorsunuz, çeviri yeni sürümlerle çalışmak için tasarlanmıştır (Oyunun Build sürümü etken)
