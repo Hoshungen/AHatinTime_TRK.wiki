@@ -34,3 +34,6 @@ Localization dizinine kurduysanız bu sorunu yaşamanız olasıdır. Oyun Türk�
 
 ### ?) Diğer
 Karşılaştığınız sorun üstteki başlıklarda bulunmuyorsa [Hatalar](https://steamcommunity.com/workshop/filedetails/discussion/2066537900/4698886342113099111/) kısmından yaşadığınız sorununuzu bize iletebilirsiniz
+
+### Bu Başlık için Planlarım
+* Soru İşareti sorununu ve Kare harflerin neden bu şekilde göründüğünü ayrı şekilde ele almak
