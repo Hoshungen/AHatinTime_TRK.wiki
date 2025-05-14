@@ -11,6 +11,10 @@ Dikkat ettiyseniz sadece Türkçeye Özel Harflerde bu sorun yaşanıyor
 * Çevirinin eski sürümünü kullanıyorsunuz. Çevirinin güncel sürümünü yükleyin (Encoding hatası) ((Çevirinin eski ZIP sürümünü farklı bir kaynaktan indirenler/kullananlar için))
 * Oyunun eski (Nyakuza Metro ve Öncesi) bir sürümünü kullanıyorsunuz, çeviri yeni sürümlerle çalışmak için tasarlanmıştır (Oyunun Build sürümü etken)
 
+![Encoding](https://github.com/user-attachments/assets/028dc769-a5a7-4ef4-afa2-06b0d69b7d2e)
+
+
+
 ***
 
 ## Bazı olasılıklar ve çözüm önerileri:
