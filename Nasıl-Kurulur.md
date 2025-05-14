@@ -36,6 +36,13 @@ Bu işlemi kolaylaştırmak için seçmeniz gereken butonları Türkçeye çevir
 * İndirdiğin sürümü kontrol etmek için **modinfo.ini** dosyasındaki **version="** kısmını aratabilirsin.
 * * Veya oyun içindeki Modlar seçeneğinden **Türkçe Çeviri** ye tıklayıp buradan da görebilirsin
 * [Releases](https://github.com/Hoshungen/AHatinTime_TRK/releases) bölümünden indireceğin sürümü inceleyebilirsin
+* Çeviri Nyakuza Metro ve Öncesi oyun sürümlerini (2019-17) desteklemez. Build sürümü farklı olacağından sorun yaşarsın
+
+### ÖZELLİKLE ZIP FORMATINDA İNDİRENLER İÇİN
+* **Çeviriyi oyunun Nyakuza Metro ve Önceki (2019-17) sürümlerinde kullanacaksanız** bu **ÇEVİRİYİ KULLANMAYIN**
+* **ESKİ ÇEVİRİYİ KULLANMAYIN.**
+
+* Çeviri GOG da dahil olmak üzere steam dışı platformlarda da kusursuz çalışıyor bu yüzden mümkünse oyunun güncel sürümüyle ve çevirisiyle yükleyin. Ne kadar güncel olursa o kadar iyi olur
 
 
 
