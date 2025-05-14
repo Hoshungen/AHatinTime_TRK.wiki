@@ -42,7 +42,8 @@ Bu işlemi kolaylaştırmak için seçmeniz gereken butonları Türkçeye çevir
 * **Çeviriyi oyunun Nyakuza Metro ve Önceki (2019-17) sürümlerinde kullanacaksanız** bu **ÇEVİRİYİ KULLANMAYIN**
 * **ESKİ ÇEVİRİYİ KULLANMAYIN.**
 
-* Çeviri GOG da dahil olmak üzere steam dışı platformlarda da kusursuz çalışıyor bu yüzden mümkünse oyunun güncel sürümüyle ve çevirisiyle yükleyin. Ne kadar güncel olursa o kadar iyi olur
+* [Nasıl Kurarsın?](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#zip-sürümü)
+
 
 
 
