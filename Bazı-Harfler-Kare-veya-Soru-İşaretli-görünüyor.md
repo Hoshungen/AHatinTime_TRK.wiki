@@ -1,5 +1,7 @@
 Bazı olasılıklar:
 
+
+
 ### 1) Çeviriyi Oyun Çalışırken Yüklediniz
 Yazılar kare veya soru işaretli görünebilir, oyununuz bir süre sonra çökebilir
 * Oyunu kapatıp yeniden başlat
@@ -9,9 +11,13 @@ Yazılar kare veya soru işaretli görünebilir, oyununuz bir süre sonra çöke
 * Çeviri modunun güncel sürümünü kullan, eski sürümlerini kullanma. [Kullandığın sürümü kontrol et](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#i̇ndirdiğiniz-sürümü-kontrol-etme)
 * Eski sürümü kullanıyorsan [çevirinin güncel sürümünü yükle](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur)
 
+
+
 ### 2) Türkçe Çevirinin Eski Sürümünü Kullanıyorsun
+Çeviri modunun eski sürümleri, oyunun yeni sürümüyle Cooked edilmediği çalışmaz.
 * [Çevirinin güncel sürümünü yükle](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur)
-* Çeviri modunun eski sürümleri, oyunun yeni sürümüyle Cooked edilmediği çalışmaz. Güncel sürümü yükleyin
+
+
 
 ### 3) Oyunun Eski Sürümünü Kullanıyorsun
 Nyakuza Metro ve öncesi sürümlerde bu sorunla karşılaşılmıştı
@@ -19,8 +25,12 @@ Nyakuza Metro ve öncesi sürümlerde bu sorunla karşılaşılmıştı
 * Modun Cooked edildiği Build ile ilgili.
 * Oyunun eski sürümleri güncel Cooked edilmiş modlarla sorun yaşadığı için göstermez. Build sürümünü değiştirmeniz veya oyununuzun sürümüne uygun AHIT Modding Tools ile Cook etmeniz gerekiyor
 
+
+
 ### 4) Mods Klasörüne Kurmadınız
 Localization dizinine kurduysanız bu sorunu yaşamanız olasıdır. Oyun Türkçe Harfleri desteklemediği için modlama ile Türkçe font eklenmiştir bu yüzden mod ile birlikte kurulmalıdır
+
+
 
 ### ?) Diğer
 Karşılaştığınız sorun üstteki başlıklarda bulunmuyorsa [Hatalar](https://steamcommunity.com/workshop/filedetails/discussion/2066537900/4698886342113099111/) kısmından yaşadığınız sorununuzu bize iletebilirsiniz
