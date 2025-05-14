@@ -1,6 +1,4 @@
-Bazı olasılıklar:
-
-
+## Bazı olasılıklar ve çözüm önerileri:
 
 ### 1) Çeviriyi Oyun Çalışırken Yüklediniz
 Yazılar kare veya soru işaretli görünebilir, oyununuz bir süre sonra çökebilir
@@ -35,7 +33,16 @@ Localization dizinine kurduysanız bu sorunu yaşamanız olasıdır. Oyun Türk�
 ### ?) Diğer
 Karşılaştığınız sorun üstteki başlıklarda bulunmuyorsa [Hatalar](https://steamcommunity.com/workshop/filedetails/discussion/2066537900/4698886342113099111/) kısmından yaşadığınız sorununuzu bize iletebilirsiniz
 
-### Bu Başlık için Planlarım
-* Soru İşareti sorununu ve Kare harflerin neden bu şekilde göründüğünü ayrı şekilde ele almak, ekran görüntüleriyle desteklemek
-* * Çeviri dosyasının Encode'si hatalıysa fontu olduğundan farklı gösteriyor, Kare işaretleri çıkıyor. Eğer Encode hatalıysa rastgele harfler çıkartıyordu iirc
-* * Soru işaretli olunca oyun Fontu algılamıyor. Oyunun sürümü eski veya çevirinin eski bir sürümü kullanılıyor - oyun çalışırken yüklenirse oluyordu iirc
+***
+
+## Soruna Göre
+
+### Sadece Soru İşaretli Harfler, Font değişti
+* Oyun açıkken yüklemiş olabilirsiniz, oyununuzu yeniden başlatın (Özellikle Atölyeden yükleyenler için)
+* Oyun UPK dosyasını tanımamış olabilir
+* CookedPC klasörünü yanlış bir yere yüklediniz
+* Oyunun eski bir sürümünü kullanıyorsunuz (Oyunun Build sürümü)
+
+### Rastgele Semboller ve Kare Soru İşaretli Harfler
+* Çevirinin eski sürümünü kullanıyorsunuz. Çevirinin güncel sürümünü yükleyin (Encoding hatası)
+* Oyunun eski bir sürümünü kullanıyorsunuz (Oyunun Build sürümü)
