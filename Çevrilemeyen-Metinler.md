@@ -10,5 +10,5 @@ Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Ben
 * SPACE yazısı
 ![SPACE_Tuşu](https://github.com/user-attachments/assets/5fa57f2a-db13-4691-b852-4969657decc0)
 
-* Sözleşme altındaki Signed yazısı
+* Sözleşmedeki Signed yazısı
 ![Signed](https://github.com/user-attachments/assets/10cc9cea-9412-40f1-88c1-2e286106d4ec)
