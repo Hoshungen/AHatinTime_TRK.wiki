@@ -28,3 +28,8 @@ Bu işlemi kolaylaştırmak için seçmeniz gereken butonları Türkçeye çevir
 * İndirdiğin sürümü kontrol etmek için **modinfo.ini** dosyasındaki **version="** kısmını aratabilirsin.
 * * Veya oyun içindeki Modlar seçeneğinden **Türkçe Çeviri** ye tıklayıp buradan da görebilirsin
 * [Releases](https://github.com/Hoshungen/AHatinTime_TRK/releases) bölümünden indireceğin dosyayı inceleyebilirsin
+
+### Gereksiz Bilgiler
+* Oyun dilini oyun ayarlarından değiştirmek istemiyorsanız Steam'da *Başlatma Ayarları* kısmına **`-language=HUN`** yazabilirsiniz
+* * Çeviri yüklü olmalıdır
+* * TRK formatı yeni sürümde eklenecek
