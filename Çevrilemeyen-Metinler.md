@@ -1,4 +1,4 @@
-Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Benzer sorun Vanessa's Curse DLC'sinde de mevcuttur
+Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Benzer sorun Vanessa's Curse DLC'sinde de mevcuttur. Büyük olasılıkla ilgili String'ler eklenmemiş. Eğer bu sorunlar giderilirse çevirisi yapılabilecektir
 
 * Camera Badge yazısı
 ![Camera Badge](https://github.com/user-attachments/assets/ec98ff27-3587-4f30-a89a-932f3a81191b)
