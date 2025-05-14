@@ -36,6 +36,6 @@ Localization dizinine kurduysanız bu sorunu yaşamanız olasıdır. Oyun Türk�
 Karşılaştığınız sorun üstteki başlıklarda bulunmuyorsa [Hatalar](https://steamcommunity.com/workshop/filedetails/discussion/2066537900/4698886342113099111/) kısmından yaşadığınız sorununuzu bize iletebilirsiniz
 
 ### Bu Başlık için Planlarım
-* Soru İşareti sorununu ve Kare harflerin neden bu şekilde göründüğünü ayrı şekilde ele almak
+* Soru İşareti sorununu ve Kare harflerin neden bu şekilde göründüğünü ayrı şekilde ele almak, ekran görüntüleriyle desteklemek
 * * Çeviri dosyasının Encode'si hatalıysa fontu olduğundan farklı gösteriyor, Kare işaretleri çıkıyor. Eğer Encode hatalıysa rastgele harfler çıkartıyordu iirc
 * * Soru işaretli olunca oyun Fontu algılamıyor. Oyunun sürümü eski veya çevirinin eski bir sürümü kullanılıyor - oyun çalışırken yüklenirse oluyordu iirc
