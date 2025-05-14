@@ -37,3 +37,5 @@ Karşılaştığınız sorun üstteki başlıklarda bulunmuyorsa [Hatalar](https
 
 ### Bu Başlık için Planlarım
 * Soru İşareti sorununu ve Kare harflerin neden bu şekilde göründüğünü ayrı şekilde ele almak
+* * Çeviri dosyasının Encode'si hatalıysa fontu olduğundan farklı gösteriyor, Kare işaretleri çıkıyor. Eğer Encode hatalıysa rastgele harfler çıkartıyordu iirc
+* * Soru işaretli olunca oyun Fontu algılamıyor. Oyunun sürümü eski veya çevirinin eski bir sürümü kullanılıyor - oyun çalışırken yüklenirse oluyordu iirc
