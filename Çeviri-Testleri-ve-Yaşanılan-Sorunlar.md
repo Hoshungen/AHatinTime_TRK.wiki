@@ -1,6 +1,6 @@
 ## Beklenmeyen Hatalar
 ### Kamerayla Çekim Yaparken Donma Sorunu
-* Çeviriyi ne kadar test etsem de bazı Materyaller yanlış aktardığım için kamerayla çekim yaptığınız sırada oyununuz donabilir ve bu beklenmeyen bir hatadır, bu sorunla karşılaştığınız yerleri bildirirseniz düzelteceğim. Eğer sorun yaşanmaya devam ediyorsa bu materyali devre dışı bırakacağım
+* Çeviriyi ne kadar test etsem de bazı Materyalleri yanlış aktardığım için kamerayla çekim yaptığınız sırada oyununuz donabilir. Bu beklenmeyen bir hatadır, bu sorunla karşılaştığınız yerleri bildirirseniz düzelteceğim. Eğer sorun yaşanmaya devam ediyorsa bu materyali devre dışı bırakacağım
 * **Infinite Loop sorunu:** Örneğin TF2'de scout.cfg dosyasına "exec scout" komutunu eklerseniz buna benzer bir çökme hatasıyla karşılaşacaksınız
 
 ## Bilinen Sorunlar
