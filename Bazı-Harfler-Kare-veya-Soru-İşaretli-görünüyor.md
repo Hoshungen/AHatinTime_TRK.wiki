@@ -6,6 +6,8 @@ Dikkat ettiyseniz sadece Türkçeye Özel Harflerde bu sorun yaşanıyor
 * Oyun UPK dosyasını tanımamış olabilir
 * CookedPC klasörünü yanlış bir yere yüklediniz
 * Oyunun eski (Nyakuza Metro ve Öncesi) bir sürümünü kullanıyorsunuz, çeviri yeni sürümlerle çalışmak için tasarlanmıştır (Oyunun Build sürümü etken)
+![CookedPC](https://github.com/user-attachments/assets/e38b8864-caf6-4a5a-9271-b26992e33c95)
+
 
 ### Rastgele Semboller ve Kare Soru İşaretli Harfler
 * Çevirinin eski sürümünü kullanıyorsunuz. Çevirinin güncel sürümünü yükleyin (Encoding hatası) ((Çevirinin eski ZIP sürümünü farklı bir kaynaktan indirenler/kullananlar için))
