@@ -16,3 +16,6 @@ Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Ben
 
 * Giriş'teki oyun kolu algılama ekranı
 ![Input](https://github.com/user-attachments/assets/720a7056-c63a-4505-bce1-bd2bd0437278)
+
+* Açılış Menüsünde Keyboard gibi giriş yöntemleri
+![Menü1](https://github.com/user-attachments/assets/57241890-ab45-4d93-82f7-043ad754e111)
