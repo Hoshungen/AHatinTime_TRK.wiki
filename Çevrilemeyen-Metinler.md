@@ -13,3 +13,6 @@ Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Ben
 
 * Sözleşmedeki Signed yazısı
 ![Signed](https://github.com/user-attachments/assets/10cc9cea-9412-40f1-88c1-2e286106d4ec)
+
+* Giriş'teki oyun kolu algılama ekranı
+![Input](https://github.com/user-attachments/assets/720a7056-c63a-4505-bce1-bd2bd0437278)
