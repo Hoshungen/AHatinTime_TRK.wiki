@@ -11,7 +11,6 @@
 ### Rastgele Semboller ve Kare Soru İşaretli Harfler
 * Çevirinin eski sürümünü kullanıyorsunuz. Çevirinin güncel sürümünü yükleyin (Encoding hatası)
 * * Genelde çevirinin eski sürümünü kullananlar karşılaşıyor
-* Oyunun eski (Nyakuza Metro ve Öncesi) bir sürümünü kullanıyorsunuz, çeviri yeni sürümlerle çalışmak için tasarlanmıştır (Oyunun Build sürümü etken)
 
 
 
