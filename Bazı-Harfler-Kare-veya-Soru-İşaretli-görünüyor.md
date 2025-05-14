@@ -1,7 +1,8 @@
 ## Soruna Göre Çözüm Önerileri
 
 ### Sadece Soru İşaretli Harfler, Font değişti
-* SIK KARŞILAŞILAN HATA: **Oyun açıkken yüklemiş olabilirsiniz, oyununuzu yeniden başlatın (Özellikle Atölyeden yükleyenler için)**
+* SIK KARŞILAŞILAN HATA: **Oyun açıkken yüklemiş olabilirsiniz, oyununuzu yeniden başlatın
+* * Genelde Atölyeden yükleyenler bu durumla karşılaşıyor
 * Oyun UPK dosyasını tanımamış olabilir
 * CookedPC klasörünü yanlış bir yere yüklediniz
 * Oyunun eski (Nyakuza Metro ve Öncesi) bir sürümünü kullanıyorsunuz, çeviri yeni sürümlerle çalışmak için tasarlanmıştır (Oyunun Build sürümü etken)
@@ -9,7 +10,8 @@
 
 
 ### Rastgele Semboller ve Kare Soru İşaretli Harfler
-* Çevirinin eski sürümünü kullanıyorsunuz. Çevirinin güncel sürümünü yükleyin (Encoding hatası) ((Çevirinin eski ZIP sürümünü farklı bir kaynaktan indirenler/kullananlar için))
+* Çevirinin eski sürümünü kullanıyorsunuz. Çevirinin güncel sürümünü yükleyin (Encoding hatası)
+* * Genelde çevirinin eski sürümünü kullananlar karşılaşıyor
 * Oyunun eski (Nyakuza Metro ve Öncesi) bir sürümünü kullanıyorsunuz, çeviri yeni sürümlerle çalışmak için tasarlanmıştır (Oyunun Build sürümü etken)
 
 
@@ -19,6 +21,8 @@
 
 
 ***
+
+
 
 ## Bazı olasılıklar ve çözüm önerileri:
 
