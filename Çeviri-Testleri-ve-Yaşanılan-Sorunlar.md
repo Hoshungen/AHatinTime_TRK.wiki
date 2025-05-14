@@ -13,6 +13,8 @@ Nerede Karşılaşıldı?: Kalıntılar, Edinilen Eşyalar, Bölüm Yükleme Ekr
 * Bu hatayla karşılaşmanız pek olası değildir ancak düzeltilmeyen yerlerde bu hatayla karşılaşabilirsiniz
 * **Örnek Hatalar:** (KOşU YUMAğI, MAFYA şEHRiNE HOşGELDiN...) Bu sorunu tüm harfleri büyük yazarak düzeltmeye çalıştım
 
+## [Çevrilemeyen Metinler](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Çevrilemeyen-Metinler)
+
 ## Diğer
 
 ### Eski TRK formatının yaşattığı sorunlar
