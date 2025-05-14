@@ -1,6 +1,7 @@
 ## Soruna Göre Çözüm Önerileri
 
 ### Sadece Soru İşaretli Harfler, Font değişti
+Dikkat ettiyseniz sadece Türkçeye Özel Harflerde bu sorun yaşanıyor
 * SIK KARŞILAŞILAN HATA: **Oyun açıkken yüklemiş olabilirsiniz, oyununuzu yeniden başlatın (Özellikle Atölyeden yükleyenler için)**
 * Oyun UPK dosyasını tanımamış olabilir
 * CookedPC klasörünü yanlış bir yere yüklediniz
