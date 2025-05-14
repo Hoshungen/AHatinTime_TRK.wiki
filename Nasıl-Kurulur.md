@@ -30,7 +30,7 @@ Bu işlemi kolaylaştırmak için seçmeniz gereken butonları Türkçeye çevir
 * [Releases](https://github.com/Hoshungen/AHatinTime_TRK/releases) bölümünden indireceğin dosyayı inceleyebilirsin
 
 ### Gereksiz Bilgiler
-Oyun ayarlarından Türkçe dilini seçtiysen bu işlemi yapma. Aynı işlemin alternatif yöntemi
+Oyun ayarlarından Türkçe dilini seçtiysen bu işlemi yapma. Aynı işlemin alternatif yöntemidir
 * Oyun dilini oyun ayarlarından değiştirmek istemiyorsan Steam'da *Başlatma Ayarları* kısmına **`-language=HUN`**^ yazabilirsin
 * * Çeviri yüklü olmalı
 * * ^ TRK formatı yeni sürümde eklenecek
