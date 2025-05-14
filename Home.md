@@ -10,4 +10,6 @@ Ana Sayfaya hoş geldiniz
 
 [Çeviri için Planlarım](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Çeviri-için-Planlarım)
 
+[Modumu Nasıl Türkçe Yaparım?](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Modumu-Türkçeye-Nasıl-Çeviririm)
+
 [Çevrilemeyen Metinler](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Çevrilemeyen-Metinler)
