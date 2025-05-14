@@ -1,3 +1,17 @@
+## Soruna Göre Çözüm Önerileri
+
+### Sadece Soru İşaretli Harfler, Font değişti
+* SIK KARŞILAŞILAN HATA: **Oyun açıkken yüklemiş olabilirsiniz, oyununuzu yeniden başlatın (Özellikle Atölyeden yükleyenler için)**
+* Oyun UPK dosyasını tanımamış olabilir
+* CookedPC klasörünü yanlış bir yere yüklediniz
+* Oyunun eski (Nyakuza Metro ve Öncesi) bir sürümünü kullanıyorsunuz, çeviri yeni sürümlerle çalışmak için tasarlanmıştır (Oyunun Build sürümü etken)
+
+### Rastgele Semboller ve Kare Soru İşaretli Harfler
+* Çevirinin eski sürümünü kullanıyorsunuz. Çevirinin güncel sürümünü yükleyin (Encoding hatası) ((Çevirinin eski ZIP sürümünü farklı bir kaynaktan indirenler/kullananlar için))
+* Oyunun eski (Nyakuza Metro ve Öncesi) bir sürümünü kullanıyorsunuz, çeviri yeni sürümlerle çalışmak için tasarlanmıştır (Oyunun Build sürümü etken)
+
+***
+
 ## Bazı olasılıklar ve çözüm önerileri:
 
 ### 1) Çeviriyi Oyun Çalışırken Yüklediniz
@@ -34,17 +48,3 @@ Localization dizinine kurduysanız bu sorunu yaşamanız olasıdır. Oyun Türk�
 Herhangi bir sorun varsa [Bu Başlıktan](https://steamcommunity.com/workshop/filedetails/discussion/2066537900/4698886342113099111/) sorabilirsin
 
 [Hata Bildirmek İstiyorsan tıkla](https://forms.gle/vUr91ZXgQam8D4LC9)
-
-***
-
-## Soruna Göre Çözüm Önerileri
-
-### Sadece Soru İşaretli Harfler, Font değişti
-* SIK KARŞILAŞILAN HATA: **Oyun açıkken yüklemiş olabilirsiniz, oyununuzu yeniden başlatın (Özellikle Atölyeden yükleyenler için)**
-* Oyun UPK dosyasını tanımamış olabilir
-* CookedPC klasörünü yanlış bir yere yüklediniz
-* Oyunun eski (Nyakuza Metro ve Öncesi) bir sürümünü kullanıyorsunuz, çeviri yeni sürümlerle çalışmak için tasarlanmıştır (Oyunun Build sürümü etken)
-
-### Rastgele Semboller ve Kare Soru İşaretli Harfler
-* Çevirinin eski sürümünü kullanıyorsunuz. Çevirinin güncel sürümünü yükleyin (Encoding hatası) ((Çevirinin eski ZIP sürümünü farklı bir kaynaktan indirenler/kullananlar için))
-* Oyunun eski (Nyakuza Metro ve Öncesi) bir sürümünü kullanıyorsunuz, çeviri yeni sürümlerle çalışmak için tasarlanmıştır (Oyunun Build sürümü etken)
