@@ -1,0 +1,14 @@
+Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Benzer sorun Vanessa's Curse DLC'sinde de mevcuttur
+
+* Camera Badge yazısı
+![Camera Badge](https://github.com/user-attachments/assets/ec98ff27-3587-4f30-a89a-932f3a81191b)
+
+* Atölyeden Mod indirilip yüklenirken ve yüklendikten sonra
+![Mod1](https://github.com/user-attachments/assets/077ab8d0-559e-4123-8ae4-6fea55eb7c38)
+![Mod2](https://github.com/user-attachments/assets/48ae6ef2-9c19-4d0c-943b-3fd4f3227a2a)
+
+* SPACE yazısı
+![SPACE_Tuşu](https://github.com/user-attachments/assets/5fa57f2a-db13-4691-b852-4969657decc0)
+
+* Sözleşme altındaki Signed yazısı
+![Signed](https://github.com/user-attachments/assets/10cc9cea-9412-40f1-88c1-2e286106d4ec)
