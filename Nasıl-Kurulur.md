@@ -3,11 +3,15 @@
 - *ADIM 2* ye geç
 
 
+
+
 ## ZIP Sürümü
 GOG gibi Steam dışı bir yerden indirdiysen uygula. Oyuna Steam'dan sahipsen atla
 - [ZIP dosyasını indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip) ve dosyayı aç
 - TurkceCeviri klasörünü **HatinTime\HatinTimeGame\Mods** dizinine yerleştir
 - *ADIM 2* ye geç
+
+
 
 ## Ek
 
@@ -18,18 +22,25 @@ Bu işlemi kolaylaştırmak için seçmeniz gereken butonları Türkçeye çevir
 - En altta **Türkçe** seçeneğini bul ve ona tıkla
 - Bundan başka işlem yapmana gerek yok
 
+
+
 ### Mods Klasörü Yok Mu?
 * **HatinTime\HatinTimeGame** dizinine gel
 * Yeni Klasör oluştur
 * Yeni oluşturduğun klasöre **Mods** adını ver
 * ZIP içindeki **TurkceCeviri** klasörünü **Mods** dizinine yerleştir
 
+
+
 ### İndirdiğiniz Sürümü Kontrol Etme
 * İndirdiğin sürümü kontrol etmek için **modinfo.ini** dosyasındaki **version="** kısmını aratabilirsin.
 * * Veya oyun içindeki Modlar seçeneğinden **Türkçe Çeviri** ye tıklayıp buradan da görebilirsin
-* [Releases](https://github.com/Hoshungen/AHatinTime_TRK/releases) bölümünden indireceğin dosyayı inceleyebilirsin
+* [Releases](https://github.com/Hoshungen/AHatinTime_TRK/releases) bölümünden indireceğin sürümü inceleyebilirsin
+
+
 
 ### Gereksiz Bilgiler
+
 Oyun ayarlarından Türkçe dilini seçtiysen bu işlemi yapma. Aynı işlemin alternatif yöntemidir
 * Oyun dilini oyun ayarlarından değiştirmek istemiyorsan Steam'da *Başlatma Ayarları* kısmına **`-language=HUN`**^ yazabilirsin
 * * Çeviri yüklü olmalı
