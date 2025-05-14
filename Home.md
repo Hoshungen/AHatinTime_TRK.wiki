@@ -15,5 +15,5 @@ Ana Sayfaya hoş geldiniz
 [Çevrilemeyen Metinler](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Çevrilemeyen-Metinler)
 
 ## Hızlı Bağlantılar
-* Nasıl Kuracağını biliyorsan [ZIP dosyasını indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
+* Nasıl Kuracağını biliyorsan [Güncel ZIP dosyasını indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip) / [Tüm Sürümler](https://github.com/Hoshungen/AHatinTime_TRK/releases)
 * [Hata Bildirme Formu](https://forms.gle/vUr91ZXgQam8D4LC9)
