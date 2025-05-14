@@ -31,7 +31,9 @@ Localization dizinine kurduysanız bu sorunu yaşamanız olasıdır. Oyun Türk�
 
 
 ### ?) Diğer
-Karşılaştığınız sorun üstteki başlıklarda bulunmuyorsa [Hatalar](https://steamcommunity.com/workshop/filedetails/discussion/2066537900/4698886342113099111/) kısmından yaşadığınız sorununuzu bize iletebilirsiniz
+Herhangi bir sorun varsa [Bu Başlıktan](https://steamcommunity.com/workshop/filedetails/discussion/2066537900/4698886342113099111/) sorabilirsin
+
+[Hata Bildirmek İstiyorsan tıkla](https://forms.gle/vUr91ZXgQam8D4LC9)
 
 ***
 
