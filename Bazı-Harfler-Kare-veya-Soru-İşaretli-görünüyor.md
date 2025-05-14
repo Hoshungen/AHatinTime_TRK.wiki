@@ -1,7 +1,7 @@
 ## Soruna Göre Çözüm Önerileri
 
 ### Sadece Soru İşaretli Harfler, Font değişti
-* SIK KARŞILAŞILAN HATA: **Oyun açıkken yüklemiş olabilirsiniz, oyununuzu yeniden başlatın
+* SIK KARŞILAŞILAN HATA: **Oyun açıkken yüklemiş olabilirsiniz, oyununuzu yeniden başlatın**
 * * Genelde Atölyeden yükleyenler bu durumla karşılaşıyor
 * CookedPC klasörünü yanlış bir yere yüklediniz
 * Oyunun eski (Nyakuza Metro ve Öncesi) bir sürümünü kullanıyorsunuz, çeviri yeni sürümlerle çalışmak için tasarlanmıştır (Oyunun Build sürümü etken)
