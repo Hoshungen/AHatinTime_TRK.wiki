@@ -9,3 +9,5 @@ Ana Sayfaya hoş geldiniz
 [Çeviri Testleri ve Yaşanılan Sorunlar](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Çeviri-Testleri-ve-Yaşanılan-Sorunlar)
 
 [Çeviri için Planlarım](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Çeviri-için-Planlarım)
+
+[Çevrilemeyen Metinler](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Çevrilemeyen-Metinler)
