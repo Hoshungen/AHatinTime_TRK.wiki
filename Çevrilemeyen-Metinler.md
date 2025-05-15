@@ -20,6 +20,9 @@ Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Eğ
 * Açılış Menüsünde Keyboard gibi giriş yöntemleri
 ![Menü1](https://github.com/user-attachments/assets/57241890-ab45-4d93-82f7-043ad754e111)
 
+* Pasaport
+![Passaport](https://github.com/user-attachments/assets/e894a093-e01b-4c8f-b28a-39ca59960c33)
+
 * Vanessa's Curse
 ![VCurse_CD](https://github.com/user-attachments/assets/9f1b206c-da73-4e4d-b8db-89934cfd0194)
 ![VCurse_loading](https://github.com/user-attachments/assets/a109c1e0-a578-4d99-9498-b123b4878582)
