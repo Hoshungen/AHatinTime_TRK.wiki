@@ -13,7 +13,7 @@
 ### Adım 2 Encoding Değiştirmek
 **DİKKAT! Bu işlem sonrası dosya içindeki yazılar değişebilir bu yüzden yedek al!**
 
-* **Notepad++** yazılımı üzerinden tarif ettim:
+**Notepad++** için:
 * Menü'den Encoding üzerine gel
 * **UTF-16 LE BOM** yazan seçeneğe tıkla
 * İşlem tamamlandı
