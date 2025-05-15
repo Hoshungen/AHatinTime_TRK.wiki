@@ -6,7 +6,7 @@
 * INT klasörünü kopyasını oluştur
 * Kopyasını oluşturduğun klasörü TRK olarak adlandır
 * TRK klasörününü aç (MODKLASÖRÜN/Localization/TRK)
-* İçindeki *.**INT** dosya uzantısını *.**TRK** olarak adlandır (Örneğin: collebtibles.**INT**)
+* İçindeki *.**INT** dosya uzantısını *.**TRK** olarak adlandır (Örneğin: collectibles.**INT**)
 * Yeniden adlandırdığın Dosyayı Gelişmiş bir Metin Editörüyle aç (Önerim Notepad++)
 * Adım 2'yi takip et
 
