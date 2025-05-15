@@ -1,4 +1,4 @@
-Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Benzer sorun Vanessa's Curse DLC'sinde de mevcuttur. Büyük olasılıkla ilgili String'ler eklenmemiş. Eğer bu sorunlar giderilirse çevirisi yapılabilecektir
+Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Eğer bu sorunlar giderilirse çevirisi yapılabilecektir
 
 * Camera Badge yazısı
 ![Camera Badge](https://github.com/user-attachments/assets/ec98ff27-3587-4f30-a89a-932f3a81191b)
@@ -19,3 +19,6 @@ Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Ben
 
 * Açılış Menüsünde Keyboard gibi giriş yöntemleri
 ![Menü1](https://github.com/user-attachments/assets/57241890-ab45-4d93-82f7-043ad754e111)
+
+* Vanessa's Curse
+![VCurse](https://github.com/user-attachments/assets/61d22842-9ac9-49a1-a627-422c366a89c3)
