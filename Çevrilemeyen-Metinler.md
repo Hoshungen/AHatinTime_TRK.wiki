@@ -22,3 +22,6 @@ Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Eğ
 
 * Vanessa's Curse
 ![VCurse](https://github.com/user-attachments/assets/61d22842-9ac9-49a1-a627-422c366a89c3)
+
+* Tutorial
+![VCurse_Tuto](https://github.com/user-attachments/assets/5cf75a09-24f5-4161-8167-756610c56cfe)
