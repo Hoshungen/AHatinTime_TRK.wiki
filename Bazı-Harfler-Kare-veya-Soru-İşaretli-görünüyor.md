@@ -60,6 +60,8 @@ Localization dizinine kurduysanız bu sorunu yaşamanız olasıdır. Oyun Türk�
 
 
 ### ?) Diğer
-Herhangi bir sorun varsa [Bu Başlıktan](https://steamcommunity.com/workshop/filedetails/discussion/2066537900/4698886342113099111/) sorabilirsin
+* Fontu değiştiren (Asset Replacement) başka çeviriler kurduysanız font hatalı görünebilir (Bkz: [Soru İşaretli Harfler](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Bazı-Harfler-Kare-veya-Soru-İşaretli-görünüyor#sadece-soru-i̇şaretli-harfler-font-değişti))
+
+* Herhangi bir sorun varsa [Bu Başlıktan](https://steamcommunity.com/workshop/filedetails/discussion/2066537900/4698886342113099111/) sorabilirsin
 
 [Hata Bildirmek İstiyorsan tıkla](https://forms.gle/vUr91ZXgQam8D4LC9)
