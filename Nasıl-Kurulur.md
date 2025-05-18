@@ -35,6 +35,7 @@ Bu işlemi kolaylaştırmak için seçmeniz gereken butonları Türkçeye çevir
 ### ÖZELLİKLE ZIP FORMATINDA İNDİRENLER İÇİN
 * **Çeviriyi oyunun Nyakuza Metro ve Önceki (2019-17) sürümlerinde kullanacaksanız** bu **ÇEVİRİYİ KULLANMAYIN**
 * **ÇEVİRİNİN ESKİ SÜRÜMLERİNİ KULLANMAYIN.**
+* Yoksa [Bu 2 Hata ile Karşılaşabilirsin](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Bazı-Harfler-Kare-veya-Soru-İşaretli-görünüyor#soruna-göre-çözüm-önerileri)
 
 * [Nasıl Kurarsın?](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#zip-sürümü)
 
