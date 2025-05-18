@@ -32,13 +32,14 @@
 
 
 
-* * Eklenti Özellikleri
-* * * Metin Efektlerini ve Parantezleri daha rahat ayırt göstermek için farklı renklerle gösterir
-* * * Kapatılmayan Parantezlerin tespit edilmesine yardımcı olur
-* * * Çeviri dosyalarının uzantılarını tanır (INT, TRK...) ve İngilizce, Türkçe dışındaki bazı dillerin uzantılarını da destekler
+**Eklenti Özellikleri**
+- Metin Efektlerini ve Parantezleri daha rahat ayırt göstermek için farklı renklerle gösterir
+- Kapatılmayan Parantezlerin tespit edilmesine yardımcı olur
+- Çeviri dosyalarının uzantılarını tanır (INT, TRK...) ve İngilizce, Türkçe dışındaki bazı dillerin uzantılarını da destekler
+- Çeviri dosyalarında olan başlıklar ve metin efektleri eklenmiştir
 
-* * Nasıl Kurulur?
-* * * Notepad++'i aç → Üstteki Language ye tıkla → User Defined Language → Define your language... → Import... → Üstteki Verdiğim Dosyaya tıkla → Import Successful diyorsa eklenti kurulmuştur
+**Nasıl Kurulur?**
+- Notepad++'i aç → Üstteki Language ye tıkla → User Defined Language → Define your language... → Import... → Üstteki Verdiğim Dosyaya tıkla → Import Successful diyorsa eklenti kurulmuştur
 
 ### INT Dosyan Yok
 * Mod oluşturduğun klasörüne gel (modinfo.ini'yi bul)
