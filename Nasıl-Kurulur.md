@@ -1,16 +1,16 @@
 ## Steam Atölyesi
 - [Steam Atölyesinden **Abone Ol** tuşuna bas](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
-- ADIM 2 ye geç
+- [Oyun içi Yapılacak](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur/_edit#oyun-içi-yapılacak) adımı takip et
 
 ## ZIP Sürümü
 GOG gibi Steam dışı bir yerden indirdiysen uygula. Oyuna Steam'dan sahipsen atla
 - [ZIP dosyasını indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip) ve dosyayı aç
 - **TurkceCeviri** klasörünü **`HatinTime\HatinTimeGame\Mods`** dizinine yerleştir
-- ADIM 2 ye geç
+- [Oyun içi Yapılacak](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur/_edit#oyun-içi-yapılacak) adımı takip et
 
 ## Ek
 
-### ADIM 2
+### Oyun içi Yapılacak
 Bu işlemi kolaylaştırmak için seçmeniz gereken butonları Türkçeye çevirdim
 - **BANA TIKLA** yazan yerlere tıkla
 - **Dil Ayarını Buradan Değiştiriyorsunuz** yazısına tıkla
