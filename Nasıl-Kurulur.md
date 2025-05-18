@@ -18,6 +18,8 @@ Bu işlemi kolaylaştırmak için seçmeniz gereken butonları Türkçeye çevir
 - Bundan başka işlem yapmana gerek yok
 
 ***
+***
+***
 
 ### Mods Klasörü Yok Mu?
 * **HatinTime\HatinTimeGame** dizinine gel
