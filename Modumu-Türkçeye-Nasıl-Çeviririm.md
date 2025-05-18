@@ -28,7 +28,15 @@
 ***
 
 ### Localization Dosyalarını Düzenlemek için Yardımcı Eklenti
-* Oyun dosyalarını çevirirken başlıkları ve metinleri daha rahat ayırt etmek amacıyla Notepad++ için küçük bir eklenti hazırladım. Bu sayede kapatılmayan parantezleri görebilecek; efektleri ve yazıları daha rahat ayırt edebileceksin. Çeviri dosyalarının uzantılarını kendiliğinden tanır (INT, TRK...) İncelemek için [Burayı tıklayabilirsin](https://github.com/Hoshungen/AHatinTime_TRK/blob/AnaDizin/Hoshungen's%20AHIT%20Localization%20Files%20Editing%20Helper.xml)
+* Oyun dosyalarını çevirirken başlıkları ve metinleri daha rahat ayırt etmek amacıyla Notepad++ için küçük bir eklenti hazırladım. Bu sayede kapatılmayan parantezleri görebilecek; efektleri ve yazıları daha rahat ayırt edebileceksin. İncelemek için [İncelemek ve İndirmek için Buraya tıkla](https://github.com/Hoshungen/AHatinTime_TRK/blob/AnaDizin/Hoshungen's%20AHIT%20Localization%20Files%20Editing%20Helper.xml)
+
+
+
+* * Eklenti Özellikleri
+* * * Metin Efektlerini ve Parantezleri daha rahat ayırt göstermek için farklı renklerle gösterir
+* * * Kapatılmayan Parantezlerin tespit edilmesine yardımcı olur
+* * * Çeviri dosyalarının uzantılarını tanır (INT, TRK...) ve İngilizce, Türkçe dışındaki bazı dillerin uzantılarını da destekler
+
 * * Nasıl Kurulur?
 * * * Notepad++'i aç → Üstteki Language ye tıkla → User Defined Language → Define your language... → Import... → Üstteki Verdiğim Dosyaya tıkla → Import Successful diyorsa eklenti kurulmuştur
 
