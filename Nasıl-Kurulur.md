@@ -28,9 +28,8 @@ Bu işlemi kolaylaştırmak için seçmeniz gereken butonları Türkçeye çevir
 * ZIP içindeki **TurkceCeviri** klasörünü **Mods** dizinine yerleştir
 
 ### İndirdiğiniz Sürümü Kontrol Etme
-* İndirdiğin sürümü kontrol etmek için **modinfo.ini** dosyasındaki **version="** kısmını aratabilirsin.
-* * Veya oyun içindeki Modlar seçeneğinden **Türkçe Çeviri** ye tıklayıp buradan da görebilirsin
-* [Sürümler/Releases](https://github.com/Hoshungen/AHatinTime_TRK/releases) bölümünden indireceğin sürümü inceleyebilirsin
+* İndirdiğin sürümü oyun içinden menü seçeneklerindeki Modlar kısmından **Türkçe Çeviriye** tıklarsan görebilirsin
+* * Veya TurkceCeviri içindeki **modinfo.ini** dosyasındaki **version="** kısmını aratıp görebilirsin
 * Çeviri Nyakuza Metro ve Öncesi oyun sürümlerini (2019-17) desteklemez. Build sürümü farklı olacağından sorun yaşarsın
 
 ### ÖZELLİKLE ZIP FORMATINDA İNDİRENLER İÇİN
