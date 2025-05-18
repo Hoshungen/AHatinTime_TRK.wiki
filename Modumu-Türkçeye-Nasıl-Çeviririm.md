@@ -23,6 +23,10 @@
 * Yaptığın mod çevirisini Çeviriyi kullanan herkes Türkçe oynayabilir
 * Çeviri hakkında soru(ları)n varsa yardımcı olabilirim. Teşekkür edeceksen de buradayım
 
+***
+***
+***
+
 ### INT Dosyan Yok
 * Mod oluşturduğun klasörüne gel (modinfo.ini'yi bul)
 * Localization klasörünün oluşturulmuş olması gerek, tıkla
