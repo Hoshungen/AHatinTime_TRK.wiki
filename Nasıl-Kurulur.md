@@ -29,7 +29,7 @@ Bu işlemi kolaylaştırmak için seçmeniz gereken butonları Türkçeye çevir
 
 ### İndirdiğiniz Sürümü Kontrol Etme
 * İndirdiğin sürümü oyun içinden menü seçeneklerindeki Modlar kısmından **Türkçe Çeviriye** tıklarsan görebilirsin
-* * Veya **TurkceCeviri** klasöründeki **modinfo.ini** dosyasındaki **version="** kısmını aratıp görebilirsin
+* * Veya **TurkceCeviri** klasöründeki **modinfo.ini** dosyasındaki **`version="`** kısmını aratıp görebilirsin
 * Çeviri Nyakuza Metro ve Öncesi oyun sürümlerini (2019-17) desteklemez. Build sürümü farklı olacağından sorun yaşarsın
 
 ### ÖZELLİKLE ZIP FORMATINDA İNDİRENLER İÇİN
@@ -40,6 +40,4 @@ Bu işlemi kolaylaştırmak için seçmeniz gereken butonları Türkçeye çevir
 
 ### Gereksiz Bilgiler
 Oyun ayarlarından Türkçe dilini seçtiysen bu işlemi yapma. Aynı işlemin alternatif yöntemidir
-* Oyun dilini oyun ayarlarından değiştirmek istemiyorsan Steam'da *Başlatma Ayarları* kısmına **`-language=HUN`**^ yazabilirsin
-* * Çeviri yüklü olmalı
-* * ^ TRK formatı yeni sürümde eklenecek
+* Oyun dilini oyun ayarlarından değiştirmek istemiyorsan Steam'da *Başlatma Ayarları* kısmına **`-language=HUN`** yazabilirsin
