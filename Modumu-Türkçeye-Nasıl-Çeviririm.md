@@ -33,7 +33,7 @@
 
 
 **Eklenti Özellikleri**
-- Metin Efektlerini ve Parantezleri daha rahat ayırt göstermek için farklı renklerle gösterir
+- Metin Efektlerini ve Parantezleri daha iyi ayırt etmesine yardımcı olmak için farklı renklerle gösterir
 - Kapatılmayan Parantezlerin tespit edilmesine yardımcı olur
 - Çeviri dosyalarının uzantılarını tanır (INT, TRK...) ve İngilizce, Türkçe dışındaki bazı dillerin uzantılarını da destekler
 - Çeviri dosyalarında olan başlıklar ve metin efektleri eklenmiştir
