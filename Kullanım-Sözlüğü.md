@@ -1,6 +1,6 @@
-### Oyun ile İlgili Tabirler
-
 Kendim için yaptım kullanıcıların okumasına gerek yok
+
+### Oyun ile İlgili Tabirler
 
 | İngilizce | Türkçe |
 | ------------- | ------------- |
