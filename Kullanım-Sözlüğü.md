@@ -9,12 +9,12 @@
 | Chapter | Bölüm |
 | HUB | Salon |
 | Act | Perde |
-| Contract | Sözleşme |
+| Contract | 1: Sözleşme 2: Anlaşma |
 | Deathwish | Son İstek |
 | Challenge Road | Meydan Okuma |
 | Free Roam | Gezinti |
 | Co-op | Kooperatif |
-| DLC | İndirilebilir İçerik // DLC |
+| DLC | 1: DLC 2: İndirilebilir İçerik |
 | collect-a-thon | topla-bi-ton |
 | Assist Mode | Yardım Modu |
 | Leaderboard | Lider Tablosu |
@@ -23,6 +23,7 @@
 | Mafia of Cooks | Aşçı Mafyalar |
 |  |  |
 | Dead Bird Studio | Dead Bird Stüdyosu |
+| Dead Bird Studios | Dead Bird Stüdyoları |
 | Conductor | Kondüktör |
 | Peck neck | Gaga kafa |
 | The Express Owl | Tren Baykuşu |
@@ -42,6 +43,9 @@
 |  |  |
 | Pon | Pon |
 | Relic | Kalıntı |
+| Snatcher Token | Snatcher Jetonu |
+| Snatcher Tokens | Snatcher Jetonları |
+|  |  |
 | Yarn Ball | Yumak Topu |
 | Sprint Yarn | Koşu Yumağı |
 | Time Stopping Yarn | Zaman Durduran Yumak |
@@ -50,6 +54,7 @@
 | Prize | Ödül |
 | Time Piece | Zaman Parçası |
 | Time Rift | Zaman Yarığı |
+| Rift Collapse | Yarık Çöküşü |
 | Controller | Oyun Kolu |
 | Online Party | Çevrimiçi Parti |
 | Sticker | Çıkartma |
