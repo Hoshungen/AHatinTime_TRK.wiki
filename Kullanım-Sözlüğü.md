@@ -12,7 +12,7 @@
 | Contract | 1: Sözleşme 2: Anlaşma |
 | Deathwish | Son İstek |
 | Challenge Road | Meydan Okuma |
-| Free Roam | Gezinti |
+| Free Roam | (Özgür) Gezinti |
 | Co-op | Kooperatif |
 | DLC | 1: DLC 2: İndirilebilir İçerik |
 | collect-a-thon | topla-bi-ton |
