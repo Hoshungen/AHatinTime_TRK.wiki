@@ -46,5 +46,11 @@ Oyun ayarlarından Türkçe dilini seçtiysen bu işlemi yapma. Aynı işlemin a
 ####
 
 ## tl; dr
-- steam kullanıyorsan [abone ol buna](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
-- 
+steam
+- steamdan [abone ol buna](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
+- seç oyun içinden Türkçeyi
+
+diğer
+- [indir bunu](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
+- çıkart ziptekileri HatinTimeGame/Mods dizinine
+- seç oyun içinden Türkçeyi
