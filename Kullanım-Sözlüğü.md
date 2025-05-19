@@ -22,7 +22,8 @@ Kendim için yaptım kullanıcıların okumasına gerek yok
 | Leaderboard | Lider Tablosu |
 |  |  |
 | Mafia Town | Mafya Şehri |
-| Mafia of Cooks | Aşçı Mafyalar |
+| Mafia of Cooks | Aşçı Mafya'lar |
+| Mafia HQ | Mafya Üssü |
 |  |  |
 | Dead Bird Studio | Dead Bird Stüdyosu |
 | Dead Bird Studios | Dead Bird Stüdyoları |
