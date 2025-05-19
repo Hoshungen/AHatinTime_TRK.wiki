@@ -6,8 +6,8 @@
 | Bow Kid | Tokalı Çocuk |
 | Mustache Girl | Bıyıklı Kız |
 |  |  |
-| Chapter | Bölüm |
 | HUB | Salon |
+| Chapter | Bölüm |
 | Act | Perde |
 | Contract | 1: Sözleşme 2: Anlaşma |
 | Deathwish | Son İstek |
