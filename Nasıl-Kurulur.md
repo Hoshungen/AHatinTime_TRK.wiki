@@ -47,7 +47,7 @@ Oyun ayarlarından Türkçe dilini seçtiysen bu işlemi yapma. Aynı işlemin a
 
 ## tl; dr
 steam
-- steamdan [abone ol buna](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
+- [abone ol buna](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
 - seç oyun içinden Türkçeyi
 
 diğer
