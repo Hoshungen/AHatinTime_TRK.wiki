@@ -1,5 +1,7 @@
 ### Oyun ile İlgili Tabirler
 
+Kendim için yaptım kullanıcıların okumasına gerek yok
+
 | İngilizce | Türkçe |
 | ------------- | ------------- |
 | Hat Kid | Şapkalı Çocuk |
