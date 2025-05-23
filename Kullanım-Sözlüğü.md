@@ -30,7 +30,7 @@ Kendim için yaptım kullanıcıların okumasına gerek yok
 | Conductor | Kondüktör |
 | Peck neck | Gaga kafa |
 | The Express Owl | Tren Baykuşu |
-| CAW (Crow Agent Watch) | KARGA (Karga Araştırma Raporlama Gözlemleme Ajansı) |
+| CAW (Crow Agent Watch) | KARGA (Karga Araştırma Gözlemleme Ajansı) |
 | fellow Express Owl | (Dost) Tren Baykuşu dostum |
 | Movie Prop | Film Dekoru |
 |  |  |
