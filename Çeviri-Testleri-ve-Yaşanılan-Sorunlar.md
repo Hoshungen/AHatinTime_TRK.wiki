@@ -9,7 +9,7 @@
 * **Örnek Hatalar:** Ana Ekranda: PRESS ANY BUTTON, Girişte: Powered by Unreal Engine, Dead Bird'de Filming in Progress, posterler, Stage 5, Studio yazısı, Mafya Şehrindeki bazı posterler
 
 ### Bazı Türkçe harfler küçük görünebilir
-Nerede Karşılaşıldı?: Kalıntılar, Edinilen Eşyalar, Bölüm Yükleme Ekranındaki Başlıklarda, Metro Yiyecek Başlıklarında
+Nerede Karşılaşıldı?: Kalıntılar, Edinilen Eşyalar, Bölüm Yükleme Ekranındaki Başlıklarda, Ayarlar Başlıklarında, Metro Yiyecek Başlıklarında
 * Bu hatayla karşılaşmanız pek olası değildir ancak düzeltilmeyen yerlerde bu hatayla karşılaşabilirsiniz
 * **Örnek Hatalar:** (KOşU YUMAğI, MAFYA şEHRiNE HOşGELDiN...) Bu sorunu tüm harfleri büyük yazarak düzeltmeye çalıştım
 * ÖöÜüÇç gibi harflerde herhangi bir sorun yok
