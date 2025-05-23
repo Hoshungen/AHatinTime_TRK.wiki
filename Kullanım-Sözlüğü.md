@@ -35,7 +35,7 @@ Kendim için yaptım kullanıcıların okumasına gerek yok
 | Movie Prop | Film Dekoru |
 |  |  |
 | Subcon Forest | Subcon Ormanı |
-| Vanessa's Manor | Vanessa'nın Köşkü | contracts, HatinTimeGame, snatcher_minions | Malikane yazısı sığmadığı için bu şekilde kullanıldı |
+| Vanessa's Manor | Vanessa'nın Köşkü | contracts, HatinTimeGame, snatcher_minions, (CDLC) Tag_Convos | Malikane yazısı sığmadığı için bu şekilde kullanıldı |
 | Toilet of Doom | Felaket Tuvaleti | contracts, HatinTimeGame |
 |  |  |
 | Alpine-s | Alpin-ler |
