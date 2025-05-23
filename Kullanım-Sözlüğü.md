@@ -38,6 +38,7 @@ Kendim için yaptım kullanıcıların okumasına gerek yok
 |  |  |
 | Alpine-s | Alpin-ler |
 | Twilight Bell | Alacakaranlık Çanı |
+| Twilight Path | Alacakaranlık Yolu |
 | Negative Dweller Bell(s) | Negatif Boyut Çan(ları) |
 | Lava Cake | Lav Keki |
 |  |  |
