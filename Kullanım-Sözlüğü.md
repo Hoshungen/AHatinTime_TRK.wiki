@@ -55,7 +55,8 @@ Kendim için yaptım kullanıcıların okumasına gerek yok
 |  |  |
 |  |  |
 | Vanessa's Curse | Vanessa'nın Laneti |
-| Icon Reveal | Simge Belirmesi |
+| Icon Reveal event | Simge Belirmesi etkinliği |
+| Roulette Event | Çark Etkinliği |
 |  |  |
 | Pon | Pon |
 | Relic | Kalıntı |
