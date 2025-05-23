@@ -41,6 +41,14 @@ Kendim için yaptım kullanıcıların okumasına gerek yok
 | Negative Dweller Bell(s) | Negatif Boyut Çan(ları) |
 |  |  |
 |  |  |
+| Nyakuza Metro  | Nyakuza Metrosu  |
+|  |  |
+| Yellow Overpass Station | Sarı Üstgeçit İstasyonu |
+| Green Clean Station | Temiz Yeşil İstasyonu |
+| Bluefin Tunnel | Mavi Yüzgeç Tüneli |
+| Pink Paw Manhole | Pembe Pati Rögarı|
+|  |  |
+|  |  |
 | Vanessa's Curse | Vanessa'nın Laneti |
 | Icon Reveal | Simge Belirmesi |
 |  |  |
