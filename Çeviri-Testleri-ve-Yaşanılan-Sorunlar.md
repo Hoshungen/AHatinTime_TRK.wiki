@@ -12,7 +12,7 @@
 Nerede Karşılaşıldı?: Kalıntılar, Edinilen Eşyalar, Bölüm Yükleme Ekranındaki Başlıklarda, Metro Yiyecek Başlıklarında
 * Bu hatayla karşılaşmanız pek olası değildir ancak düzeltilmeyen yerlerde bu hatayla karşılaşabilirsiniz
 * **Örnek Hatalar:** (KOşU YUMAğI, MAFYA şEHRiNE HOşGELDiN...) Bu sorunu tüm harfleri büyük yazarak düzeltmeye çalıştım
-* ÖöÜüÇç gibi farklerde herhangi bir sorun yok
+* ÖöÜüÇç gibi harflerde herhangi bir sorun yok
 
 ## [Çevrilemeyen Metinler](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Çevrilemeyen-Metinler)
 
