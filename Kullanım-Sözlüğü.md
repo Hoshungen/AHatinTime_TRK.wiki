@@ -35,6 +35,8 @@ Kendim için yaptım kullanıcıların okumasına gerek yok
 | Movie Prop | Film Dekoru |
 |  |  |
 | Subcon Forest | Subcon Ormanı |
+| Vanessa's Manor | Vanessa'nın Köşkü | contracts, HatinTimeGame |
+| Toilet of Doom | Felaket Tuvaleti | contracts, HatinTimeGame |
 |  |  |
 | Alpine-s | Alpin-ler |
 | Twilight Bell | Alacakaranlık Çanı |
