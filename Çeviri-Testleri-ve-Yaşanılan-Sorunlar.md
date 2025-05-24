@@ -1,4 +1,5 @@
 ## Test Edilen Sürümler
+Yazılar, Dokular sorunsuz görünüyor
 * Steam (Baz Alınan)
 * GOG
 
