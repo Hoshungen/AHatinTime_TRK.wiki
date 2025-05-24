@@ -1,6 +1,6 @@
 Kendim için yaptım kullanıcıların okumasına gerek yok
 
-### Oyun ile İlgili Tabirler
+### Kullanım Sözlüğü
 
 | İngilizce | Türkçe |
 | ------------- | ------------- |
@@ -108,3 +108,11 @@ Kendim için yaptım kullanıcıların okumasına gerek yok
 * * Oyun dilini oyun ayarlarından değiştirmek istemiyorsan Steam'da *Başlatma Ayarları* kısmına **`-language=HUN`** yazabilirsin
 
 * **%25** - Eski Sürümlerle kullanılmak isteniyorsa: İndirdiğiniz eski çevirinin içindeki Localization dosyasını silin, en güncel çeviriyi indirip içindeki Localization klasörünü eski çeviri klasörüne taşıyın. Dosya sonundaki uzantılar ve klasör başlığı formatla uyumlu olmalı buna göre düzenlemeniz lazım. Eski Localization dosyalarını kullanmayın
+
+* **BİLGİ** - Eski TRK Çevirileri Hangi Dosyalarda Sorun Yaşatıyordu?
+* * Alpine Skyline'ın bazı metinlerini tanımıyordu
+* * **contract_deathwish**'in tüm metinlerini tanımıyordu
+* * **Modların açıklamaları** ve mod kullandığı metinler görünmüyordu
+* * **Vanessa's Curse**'nin başlıkları görünmüyordu
+* * Günlük (**Hat_Diary**) görünmüyordu
+* * Bazı Collectibles'lar ve Bazı metinler
