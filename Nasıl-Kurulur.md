@@ -28,6 +28,7 @@ Bu işlemi kolaylaştırmak için seçmeniz gereken butonları Türkçeye çevir
 * ZIP içindeki **TurkceCeviri** klasörünü **Mods** dizinine yerleştir
 
 ### İndirdiğiniz Sürümü Kontrol Etme
+**Sürüm Formatı:** (`YIL . AY . GÜN`) (`25 . 12 . 30`)
 * İndirdiğin sürümü oyun içinden menü seçeneklerindeki Modlar kısmından **Türkçe Çeviriye** tıklarsan görebilirsin
 * * Veya **TurkceCeviri** klasöründeki **modinfo.ini** dosyasındaki **`version="`** kısmını aratıp görebilirsin
 * Çeviri Nyakuza Metro ve Öncesi oyun sürümlerini (2019-17) desteklemez. Build sürümü farklı olacağından sorun yaşarsın
