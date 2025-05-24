@@ -32,6 +32,7 @@ Kendim için yaptım kullanıcıların okumasına gerek yok
 | The Express Owl | Tren Baykuşu |
 | CAW (Crow Agent Watch) | KARGA (Karga Araştırma Gözlemleme Ajansı) |
 | fellow Express Owl | (Dost) Tren Baykuşu dostum |
+| Express Band | Tren Bandosu | scienceowls, contracts_deathwish |
 | Movie Prop | Film Dekoru |
 |  |  |
 | Subcon Forest | Subcon Ormanı |
