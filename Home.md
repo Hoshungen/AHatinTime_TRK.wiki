@@ -3,7 +3,7 @@ Ana Sayfaya hoş geldiniz
 ## Konu Başlıkları
 
 ### Temel
-- [Modun Özellikleri](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Modun-Özellikleri)
+- [Modun Özellikleri](https://github.com/Hoshungen/AHatinTime_TRK/wiki#Modun-Özellikleri)
 - [Nasıl Kurulur]( https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur)
 
 ### Diğer
