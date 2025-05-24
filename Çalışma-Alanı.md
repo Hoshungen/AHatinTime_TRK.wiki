@@ -103,7 +103,7 @@ Kendim için yaptım kullanıcıların okumasına gerek yok
 
 ***
 
-## Modunuzu Türkçeye Nasıl Çevirirsiniz
+## Modumu Türkçeye Nasıl Çeviririm
 Önce bir mod yapmadıysan bir mod oluştur. Bu işlemleri modunu bitirdikten sonra yaparsın. Modu test ederken INT (İngilizce-INTernational) formatıyla test etmen gerekecek çünkü herkes bu dili kullanıyor
 
 ### INT Dosyan Var
