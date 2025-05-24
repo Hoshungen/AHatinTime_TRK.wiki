@@ -96,3 +96,11 @@ Kendim için yaptım kullanıcıların okumasına gerek yok
 | Rozet Satıcısı | Young one | Genç |
 | Gemi Kaptanı | Pup | Delikanlı |
 | Gemideki Foklar | Miss | Hanfendi |
+
+
+***
+
+
+### Arşiv, DangerZone, Yine de Bulunsun
+**UYARI:** Çeviri modu oyun deneyimini arttırmak için var, baltalamak için değil. Burada kastedilen-anlatılan şeyleri ne yaptığınızı biliyorsanız uygulayın. Yoksa uygulamayın!
+* Eski Sürümlerle kullanılmak isteniyorsa: Çevirinin eski sürümü içindeki Localization dosyasını silin, en güncel çeviriyi indirip içindeki Localization klasörünü eski çeviri klasörüne taşıyın. Dosya sonundaki uzantılar ve klasör başlığı formatla uyumlu olmalı buna göre düzenlemeniz lazım. Kolaya kaçıp eski çevirideki Localization dosyalarını kullanmayın lütfen
