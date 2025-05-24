@@ -9,7 +9,6 @@ Ana Sayfaya hoş geldiniz
 ### Diğer
 - [Bazı Harfler Kare veya Soru İşaretli Görünüyor](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Bazı-Harfler-Kare-veya-Soru-İşaretli-görünüyor)
 - [Çeviri Testleri ve Yaşanılan Sorunlar](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Çeviri-Testleri-ve-Yaşanılan-Sorunlar)
-- [Modumu Nasıl Türkçe Yaparım?](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Modumu-Türkçeye-Nasıl-Çeviririm)
 
 ## Hızlı Bağlantılar
 - [Güncel ZIP dosyasını indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip) / [Tüm Sürümler](https://github.com/Hoshungen/AHatinTime_TRK/releases)
