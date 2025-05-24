@@ -17,6 +17,11 @@ Nerede Karşılaşıldı?: Kalıntılar, Edinilen Eşyalar, Bölüm Yükleme Ekr
 * Bu hatayla karşılaşmanız pek olası değildir ancak düzeltilmeyen yerlerde bu hatayla karşılaşabilirsiniz
 * **Örnek Hatalar:** (KOşU YUMAğI, MAFYA şEHRiNE HOşGELDiN...) - ÖöÜüÇç gibi harflerde herhangi bir sorun yok
 
+## Başka Modlar Türkçe Metinleri İngilizce Yapabilir
+* Genelde rastlanmaz ancak bazı modlar bu sorunu yaşatabilir. Metinler Türkçe yerine İngilizce görünür
+* * Nedeniyse modu yapan kişinin oyunda varolan Localization metinlerini moduna eklemiş olmasıdır. Bunlar silindiğinde sorun düzelir
+* * Veya HUD, UI menüsünü etkileyecek bir mod yapmış olup bu mod kendine özel metinler kullandığı için gözükmeyebilir. Localization dosyasında bu metinler varsa çevrilebilir, yoksa çevrilemez
+
 ## [Çevrilemeyen Metinler](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Çevrilemeyen-Metinler)
 
 ## Diğer
