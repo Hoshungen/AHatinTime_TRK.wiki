@@ -1,5 +1,7 @@
-## Test Edilen Sürümler
-Yazılar, Dokular sorunsuz görünüyor
+# Yaşanabilecek Sorunlar
+
+## Test Edilmiş Sürümler
+Metinler, Dokular sorunsuz görünüyor
 * Steam (Baz Alınan)
 * GOG
 
