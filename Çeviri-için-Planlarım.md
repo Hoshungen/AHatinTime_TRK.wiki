@@ -1,2 +1,0 @@
-- TRK formatı artık hatasız görünüyor, bu yüzden playtesting'den sonra bu formata geçireceğim
-- Yeni doku çevirileri yapılabilir
