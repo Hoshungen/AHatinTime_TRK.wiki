@@ -44,9 +44,10 @@ Yazılar kare veya soru işaretli görünebilir, oyununuz bir süre sonra çöke
 
 ### 3) Oyunun Eski Sürümünü Kullanıyorsun
 Nyakuza Metro ve öncesi sürümlerde bu sorunla karşılaşılmıştı
-* Çevirinin yeni sürümleri oyunun eski sürümlerinde de çalışır. (Nyakuza Metro ve Öncesi Sürümler hariç)
-* Modun Cooked edildiği Build ile ilgili.
-* Oyunun eski sürümleri güncel Cooked edilmiş modlarla sorun yaşadığı için göstermez. Build sürümünü değiştirmeniz veya oyununuzun sürümüne uygun AHIT Modding Tools ile Cook etmeniz gerekiyor
+* Çevirinin yeni sürümleri oyunun bazı eski sürümlerinde de çalışır. (2017-2019 ve daha eski sürümler hariç)
+* Oyunun eski sürümleri güncel Cooked edilmiş modlarla sorun yaşadığı için göstermez. Build sürümünü değiştirmeniz veya oyununuzun sürümüne uygun AHIT Modding Tools ile Recook etmeniz gerekiyor.
+* * Unutmadan, bu mod oyunun güncel sürümleriyle kullanılmak için tasarlanmıştır. Oyunun eski sürümlerinde çalışacağını garanti etmez. Bu çevirinin eski sürümlerini indirirseniz güncellenmemiş çeviriler kullanırsınız, hatalı eksik metinlerle karşılaşırsınız. Uğraşmak istemiyorsanız oyunun güncel sürümünü yükleyip bu modu kullanın. Oyunun eski sürümünü kullanacaksanız, çeviriyi yükleyebilirsiniz ama çeviri düzgün çalışmıyorsa kullanmayın. Oyunun Steam ve GOG sürümlerinde mod, çeviriler ve dokular kusursuz çalışmaktadır.
+* * * Çeviriyi belki INT formatında paylaşırım ama bilin ki; oyun halen güncelleme alıyor, oyun Türkçe karakterleri kısmen desteklediğinden buna göre tüm bu harfleri düzeltmem gerekecek, dokular çevrilemeyecek hem de güncelleme geldiğinde metin değiştireceğim zaman iki modda da eş zamanlı değiştirmem gerekecek, belki oyununuzda görünmeyececek (çünkü eski sürümler çıkartılan-farklı stringler kullanıyor ve bunları da çevirmem gerekiyor vs. ((Özellikle version 1.0, 2017 sürümü)) ), 2017 modları desteklemiyor bu yüzden 3 ayrı çeviri çıkartmam gerekecek. Üstüne Recook edebileceğim Modding Tools yok ve o kadar çabalayıp emeğimin karşılığını alamayacağım
 
 
 
