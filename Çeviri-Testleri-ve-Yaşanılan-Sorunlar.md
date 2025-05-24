@@ -1,3 +1,7 @@
+## Test Edilen Sürümler
+* Steam (Baz Alınan)
+* GOG
+
 ## Beklenmeyen Hatalar
 ### Kamerayla Çekim Yaparken Donma Sorunu
 * Çeviriyi ne kadar test etsem de bazı Materyalleri yanlış aktardığım için kamerayla çekim yaptığınız sırada oyununuz donabilir. Bu beklenmeyen bir hatadır, bu sorunla karşılaştığınız yerleri bildirirseniz düzelteceğim. Eğer sorun yaşanmaya devam ediyorsa bu materyali devre dışı bırakacağım
