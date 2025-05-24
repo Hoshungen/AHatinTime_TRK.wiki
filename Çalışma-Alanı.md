@@ -1,5 +1,9 @@
 Kendim için yaptım kullanıcıların okumasına gerek yok
 
+### Çeviri Planlarım
+- TRK formatı artık hatasız görünüyor, bu yüzden playtesting'den sonra bu formata geçireceğim
+- Yeni doku çevirileri yapılabilirim
+
 ### Kullanım Sözlüğü
 
 | İngilizce | Türkçe |
