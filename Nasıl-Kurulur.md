@@ -40,10 +40,6 @@ Bu işlemi kolaylaştırmak için seçmeniz gereken butonları Türkçeye çevir
 
 * [Nasıl Kurarsın?](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#zip-sürümü)
 
-### Gereksiz Bilgiler
-Oyun ayarlarından Türkçe dilini seçtiysen bu işlemi yapma. Aynı işlemin alternatif yöntemidir
-* Oyun dilini oyun ayarlarından değiştirmek istemiyorsan Steam'da *Başlatma Ayarları* kısmına **`-language=HUN`** yazabilirsin
-
 ####
 
 ## tl; dr
