@@ -101,6 +101,10 @@ Kendim için yaptım kullanıcıların okumasına gerek yok
 ***
 
 
-### Arşiv, DangerZone, Yine de Bulunsun
-**UYARI:** Çeviri modu oyun deneyimini arttırmak için var, baltalamak için değil. Burada kastedilen-anlatılan şeyleri ne yaptığınızı biliyorsanız uygulayın. Yoksa uygulamayın!
-* Eski Sürümlerle kullanılmak isteniyorsa: Çevirinin eski sürümü içindeki Localization dosyasını silin, en güncel çeviriyi indirip içindeki Localization klasörünü eski çeviri klasörüne taşıyın. Dosya sonundaki uzantılar ve klasör başlığı formatla uyumlu olmalı buna göre düzenlemeniz lazım. Kolaya kaçıp eski çevirideki Localization dosyalarını kullanmayın lütfen
+## Arşiv, Gereksiz, Yine de Bulunsun
+**UYARI:** Çeviri modu oyun deneyimini arttırmak için var, baltalamak için değil. Uğraşınız sonuç vermeyebilir Burada kastedilen-anlatılan şeyleri ne yaptığınızı biliyorsanız uygulayın. Yoksa denemeyin!
+
+* **%100** - Oyun ayarlarından Türkçe dilini seçtiysen bu işlemi yapma. Aynı işlemin alternatif yöntemidir
+* * Oyun dilini oyun ayarlarından değiştirmek istemiyorsan Steam'da *Başlatma Ayarları* kısmına **`-language=HUN`** yazabilirsin
+
+* **%25** - Eski Sürümlerle kullanılmak isteniyorsa: İndirdiğiniz eski çevirinin içindeki Localization dosyasını silin, en güncel çeviriyi indirip içindeki Localization klasörünü eski çeviri klasörüne taşıyın. Dosya sonundaki uzantılar ve klasör başlığı formatla uyumlu olmalı buna göre düzenlemeniz lazım. Eski Localization dosyalarını kullanmayın
