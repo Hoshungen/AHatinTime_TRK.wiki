@@ -1,5 +1,8 @@
 # İndirmeler
+* [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
+* [ZIP Formatı](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
 
+# Nasıl Kurulur
 ## Steam Atölyesi
 - [Steam Atölyesinden **Abone Ol** tuşuna bas](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
 - [Oyun içi Yapılacak](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak) adımı takip et
