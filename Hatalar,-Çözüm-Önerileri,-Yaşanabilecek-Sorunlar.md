@@ -14,7 +14,8 @@
 ![Encoding](https://github.com/user-attachments/assets/028dc769-a5a7-4ef4-afa2-06b0d69b7d2e)
 
 ### Hiç Türkçe Metin Göremiyorum
-Oyunun eski bir sürümünü kullanıyorsun. Oyunun güncel bir sürümünü edin
+* Oyunun eski bir sürümünü kullanıyorsun ve modu tanımıyor. Oyunun güncel bir sürümünü edin
+* Yanlış bir klasöre kurmuş olabilirsin
 
 ***
 
