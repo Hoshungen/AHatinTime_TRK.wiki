@@ -4,7 +4,6 @@
 * SIK KARŞILAŞILAN HATA: **Oyun açıkken yüklemiş olabilirsiniz, oyununuzu yeniden başlatın**
 * * Genelde Atölyeden yükleyenler bu durumla karşılaşıyor
 * * * Oyun sırasında yüklenirse Font ve Dokuları değiştiremeyecektir
-* CookedPC klasörünü yanlış bir yere yüklediniz
 * Oyunun eski (2017-2019) bir sürümünü kullanıyorsunuz, çeviri yeni sürümlerle çalışmak için tasarlanmıştır (Oyunun Build sürümü etken)
 ![CookedPC](https://github.com/user-attachments/assets/e38b8864-caf6-4a5a-9271-b26992e33c95)
 
@@ -50,6 +49,7 @@ Localization dizinine kurduysanız bu sorunu yaşamanız olasıdır. Oyun Türk�
 
 ### ?) Diğer
 * Fontu değiştiren (Asset Replacement) başka çeviriler kurduysanız font hatalı görünebilir (Bkz: [Soru İşaretli Harfler](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Hatalar,-Çözüm-Önerileri,-Yaşanabilecek-Sorunlar#rastgele-semboller-ve-kare-soru-i̇şaretli-harfler))
+* CookedPC klasörü yanlış yere yüklendiyse font istendiği gibi görünmeyebilir
 
 * Herhangi bir sorun varsa [Bu Başlıktan](https://steamcommunity.com/workshop/filedetails/discussion/2066537900/4698886342113099111/) sorabilirsin
 
