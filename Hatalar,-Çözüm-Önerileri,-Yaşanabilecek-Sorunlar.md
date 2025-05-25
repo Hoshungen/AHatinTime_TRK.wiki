@@ -12,6 +12,9 @@
 
 ![Encoding](https://github.com/user-attachments/assets/028dc769-a5a7-4ef4-afa2-06b0d69b7d2e)
 
+### Hiç Türkçe Metin Göremiyorum
+Oyunun eski bir sürümünü kullanıyorsun. Oyunun güncel bir sürümünü edin
+
 ***
 
 ## Bazı olasılıklar ve çözüm önerileri:
@@ -38,9 +41,6 @@ Nyakuza Metro ve öncesi sürümlerde bu sorunla karşılaşılmıştı
 
 ### 4) Mods Klasörüne Kurmadınız
 Localization dizinine kurduysanız bu sorunu yaşamanız olasıdır. Oyun Türkçe Harfleri desteklemediği için modlama ile Türkçe font eklenmiştir bu yüzden mod ile birlikte kurulmalıdır
-
-### 5) Hiç Türkçe Metin Göremiyorum
-Oyunun eski bir sürümünü kullanıyorsun
 
 ### ?) Nasıl Gözükmesi Gerekiyor
 ![Menü1](https://github.com/user-attachments/assets/57241890-ab45-4d93-82f7-043ad754e111)
