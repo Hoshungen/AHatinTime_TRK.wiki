@@ -1,8 +1,7 @@
-Ana Sayfaya hoş geldiniz
+Ana sayfaya hoş geldiniz.
 
-## Konu Başlıkları
-
-### Temel
+# Konu Başlıkları
+# Temel
 - [Modun Özellikleri](https://github.com/Hoshungen/AHatinTime_TRK/wiki#Modun-Özellikleri)
 - [İndirmeler & Nasıl Kurulur?]( https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur)
 - [Yaşanabilecek Sorunlar ve Çözüm Önerileri](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Hatalar,-Çözüm-Önerileri,-Yaşanabilecek-Sorunlar)
@@ -11,12 +10,13 @@ Ana Sayfaya hoş geldiniz
 
 ***
 
-### Modun Özellikleri
-* Türkçe Font Eklendi
-* Doku Çevirileri eklendi
-* Metinler Türkçeye Çevrildi
+## Modun Özellikleri
+_A Hat in Time Türkçe Çeviri modu_, oyunun menü, diyalog, sınırlı zaman etkinlik metinlerini; dokuları ve bazı popüler modları Türkçeye çevirir.
+* Türkçe Font Eklenmiştir
+* Doku Çevirileri eklenmiştir
+* Metinler Türkçeye Çevrilmiştir
 * * Ana Oyun ve Tüm DLC'ler (Seal the Deal, Nyakuza Metro, Vanessa's Curse)
 * * * Arayüz, Menüler, Konuşmalar, Diyaloglar
 * * Sınırlı Zaman Etkinlikleri (Yaz, Kış)
 * * Atölyedeki bazı Popüler Modlar çevrildi
-* Mod çevirileri destekleniyor
+* Mod çevirileri desteklenmektedir
