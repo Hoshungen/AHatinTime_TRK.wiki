@@ -34,7 +34,7 @@ Yazılar kare veya soru işaretli görünebilir, oyununuz bir süre sonra çöke
 * [Çevirinin güncel sürümünü yükle](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur)
 
 ### 3) Oyunun Eski Sürümünü Kullanıyorsun
-Nyakuza Metro ve öncesi sürümlerde bu sorunla karşılaşılmıştı
+Oyunun 2017-2019 sürümlerinde bu sorunla karşılaşılmıştı
 * Çevirinin yeni sürümleri oyunun bazı eski sürümlerinde de çalışır. (2017-2019 ve daha eski sürümler hariç)
 * Oyunun eski sürümleri güncel Cooked edilmiş modlarla sorun yaşadığı için göstermez. Build sürümünü değiştirmeniz veya oyununuzun sürümüne uygun AHIT Modding Tools ile Recook etmeniz gerekiyor.
 * * Unutmadan, bu mod oyunun güncel sürümleriyle kullanılmak için tasarlanmıştır. Oyunun eski sürümlerinde çalışacağını garanti etmez. Bu çevirinin eski sürümlerini indirirseniz güncellenmemiş çeviriler kullanırsınız, hatalı eksik metinlerle karşılaşırsınız. Uğraşmak istemiyorsanız oyunun güncel sürümünü yükleyip bu modu kullanın. Oyunun eski sürümünü kullanacaksanız, çeviriyi yükleyebilirsiniz ama çeviri düzgün çalışmıyorsa kullanmayın. Oyunun Steam ve GOG sürümlerinde mod, çeviriler ve dokular kusursuz çalışmaktadır.
