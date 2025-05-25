@@ -9,7 +9,7 @@
 ![CookedPC](https://github.com/user-attachments/assets/e38b8864-caf6-4a5a-9271-b26992e33c95)
 
 ### Rastgele Semboller ve Kare Soru İşaretli Harfler
-* **Encoding Hatası** - Çevirinin eski sürümünü kullanıyorsunuz. Çevirinin güncel sürümünü yükleyin
+* **Encoding Hatası** - Çevirinin eski sürümünü kullanıyorsun. Çevirinin güncel sürümünü yükle
 
 ![Encoding](https://github.com/user-attachments/assets/028dc769-a5a7-4ef4-afa2-06b0d69b7d2e)
 
