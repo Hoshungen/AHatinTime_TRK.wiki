@@ -12,7 +12,7 @@ Ana sayfaya hoş geldiniz.
 
 ## Modun Özellikleri
 _A Hat in Time Türkçe Çeviri modu_, oyunun menü, diyalog, sınırlı zaman etkinlik metinlerini; dokuları ve bazı popüler modları Türkçeye çevirir.
-* Türkçe Font Eklenmiştir
+* Türkçe Fontlar Eklenmiştir
 * Doku Çevirileri eklenmiştir
 * Metinler Türkçeye Çevrilmiştir
 * * Ana Oyun ve Tüm DLC'ler (Seal the Deal, Nyakuza Metro, Vanessa's Curse)
