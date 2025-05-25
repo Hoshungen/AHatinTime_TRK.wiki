@@ -3,6 +3,7 @@
 ## Sadece Soru İşaretli Harfler, Font değişti
 * SIK KARŞILAŞILAN HATA: **Oyun açıkken yüklemiş olabilirsiniz, oyununuzu yeniden başlatın**
 * * Genelde Atölyeden yükleyenler bu durumla karşılaşıyor
+* * * Oyun sırasında yüklenirse Font ve Dokuları değiştiremeyecektir
 * CookedPC klasörünü yanlış bir yere yüklediniz
 * Oyunun eski (2017-2019) bir sürümünü kullanıyorsunuz, çeviri yeni sürümlerle çalışmak için tasarlanmıştır (Oyunun Build sürümü etken)
 ![CookedPC](https://github.com/user-attachments/assets/e38b8864-caf6-4a5a-9271-b26992e33c95)
