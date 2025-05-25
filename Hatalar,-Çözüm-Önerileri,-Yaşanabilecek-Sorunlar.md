@@ -48,7 +48,7 @@ Localization dizinine kurduysanız bu sorunu yaşamanız olasıdır. Oyun Türk�
 ![Menü2](https://github.com/user-attachments/assets/aa54347e-4ad8-4966-89bf-ebc6e3ec9162)
 
 ### ?) Diğer
-* Fontu değiştiren (Asset Replacement) başka çeviriler kurduysanız font hatalı görünebilir (Bkz: [Soru İşaretli Harfler](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Hatalar,-Çözüm-Önerileri,-Yaşanabilecek-Sorunlar#rastgele-semboller-ve-kare-soru-i̇şaretli-harfler))
+* Fontu değiştiren (Asset Replacement) başka çeviriler kurduysanız font hatalı görünebilir (Bkz: [Soru İşaretli Harfler](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Hatalar,-Çözüm-Önerileri,-Yaşanabilecek-Sorunlar#sadece-soru-i̇şaretli-harfler-font-değişti))
 * CookedPC klasörü yanlış yere yüklendiyse [Soru İşaretli Harfler](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Hatalar,-Çözüm-Önerileri,-Yaşanabilecek-Sorunlar#sadece-soru-i̇şaretli-harfler-font-değişti) görünebilir
 
 * Herhangi bir sorun varsa [Bu Başlıktan](https://steamcommunity.com/workshop/filedetails/discussion/2066537900/4698886342113099111/) sorabilirsin
