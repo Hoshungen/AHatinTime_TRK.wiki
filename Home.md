@@ -5,7 +5,7 @@ Ana Sayfaya hoş geldiniz
 ### Temel
 - [Modun Özellikleri](https://github.com/Hoshungen/AHatinTime_TRK/wiki#Modun-Özellikleri)
 - [Nasıl Kurulur]( https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur)
-- WIP
+- [Bazı Harfler Kare veya Soru İşaretli görünüyor](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Hatalar,-Çözüm-Önerileri,-Yaşanabilecek-Sorunlar#soruna-göre-çözüm-önerileri)
 
 ## Hızlı Bağlantılar
 - [Güncel ZIP dosyasını indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip) / [Tüm Sürümler](https://github.com/Hoshungen/AHatinTime_TRK/releases)
