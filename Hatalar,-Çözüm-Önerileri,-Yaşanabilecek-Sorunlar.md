@@ -10,7 +10,6 @@
 ### Rastgele Semboller ve Kare Soru İşaretli Harfler
 Encoding hatası
 * Çevirinin eski sürümünü kullanıyorsunuz. Çevirinin güncel sürümünü yükleyin
-* * Genelde çevirinin eski sürümünü kullananlar karşılaşıyor
 
 ![Encoding](https://github.com/user-attachments/assets/028dc769-a5a7-4ef4-afa2-06b0d69b7d2e)
 
