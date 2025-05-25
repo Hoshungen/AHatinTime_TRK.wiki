@@ -84,7 +84,7 @@ Nerede Karşılaşıldı?: Kalıntılar, Edinilen Eşyalar, Bölüm Yükleme Ekr
 * * Veya HUD, UI menüsünü etkileyecek bir mod yapmış olup bu mod kendine özel metinler kullandığı için gözükmeyebilir. Localization dosyasında bu metinler varsa çevrilebilir, yoksa çevrilemez
 
 ### Bazı Metinler Türkçeye Çevrilemiyor
-Localization dosyasında bulunmadığı için çevrilemeyen metinler olabilir, [buradan görülebilir](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Çalışma-Alanı#çevrilemeyen-metinler)
+Localization dosyasında bulunmadığı için [çevrilemeyen metinler olabilir](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Çalışma-Alanı#çevrilemeyen-metinler)
 
 ### Eski TRK formatının yaşattığı sorunlar
 Oyun eskiden TRK formatını desteklemediğinden metinleri gösterirken sorun yaşatıyordu ancak oyun artık bu formatı destekliyor
