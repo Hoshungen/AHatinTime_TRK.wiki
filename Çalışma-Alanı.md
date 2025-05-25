@@ -31,6 +31,7 @@ Kendim için yaptım kullanıcıların okumasına gerek yok
 |  |  |
 | Dead Bird Studio | Dead Bird Stüdyosu |
 | Dead Bird Studios | Dead Bird Stüdyoları |
+| Train Rush | Tren Acelesi |
 | Conductor | Kondüktör |
 | Peck neck | Gaga kafa |
 | The Express Owl | Tren Baykuşu |
