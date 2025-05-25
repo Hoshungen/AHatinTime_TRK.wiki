@@ -49,5 +49,5 @@ steam
 
 diğer
 - [indir bunu](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
-- çıkart ziptekileri HatinTimeGame/Mods dizinine
+- ziptekileri HatinTimeGame/Mods dizinine çıkart
 - oyundan Türkçeyi seç
