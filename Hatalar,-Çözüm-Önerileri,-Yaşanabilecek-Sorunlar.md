@@ -64,28 +64,35 @@ Metinler, Dokular sorunsuz görünüyor
 * Steam (Baz Alınan)
 * GOG
 
-## Beklenmeyen Hatalar
+## Beklenmeyen Sorunlar
 ### Kamerayla Çekim Yaparken Donma Sorunu
+* Hata Sıklığı: Çok Nadir, Yok
 * Çeviriyi ne kadar test etsem de bazı Materyalleri yanlış bağdaştırdığım için kamerayla çekim yaptığınız sırada oyununuz donabilir. (Infinite Loop) Bu sorunla karşılaşırsanız bildirin
 
 ## Bilinen Sorunlar
-### Bazı Türkçe dokular İngilizce görünebilir
+### Türkçe dokular İngilizce görünebilir
+* Hata Sıklığı: Yüksek
 * Oyundayken Ana Menüye dönerseniz Türkçe dokular İngilizce görünebilir
 * **Örnek Hatalar:** Ana Ekranda: PRESS ANY BUTTON, Girişte: Powered by Unreal Engine, Dead Bird'de Filming in Progress gibi...
+* Bu hataya çözüm bulamadım, mod kökenli bir sorun değil
 
 ### Bazı Türkçe harfler küçük görünebilir
 Nerede Karşılaşıldı?: Kalıntılar, Edinilen Eşyalar, Bölüm Yükleme Ekranındaki Başlıklarda, Ayarlar Başlıklarında, Metro Yiyecek Başlıklarında
+* Hata Sıklığı: Nadir
+* (CO-OP modunda test edemediğim için CO-OP modundayken bu hatayla karşılaşabilirsiniz. Sorunla karşılaşırsanız bildirin, düzelteceğim)
 * Bu hatayla karşılaşmanız pek olası değildir ancak düzeltilmeyen yerlerde bu hatayla karşılaşabilirsiniz
 * **Örnek Hatalar:** (KOşU YUMAğI, MAFYA şEHRiNE HOşGELDiN...) - ÖöÜüÇç gibi harflerde herhangi bir sorun yok
 
 ### Başka Modlar Türkçe Metinleri İngilizce Yapabilir
+* Hata Sıklığı: İndirdiğiniz Moda göre değişiyor, Nadir
 * Genelde rastlanmaz ancak bazı modlar bu sorunu yaşatabilir. Metinler Türkçe yerine İngilizce görünür
-* * Nedeniyse modu yapan kişinin oyunda varolan Localization metinlerini moduna eklemiş olmasıdır. Bunlar silindiğinde sorun düzelir
+* * Nedeniyse modu yapan kişinin oyundaki Localization metinlerini moduna eklemiş olmasıdır. Bunlar silindiğinde sorun düzelir
 * * Veya HUD, UI menüsünü etkileyecek bir mod yapmış olup bu mod kendine özel metinler kullandığı için gözükmeyebilir. Localization dosyasında bu metinler varsa çevrilebilir, yoksa çevrilemez
 
 ### Bazı Metinler Türkçeye Çevrilemiyor
 Localization dosyasında bulunmadığı için [çevrilemeyen metinler olabilir](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Çalışma-Alanı#çevrilemeyen-metinler)
 
+## Çözülen Sorunlar
 ### Eski TRK formatının yaşattığı sorunlar
 Oyun eskiden TRK formatını desteklemediğinden metinleri gösterirken sorun yaşatıyordu ancak oyun artık bu formatı destekliyor
 
