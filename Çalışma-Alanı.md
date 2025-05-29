@@ -227,7 +227,7 @@ Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Eğ
 * * dlc2_may12 = Oyun modu tanımadı
 * * tcplink = Test Etmedim
 
-* Neden Oyunun Eski Sürümler için Çeviri Çıkartmıyorum
+* Neden Oyunun Eski Sürümleri için Çeviri Çıkartmıyorum
 * * Metinlerde Türkçe karakterler eksik çıkıyor
 * * Eski sürümlerin Fontlarını ve Dokularını çeviremeyeceğim
 * * Aynı anda 3 sürüm çıkartıp bunları aynı anda güncellemek zor olacak
