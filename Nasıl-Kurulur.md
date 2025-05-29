@@ -1,5 +1,5 @@
 # Nasıl Kurulur
-## Steam Atölyesi
+## Steam
 1. [Atölyeden **Abone Ol**](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
 2. [Türkçe yazılara tıkla](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak)
 
