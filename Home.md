@@ -1,4 +1,4 @@
-Ana sayfaya hoş geldiniz.
+Wiki'nin Ana sayfasına hoş geldiniz
 
 # Konu Başlıkları
 # Temel
