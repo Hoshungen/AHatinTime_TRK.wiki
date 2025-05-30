@@ -1,4 +1,4 @@
-İndirme linki aşağıdadır
+_İndirme linki aşağıdadır_
 
 # Nasıl Kurulur
 ## Steam
