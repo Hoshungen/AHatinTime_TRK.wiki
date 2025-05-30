@@ -26,7 +26,7 @@ Seçmeniz gereken butonlar Türkçedir
 ### İndirdiğiniz Sürümü Kontrol Etme
 **Sürüm Formatı:** (`YIL . AY . GÜN`) (`25 . 12 . 30`)
 * İndirdiğin sürümü oyun içinden menü seçeneklerindeki Modlar kısmından **Türkçe Çeviri**ye tıklarsan görebilirsin
-* * Veya **TurkceCeviri** klasöründeki **modinfo.ini** dosyasındaki **`version="`** kısmını aratıp görebilirsin
+* * Veya **TurkceCeviri**'deki **modinfo.ini** dosyasında **`version="`** kısmını aratıp görebilirsin
 * NOT: Çeviri eski oyun sürümlerini (2019-17) desteklemez
 
 ### ÖZELLİKLE ZIP FORMATINDA İNDİRENLER İÇİN
