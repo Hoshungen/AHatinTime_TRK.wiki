@@ -24,7 +24,7 @@ Yazılar kare veya soru işaretli görünebilir, oyununuz bir süre sonra çöke
 
 * Modu oyun açık değilken yükle
 * Oyun açıkken yüklediysen oyunu kapatıp yeniden aç
-* Çevirinin güncel sürümünü kullan, eski sürümlerini kullanma. ([Kullandığın sürümü kontrol etmek için](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#i̇ndirdiğiniz-sürümü-kontrol-etme))
+* Çevirinin güncel sürümünü kullan, eski sürümlerini kullanma. ([Kullandığın sürümü kontrol etmek için](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#sürüme-nasıl-bakılır))
 * Çevirinin eski sürümünü kullanıyorsan [Güncel sürümünü buradan indir](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur)
 
 ### 2) Türkçe Çevirinin Eski Sürümünü Kullanıyorsun
