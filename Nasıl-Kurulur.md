@@ -1,3 +1,5 @@
+İndirme linki aşağıdadır
+
 # Nasıl Kurulur
 ## Steam
 1. [Atölyeden **Abone Ol**](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
