@@ -3,13 +3,13 @@
 # Nasıl Kurulur
 ## Steam
 1. [Atölyeden **Abone Ol**](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
-2. Türkçe yazılara tıkla ([Nasıl Yaparım?](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
+2. Türkçe yazılara tıkla ([Rehber](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
 
 ## ZIP Sürümü
 GOG gibi Steam dışı bir platformda kullanacaksan izle
 1. [Dosyayı indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
 2. ZIP'teki **TurkceCeviri** klasörünü **`HatinTime\HatinTimeGame\Mods`** dizinine çıkart
-3. Türkçe yazılara tıkla ([Nasıl Yaparım?](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
+3. Türkçe yazılara tıkla ([Rehber](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
 
 ## Ek
 
