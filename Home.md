@@ -4,8 +4,8 @@ _AHIT Türkçe Çevirinin Wiki sayfasına hoş geldiniz_
 # Temel
 - [Modun Özellikleri](https://github.com/Hoshungen/AHatinTime_TRK/wiki#Modun-Özellikleri)
 - [İndirmeler & Nasıl Kurulur?]( https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur)
-- [Yaşanabilecek Sorunlar ve Çözüm Önerileri](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Hatalar,-Çözüm-Önerileri,-Yaşanabilecek-Sorunlar)
-- - [Bazı Harfler Kare veya Soru İşaretli görünüyor](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Hatalar,-Çözüm-Önerileri,-Yaşanabilecek-Sorunlar#soruna-göre-çözüm-önerileri)
+- [Yaşanabilecek Sorunlar ve Çözüm Önerileri](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Yaşanabilecek-Sorunlar,-Çözüm-Önerileri)
+- - [Bazı Harfler Kare veya Soru İşaretli görünüyor](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Yaşanabilecek-Sorunlar,-Çözüm-Önerileri#soruna-göre-çözüm-önerileri)
 - - [Hata Bildirme Formu](https://forms.gle/vUr91ZXgQam8D4LC9)
 
 ***
