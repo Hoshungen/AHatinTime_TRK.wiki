@@ -23,7 +23,7 @@ Seçmeniz gereken butonlar Türkçedir
 - En altta **Türkçe** seçeneğini bul ve tıkla
 - Çeviriyi kullanmaya başlayabilirsiniz
 
-### Sürüm Nasıl Kontrol Edilir
+### Sürüme Nasıl Bakılır
 **Sürüm Formatı:** (`YIL . AY . GÜN`) (`25 . 12 . 30`)
 * İndirdiğin sürümü oyun içinden menü seçeneklerindeki Modlar kısmından **Türkçe Çeviri**ye tıklarsan görebilirsin
 * * Veya **TurkceCeviri**'deki **modinfo.ini** dosyasında **`version="`** kısmını aratıp görebilirsin
