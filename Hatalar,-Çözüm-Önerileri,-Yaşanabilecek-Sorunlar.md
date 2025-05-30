@@ -52,8 +52,7 @@ Localization dizinine kurduysanız bu sorunu yaşamanız olasıdır. Oyun Türk�
 * CookedPC klasörü yanlış yere yüklendiyse [Soru İşaretli Harfler](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Hatalar,-Çözüm-Önerileri,-Yaşanabilecek-Sorunlar#sadece-soru-i̇şaretli-harfler-font-değişti) görünebilir
 
 * Herhangi bir sorun varsa [Bu Başlıktan](https://steamcommunity.com/workshop/filedetails/discussion/2066537900/4698886342113099111/) sorabilirsin
-
-[Hata Bildirmek İstiyorsan tıkla](https://forms.gle/vUr91ZXgQam8D4LC9)
+veya [buradan Bildirebilirsin](https://forms.gle/vUr91ZXgQam8D4LC9)
 
 ***
 
