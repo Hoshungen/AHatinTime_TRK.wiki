@@ -1,4 +1,4 @@
-Kendim için yaptım kullanıcıların okumasına gerek yok
+_Kullanıcıların okumasına gerek yok, kendim için yazdım_
 
 ## Çeviri Planlarım
 - TRK formatı artık hatasız görünüyor, eski hatalar kalmadı; bu yüzden bu formata geçireceğim
