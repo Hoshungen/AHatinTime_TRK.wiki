@@ -1,7 +1,6 @@
 _AHIT Türkçe Çevirinin Wiki sayfasına hoş geldiniz_
 
 # Konu Başlıkları
-# Temel
 - [Modun Özellikleri](https://github.com/Hoshungen/AHatinTime_TRK/wiki#Modun-Özellikleri)
 - [İndirmeler & Nasıl Kurulur?]( https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur)
 - [Yaşanabilecek Sorunlar ve Çözüm Önerileri](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Yaşanabilecek-Sorunlar,-Çözüm-Önerileri)
@@ -10,7 +9,7 @@ _AHIT Türkçe Çevirinin Wiki sayfasına hoş geldiniz_
 
 ***
 
-## Modun Özellikleri
+## Mod Özellikleri
 _A Hat in Time Türkçe Çeviri modu_, oyunun menü, diyalog, sınırlı zaman etkinlik metinlerini; dokuları ve bazı popüler modları Türkçeye çevirir.
 * Türkçe Fontlar Eklenmiştir
 * Doku Çevirileri eklenmiştir
