@@ -12,7 +12,7 @@ GOG gibi Steam dışı bir platformda kullanacaksan izle
 ## Ek
 
 ### Oyun içi Yapılacak
-Seçmeniz gereken butonları Türkçeye çevirdim
+Seçmeniz gereken butonlar Türkçedir
 - **BANA TIKLA** yazanlara tıkla
 - **Dil Ayarını Buradan Değiştiriyorsunuz** yazısına tıkla
 - En altta **Türkçe** seçeneğini bul ve tıkla
