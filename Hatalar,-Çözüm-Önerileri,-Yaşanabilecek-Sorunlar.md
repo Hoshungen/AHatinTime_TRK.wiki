@@ -1,4 +1,4 @@
-Çeviriyi kullanırken sorun(lar) yaşayanlara yol göstermek amaçlı yazılmıştır
+_Çeviriyi kullanırken sorun(lar) yaşayanlara yol göstermek amaçlı yazılmıştır_
 
 # Soruna Göre Çözüm Önerileri
 
