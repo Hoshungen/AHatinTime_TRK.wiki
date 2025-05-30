@@ -1,10 +1,9 @@
 # Soruna Göre Çözüm Önerileri
 
 ## Sadece Soru İşaretli Harfler, Font değişti
-* SIK KARŞILAŞILAN HATA: **Oyun açıkken yüklemiş olabilirsiniz, oyununuzu yeniden başlatın**
-* * Genelde Atölyeden yükleyenler bu durumla karşılaşıyor
-* * * Oyun sırasında yüklenirse Font ve Dokuları değiştiremeyecektir
-* Oyunun eski (2017-2019) bir sürümünü kullanıyorsunuz, çeviri yeni sürümlerle çalışmak için tasarlanmıştır (Oyunun Build sürümü etken)
+* **Olasılık 1**: Oyun çalışırken yüklemiş olabilirsin, oyununu yeniden başlat
+* * Oyun çalışırken yüklenirse Metinler resimdeki gibi görünüyor
+* **Olasılık 2**: Oyunun eski (2017-2019) sürümünü kullanıyorsun, çeviri oyunun güncel sürümleriyle sorunsuz çalışır
 ![CookedPC](https://github.com/user-attachments/assets/e38b8864-caf6-4a5a-9271-b26992e33c95)
 
 ### Rastgele Semboller ve Kare Soru İşaretli Harfler
@@ -13,8 +12,7 @@
 ![Encoding](https://github.com/user-attachments/assets/028dc769-a5a7-4ef4-afa2-06b0d69b7d2e)
 
 ### Hiç Türkçe Metin Göremiyorum
-* Oyunun eski bir sürümünü kullanıyorsun ve modu tanımıyor. Oyunun güncel bir sürümünü edin
-* Yanlış bir klasöre kurmuş olabilirsin
+* Oyunun eski bir sürümünü (2017-19) kullanıyorsun ve modu tanımıyor. Oyunun güncel sürümünü edin
 
 ***
 
@@ -24,44 +22,39 @@
 Yazılar kare veya soru işaretli görünebilir, oyununuz bir süre sonra çökebilir
 * Oyunu kapatıp yeniden başlat
 
-* Modu oyun kapalıyken yükle
+* Modu oyun açık değilken yükle
 * Oyun açıkken yüklediysen oyunu kapatıp yeniden aç
-* Çeviri modunun güncel sürümünü kullan, eski sürümlerini kullanma. [Kullandığın sürümü kontrol et](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#i̇ndirdiğiniz-sürümü-kontrol-etme)
-* Eski sürümü kullanıyorsan [çevirinin güncel sürümünü yükle](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur)
+* Çevirinin güncel sürümünü kullan, eski sürümlerini kullanma. ([Kullandığın sürümü kontrol etmek için](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#i̇ndirdiğiniz-sürümü-kontrol-etme))
+* Çevirinin eski sürümünü kullanıyorsan [Güncel sürümünü buradan indir](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur)
 
 ### 2) Türkçe Çevirinin Eski Sürümünü Kullanıyorsun
-Çeviri modunun eski sürümleri, oyunun yeni sürümüyle Cooked edilmediği çalışmaz.
-* [Çevirinin güncel sürümünü yükle](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur)
+Çeviri modunun eski sürümleri, oyunun yeni sürümleriyle uyumlu çalışmaz. [Çevirinin güncel sürümünü yükle](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur)
 
 ### 3) Oyunun Eski Sürümünü Kullanıyorsun
-Oyunun 2017-2019 sürümlerinde bu sorunla karşılaşılmıştı
-* Çevirinin yeni sürümleri oyunun bazı eski sürümlerinde de çalışır. (2017-2019 ve daha eski sürümler hariç)
-* Oyunun eski sürümleri güncel Cooked edilmiş modlarla sorun yaşadığı için göstermez. Build sürümünü değiştirmeniz veya oyununuzun sürümüne uygun AHIT Modding Tools ile Recook etmeniz gerekiyor.
-* * Unutmadan, bu mod oyunun güncel sürümleriyle kullanılmak için tasarlanmıştır. Oyunun eski sürümlerinde çalışacağını garanti etmez. Bu çevirinin eski sürümlerini indirirseniz güncellenmemiş çeviriler kullanırsınız, hatalı eksik metinlerle karşılaşırsınız. Uğraşmak istemiyorsanız oyunun güncel sürümünü yükleyip bu modu kullanın. Oyunun eski sürümünü kullanacaksanız, çeviriyi yükleyebilirsiniz ama çeviri düzgün çalışmıyorsa kullanmayın. Oyunun Steam ve GOG sürümlerinde mod, çeviriler ve dokular kusursuz çalışmaktadır.
-* * * Çeviriyi belki INT formatında paylaşırım ama bilin ki; oyun halen güncelleme alıyor, oyun Türkçe karakterleri kısmen desteklediğinden buna göre tüm bu harfleri düzeltmem gerekecek, dokular çevrilemeyecek hem de güncelleme geldiğinde metin değiştireceğim zaman iki modda da eş zamanlı değiştirmem gerekecek, belki oyununuzda görünmeyececek (çünkü eski sürümler çıkartılan-farklı stringler kullanıyor ve bunları da çevirmem gerekiyor vs. ((Özellikle version 1.0, 2017 sürümü)) ), 2017 modları desteklemiyor bu yüzden 3 ayrı çeviri çıkartmam gerekecek. Üstüne Recook edebileceğim Modding Tools yok ve o kadar çabalayıp emeğimin karşılığını alamayacağım
+Oyunun 2017-2019 sürümlerinde bu sorun mevcuttur. Oyunun güncel sürümünü edin
+* * Bu mod oyunun güncel sürümleriyle kullanılmak için tasarlanmıştır. Oyunun eski sürümlerinde çalışacağını garanti etmez. Bu çevirinin eski sürümlerini indirirseniz güncellenmemiş çeviriler kullanırsınız, hatalı eksik metinlerle karşılaşabilirsiniz. Oyunun ve çevirinin güncel sürümünü kullanın
+* * Çeviriyi eski sürümler için yükleyebilirsiniz ama çeviri düzgün çalışmıyorsa kullan**MA**yın. Steam ve GOG sürümlerinde çeviriler ve dokular kusursuz çalışmaktadır.
 
 ### 4) Mods Klasörüne Kurmadınız
-Localization dizinine kurduysanız bu sorunu yaşamanız olasıdır. Oyun Türkçe Harfleri desteklemediği için modlama ile Türkçe font eklenmiştir bu yüzden mod ile birlikte kurulmalıdır
+Sadece Localization dosyalarını kurduysanız bu sorunu yaşamanız olasıdır. Oyun Türkçe Harfleri desteklemediği için modlama ile Türkçe font eklenmiştir bu yüzden mod ile birlikte kurulmalıdır
 
 ### ?) Nasıl Gözükmesi Gerekiyor
 ![Menü1](https://github.com/user-attachments/assets/57241890-ab45-4d93-82f7-043ad754e111)
 ![Menü2](https://github.com/user-attachments/assets/aa54347e-4ad8-4966-89bf-ebc6e3ec9162)
 
 ### ?) Diğer
-* Fontu değiştiren (Asset Replacement) başka çeviriler kurduysanız font hatalı görünebilir (Bkz: [Soru İşaretli Harfler](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Hatalar,-Çözüm-Önerileri,-Yaşanabilecek-Sorunlar#sadece-soru-i̇şaretli-harfler-font-değişti))
+* Fontu değiştiren (Asset Replacement) başka atölye modları kurduysanız font hatalı görünebilir (Bkz: [Soru İşaretli Harfler](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Hatalar,-Çözüm-Önerileri,-Yaşanabilecek-Sorunlar#sadece-soru-i̇şaretli-harfler-font-değişti))
+* Önceden Türkçe görünen metinler İngilizce görünüyorsa bu sorun yüklediğiniz farklı mod ile ilgilidir
 * CookedPC klasörü yanlış yere yüklendiyse [Soru İşaretli Harfler](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Hatalar,-Çözüm-Önerileri,-Yaşanabilecek-Sorunlar#sadece-soru-i̇şaretli-harfler-font-değişti) görünebilir
 
 * Herhangi bir sorun varsa [Bu Başlıktan](https://steamcommunity.com/workshop/filedetails/discussion/2066537900/4698886342113099111/) sorabilirsin
-veya [buradan Bildirebilirsin](https://forms.gle/vUr91ZXgQam8D4LC9)
+veya [Bildirebilirsin](https://forms.gle/vUr91ZXgQam8D4LC9)
 
 ***
 
 # Yaşanabilecek Sorunlar
-
 ## Test Edilmiş Sürümler
-Metinler, Dokular sorunsuz görünüyor
-* Steam (Baz Alınan)
-* GOG
+Steam ve GOG platformunda çeviri kusursuz çalışmaktadır
 
 ## Beklenmeyen Sorunlar
 ### Kamerayla Çekim Yaparken Donma Sorunu
@@ -72,13 +65,14 @@ Metinler, Dokular sorunsuz görünüyor
 ### Türkçe dokular İngilizce görünebilir
 * Hata Sıklığı: Yüksek
 * Oyundayken Ana Menüye dönerseniz Türkçe dokular İngilizce görünebilir
+* Bazen Türkçe Dokular İngilizce görünebilir
 * **Örnek Hatalar:** Ana Ekranda: PRESS ANY BUTTON, Girişte: Powered by Unreal Engine, Dead Bird'de Filming in Progress gibi...
-* Bu hataya çözüm bulamadım, mod kökenli bir sorun değil
+* Bu hataya çözüm bulamadım
 
 ### Bazı Türkçe harfler küçük görünebilir
 Nerede Karşılaşıldı?: Kalıntılar, Edinilen Eşyalar, Bölüm Yükleme Ekranındaki Başlıklarda, Ayarlar Başlıklarında, Metro Yiyecek Başlıklarında
-* Hata Sıklığı: Nadir
-* (CO-OP modunda test edemediğim için CO-OP modundayken bu hatayla karşılaşabilirsiniz. Sorunla karşılaşırsanız bildirin, düzelteceğim)
+* Hata Sıklığı: Çok Nadir
+* (CO-OP modunda test edemediğim için CO-OP modundayken bu hatayla karşılaşabilirsiniz. Bu sorunla karşılaşırsanız bildirin, düzelteceğim)
 * Bu hatayla karşılaşmanız pek olası değildir ancak düzeltilmeyen yerlerde bu hatayla karşılaşabilirsiniz
 * **Örnek Hatalar:** (KOşU YUMAğI, MAFYA şEHRiNE HOşGELDiN...) - ÖöÜüÇç gibi harflerde herhangi bir sorun yok
 
