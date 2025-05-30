@@ -42,7 +42,7 @@ Seçmeniz gereken butonlar Türkçedir
 
 ## tl; dr
 steam
-1. [abone ol](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
+1. [buna abone ol](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
 2. oyundan Türkçeyi seç
 
 diğer
