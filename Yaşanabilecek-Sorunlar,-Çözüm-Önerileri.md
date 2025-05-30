@@ -45,9 +45,9 @@ Sadece Localization dosyalarını kurduysanız bu sorunu yaşamanız olasıdır.
 ![Menü2](https://github.com/user-attachments/assets/aa54347e-4ad8-4966-89bf-ebc6e3ec9162)
 
 ### ?) Diğer
-* Fontu değiştiren (Asset Replacement) başka atölye modları kurduysanız font hatalı görünebilir (Bkz: [Soru İşaretli Harfler](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Hatalar,-Çözüm-Önerileri,-Yaşanabilecek-Sorunlar#sadece-soru-i̇şaretli-harfler-font-değişti))
-* Önceden Türkçe görünen metinler İngilizce görünüyorsa bu sorun yüklediğiniz mod ile ilgilidir. ([Daha fazla bilgi](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Hatalar,-Çözüm-Önerileri,-Yaşanabilecek-Sorunlar#başka-modlar-türkçe-metinleri-i̇ngilizce-yapabilir))
-* CookedPC klasörü yanlış yere yüklendiyse [Soru İşaretli Harfler](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Hatalar,-Çözüm-Önerileri,-Yaşanabilecek-Sorunlar#sadece-soru-i̇şaretli-harfler-font-değişti) görünebilir
+* Fontu değiştiren (Asset Replacement) başka atölye modları kurduysanız font hatalı görünebilir (Bkz: [Soru İşaretli Harfler](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Yaşanabilecek-Sorunlar,-Çözüm-Önerileri#sadece-soru-i̇şaretli-harfler-font-değişti))
+* Önceden Türkçe görünen metinler İngilizce görünüyorsa bu sorun yüklediğiniz mod ile ilgilidir. ([Daha fazla bilgi](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Yaşanabilecek-Sorunlar,-Çözüm-Önerileri#başka-modlar-türkçe-metinleri-i̇ngilizce-yapabilir))
+* CookedPC klasörü yanlış yere yüklendiyse [Soru İşaretli Harfler](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Yaşanabilecek-Sorunlar,-Çözüm-Önerileri#sadece-soru-i̇şaretli-harfler-font-değişti) görünebilir
 
 * Herhangi bir sorun varsa [Bu Konudan](https://steamcommunity.com/workshop/filedetails/discussion/2066537900/4698886342113099111/) sorabilirsin
 veya [Bildirebilirsin](https://forms.gle/vUr91ZXgQam8D4LC9)
