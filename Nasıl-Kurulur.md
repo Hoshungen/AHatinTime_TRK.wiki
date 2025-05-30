@@ -41,10 +41,10 @@ Seçmeniz gereken butonlar Türkçedir
 
 ## tl; dr
 steam
-- [abone ol](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
-- oyundan Türkçeyi seç
+1. [abone ol](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
+2. oyundan Türkçeyi seç
 
 diğer
-- [indir bunu](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
-- ziptekileri HatinTimeGame/Mods dizinine çıkart
-- oyundan Türkçeyi seç
+1. [indir bunu](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
+2. ziptekileri HatinTimeGame/Mods dizinine çıkart
+3. oyundan Türkçeyi seç
