@@ -1,4 +1,4 @@
-Wiki'nin Ana sayfasına hoş geldiniz
+AHIT Türkçe Çevirinin Wiki sayfasına hoş geldiniz
 
 # Konu Başlıkları
 # Temel
