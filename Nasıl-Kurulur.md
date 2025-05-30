@@ -11,18 +11,17 @@ GOG gibi Steam dışı bir platformda kullanacaksan izle
 2. ZIP'teki **TurkceCeviri** klasörünü **`HatinTime\HatinTimeGame\Mods`** dizinine çıkart
 3. Türkçe yazılara tıkla ([Rehber](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
 
-## Ek
+***
+***
+***
 
+## Xtra
 ### Oyun içi Yapılacak
 Seçmeniz gereken butonlar Türkçedir
 - **BANA TIKLA** yazanlara tıkla
 - **Dil Ayarını Buradan Değiştiriyorsunuz** yazısına tıkla
 - En altta **Türkçe** seçeneğini bul ve tıkla
 - Çeviriyi kullanmaya başlayabilirsiniz
-
-***
-***
-***
 
 ### İndirdiğiniz Sürümü Kontrol Etme
 **Sürüm Formatı:** (`YIL . AY . GÜN`) (`25 . 12 . 30`)
@@ -37,7 +36,9 @@ Seçmeniz gereken butonlar Türkçedir
 
 * [Nasıl Kurarsın?](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#zip-sürümü)
 
-####
+***
+***
+***
 
 ## tl; dr
 steam
