@@ -225,7 +225,7 @@ Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Eğ
 * * pre_dlc1 = Oyun açılmadığı için test edilemedi
 * * pre_dlc2 = Oyun açılmadığı için test edilemedi
 * * dlc2_may12 = Oyun modu tanımadı
-* * tcplink = Test Etmedim
+* * tcplink = Kare Harfler, Türkçe seçilemiyor
 
 * Neden Oyunun Eski Sürümleri için Çeviri Çıkartmıyorum
 * * Metinlerde Türkçe karakterler eksik çıkıyor
