@@ -223,7 +223,7 @@ Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Eğ
 * Beta Sürümleri testi
 * * version 1.0 = Modlar desteklenmiyor, Türkçe Harf testi yapmak gerekiyor, Sadece İngilizce var, Türkçe karakterlerin hepsi destekleniyor mu?
 * * pre_dlc1 = Oyun açılmadığı için test edilemedi
-* * pre_dlc2 = Oyun açılmadığı için test edilemedi
+* * pre_dlc2 = Oyun açılmadı
 * * dlc2_may12 = Oyun modu tanımadı
 * * tcplink = Kare Harfler, Türkçe seçilemiyor
 
