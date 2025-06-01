@@ -221,8 +221,8 @@ Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Eğ
 * * Bazı Collectibles'lar ve Bazı metinler
 
 * Beta Sürümleri testi
-* * version 1.0 = Modlar desteklenmiyor, Türkçe Harf testi yapmak gerekiyor, Sadece İngilizce var, Türkçe karakterlerin hepsi destekleniyor mu?
-* * pre_dlc1 = Oyun açılmadığı için test edilemedi
+* * version 1.0 = Modlar desteklenmiyor, "ÖöÜüÇç" harfleri destekleniyor
+* * pre_dlc1 = Oyun açılmadı
 * * pre_dlc2 = Oyun açılmadı
 * * dlc2_may12 = Modlar devre dışı bırakılmış
 * * tcplink = Kare Harfler, Türkçe seçilemiyor
