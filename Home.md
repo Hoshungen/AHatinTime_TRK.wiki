@@ -1,7 +1,7 @@
 _AHIT Türkçe Çevirinin Wiki sayfasına hoş geldiniz_
 
 # Konu Başlıkları
-- [Modun Özellikleri](https://github.com/Hoshungen/AHatinTime_TRK/wiki#Modun-Özellikleri)
+- Mod Özellikleri ([Aşağıda](https://github.com/Hoshungen/AHatinTime_TRK/wiki#mod-özellikleri))
 - [İndirmeler & Nasıl Kurulur?]( https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur)
 - [Yaşanabilecek Sorunlar ve Çözüm Önerileri](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Yaşanabilecek-Sorunlar,-Çözüm-Önerileri)
 
