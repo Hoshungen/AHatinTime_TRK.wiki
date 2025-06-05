@@ -23,5 +23,5 @@ _A Hat in Time Türkçe Çeviri modu_, oyunun menü, diyalog, sınırlı zaman e
 Steam kullanmıyorum, bu çeviriyi kullanabilir miyim?
 > _Elbette, çeviriyi GOG ve oyunun güncel sürümlerinde de sorunsuz şekilde kullanabilirsiniz._
 
-Bu çeviriyi oyunun eski sürümlerinde kullanabilir miyim?
+Çeviriyi oyunun eski sürümlerinde kullanabilir miyim?
 > _Çeviri oyunun eski sürümlerinde (2017-20) istendiği gibi çalışmamaktadır, bu yüzden eski sürümlerde çeviriyi kullanmanızı önermiyorum._
