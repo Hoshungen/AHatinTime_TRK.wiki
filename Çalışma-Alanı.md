@@ -1,9 +1,5 @@
 _Kullanıcıların okumasına gerek yok, kendim için yazdım_
 
-## Çeviri Planlarım
-- TRK formatı artık hatasız görünüyor, eski hatalar kalmadı; bu yüzden bu formata geçireceğim
-- Yeni doku çevirileri yapılabilirim
-
 ## Kullanım Sözlüğü
 
 | İngilizce | Türkçe |
