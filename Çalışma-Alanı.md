@@ -234,3 +234,9 @@ Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Eğ
 * * Oyunun güncel ve eski sürümleri farklı çeviriler kullanıyor
 * * Oyun halen güncelleme alıyor
 * * Enerjimi ve Zamanımı güncel çeviri için harcamak istiyorum
+
+* Çeviri Hata Tekrarı
+* * Oyun yükleme ekranında istenmeyen küçük harflerin görünmesi için BÜYÜK harfler yerine "Bu Şekilde" kullanın
+* * Çevirideki Kare harf hatası yaratmak için CookedPC klasörüne başka ad ver
+* * Localization dosyalarında Encoding sorunu oluşturmak için: Formatı UTF-8 veya ANSI yap
+* * Eski TRK format hatasını oluşturmak için LANGUAGE_CODE bölümüne oyunun desteklemediği rastgele 3 harf koy
