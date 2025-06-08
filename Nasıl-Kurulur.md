@@ -25,15 +25,16 @@ Seçmeniz gereken butonlar Türkçedir
 
 ## Dikkat Edilmesi Gerekenler Kontrol Listesi
 _Çeviriyi kurduysanız_
-* Oyun açıkken kurulmamalıdır, çalışırken kurulduysa oyun yeniden başlatılmalıdır
-* Aynı anda 2 Çeviri modu kurulu olmasın
-* * Steam'dan abone olduysanız ZIP dosyasını indirmenize gerek yoktur. Mods klasöründe de yüklü olmamalıdır
-* * ZIP ile indirdiyseniz klasörü uygun yere taşıdığınızdan emin olun
+* Oyun açıkken çeviriyi yüklemeyin, çalışırken kurulduysa oyun yeniden başlatılmalıdır
+* Aynı anda 2 çeviri modu kurulu olmasın. Steam Atölyesinden çeviriye abone olduysanız ZIP dosyasını indirmeyin. Yüklediyseniz Mods klasörünü silin. Atölyeden indirdiyseniz Çeviri otomatik olarak kendini günceller
+* ZIP dağıtımını indirdiyseniz klasörü uygun yere taşıdığınızdan emin olun
+* * ZIP dağıtımını önceden indirenler, kendi çeviri sürümünün güncel olup olmadığını kontrol etmelidir. Releases kısmından güncel sürüm bulunabilir
 
 ### Sürüme Nasıl Bakılır
 **Sürüm Formatı:** (`YIL . AY . GÜN`) (`25 . 12 . 30`)
 * İndirdiğin sürümü oyun içinden menü seçeneklerindeki Modlar kısmından **Türkçe Çeviri**ye tıklarsan görebilirsin
 * * Veya **TurkceCeviri**'deki **modinfo.ini** dosyasında **`version="`** kısmını aratıp görebilirsin
+* Güncel sürümd olduğunuzu görmek için Releases ile indirdiğiniz modinfo dosyasıyla karşılaştırabilirsiniz
 * NOT: Çeviri eski oyun sürümlerini (2019-17) desteklemez
 
 ### ÖZELLİKLE ZIP FORMATINDA İNDİRENLER İÇİN
