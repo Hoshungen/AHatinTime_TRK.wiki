@@ -23,12 +23,16 @@ Seçmeniz gereken butonlar Türkçedir
 - En altta **Türkçe** seçeneğini bul ve tıkla
 - Çeviriyi kullanmaya başlayabilirsiniz
 
-## Dikkat Edilmesi Gerekenler Kontrol Listesi
+## Kontrol Listesi
 _Çeviriyi kurduysanız_
-* Oyun açıkken çeviriyi yüklemeyin, çalışırken kurulduysa oyun yeniden başlatılmalıdır
-* Aynı anda 2 çeviri modu kurulu olmasın. Steam'den abone olduysanız ZIP dosyasını indirmeyin. İndirip kurduysanız Mods'taki TurkceCeviri klasörünü silin
-* ZIP dağıtımını indirdiyseniz klasörü uygun yere taşıdığınızdan emin olun
-* * ZIP dağıtımını önceden indirenler, kendi sürümünün güncel olup olmadığını kontrol etmelidir. Releases kısmından güncel sürüm ile sürümünüzü karşılaştırabilirsiniz
+* Steam
+* * Oyun açıkken çeviriyi yükleme, çalışırken kurduysan oyununu yeniden başlat
+* * Aynı anda 2 çeviri modu kurma. Steam'den abone olduysan ZIP dosyasını indirme, kurduysan Mods'tan TurkceCeviri'yi kaldır
+* ZIP
+* * Oyunun ve çevirinin güncel sürümünü kullan
+* * ZIP dağıtımını daha önce indirdiysen, çevirinin güncel olup olmadığını kontrol et. [Releases](https://github.com/Hoshungen/AHatinTime_TRK/releases) kısmında güncel sürüm numarasını bulabilirsin
+* Oyun İçi
+* * Ayarlardan Türkçe seçeneğini bul ve seç
 
 ### Sürüme Nasıl Bakılır
 **Sürüm Formatı:** (`YIL . AY . GÜN`) (`25 . 12 . 30`)
