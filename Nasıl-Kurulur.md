@@ -23,6 +23,13 @@ Seçmeniz gereken butonlar Türkçedir
 - En altta **Türkçe** seçeneğini bul ve tıkla
 - Çeviriyi kullanmaya başlayabilirsiniz
 
+## Dikkat Edilmesi Gerekenler Kontrol Listesi
+_Çeviriyi kurduysanız_
+* Oyun açıkken kurulmamalıdır, çalışırken kurulduysa oyun yeniden başlatılmalıdır
+* Aynı anda 2 Çeviri modu kurulu olmasın
+* * Steam'dan abone olduysanız ZIP dosyasını indirmenize gerek yoktur. Mods klasöründe de yüklü olmamalıdır
+* * ZIP ile indirdiyseniz klasörü uygun yere taşıdığınızdan emin olun
+
 ### Sürüme Nasıl Bakılır
 **Sürüm Formatı:** (`YIL . AY . GÜN`) (`25 . 12 . 30`)
 * İndirdiğin sürümü oyun içinden menü seçeneklerindeki Modlar kısmından **Türkçe Çeviri**ye tıklarsan görebilirsin
