@@ -26,9 +26,9 @@ Seçmeniz gereken butonlar Türkçedir
 ## Dikkat Edilmesi Gerekenler Kontrol Listesi
 _Çeviriyi kurduysanız_
 * Oyun açıkken çeviriyi yüklemeyin, çalışırken kurulduysa oyun yeniden başlatılmalıdır
-* Aynı anda 2 çeviri modu kurulu olmasın. Steam Atölyesinden çeviriye abone olduysanız ZIP dosyasını indirmeyin. Yüklediyseniz Mods klasörünü silin. Atölyeden indirdiyseniz Çeviri otomatik olarak kendini günceller
+* Aynı anda 2 çeviri modu kurulu olmasın. Steam'den abone olduysanız ZIP dosyasını indirmeyin. İndirip kurduysanız Mods'taki TurkceCeviri klasörünü silin
 * ZIP dağıtımını indirdiyseniz klasörü uygun yere taşıdığınızdan emin olun
-* * ZIP dağıtımını önceden indirenler, kendi çeviri sürümünün güncel olup olmadığını kontrol etmelidir. Releases kısmından güncel sürüm bulunabilir
+* * ZIP dağıtımını önceden indirenler, kendi sürümünün güncel olup olmadığını kontrol etmelidir. Releases kısmından güncel sürüm ile sürümünüzü karşılaştırabilirsiniz
 
 ### Sürüme Nasıl Bakılır
 **Sürüm Formatı:** (`YIL . AY . GÜN`) (`25 . 12 . 30`)
