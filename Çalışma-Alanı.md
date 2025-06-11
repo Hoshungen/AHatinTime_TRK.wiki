@@ -60,7 +60,7 @@ _Kullanıcıların okumasına gerek yok, kendim için yazdım_
 | Icon Reveal event | Simge Belirmesi etkinliği |
 | Roulette Event | Çark Etkinliği |
 |  |  |
-| Pon(s) | Pon(lar) --- Top(lar) |
+| Pon(s) | Top(lar) |
 | Relic | Kalıntı |
 | Snatcher Token | Snatcher Jetonu |
 | Snatcher Tokens | Snatcher Jetonları |
