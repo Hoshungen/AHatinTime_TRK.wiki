@@ -41,7 +41,7 @@ Sadece Localization dosyalarını kurduysanız bu sorunu yaşamanız olasıdır.
 
 ### ?) Nasıl Gözükmesi Gerekiyor
 ![Menü1](https://github.com/user-attachments/assets/57241890-ab45-4d93-82f7-043ad754e111)
-![Menü2](https://github.com/user-attachments/assets/aa54347e-4ad8-4966-89bf-ebc6e3ec9162)
+![3](https://github.com/user-attachments/assets/1dd1b389-631a-498a-a181-0f3540fe1813)
 
 ### ?) Diğer
 * Fontu değiştiren (Asset Replacement) başka atölye modları kurduysanız font hatalı görünebilir (Bkz: [Soru İşaretli Harfler](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Yaşanabilecek-Sorunlar,-Çözüm-Önerileri#sadece-soru-i̇şaretli-harfler-font-değişti))
