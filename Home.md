@@ -17,6 +17,7 @@ _A Hat in Time Türkçe Çeviri modu_, oyunun menü, diyalog, sınırlı zaman e
 * * Sınırlı Zaman Etkinlikleri (Yaz, Kış)
 * * Atölyedeki bazı Popüler Modlar çevrildi
 * Mod çevirileri desteklenmektedir
+* Oyunun kendisinde olmayan bazı metinler bulunup çeviriye eklenmiştir
 
 ## Soru Cevap
 
