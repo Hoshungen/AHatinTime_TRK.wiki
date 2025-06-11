@@ -6,7 +6,7 @@ _İndirme linki aşağıdadır_
 2. Türkçe yazılara tıkla ([Rehber](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
 
 ## ZIP Sürümü
-GOG gibi Steam dışı bir platformda kullanacaksan izle
+GOG gibi Steam dışı bir platformda kullanacaksan takip et
 1. [Dosyayı indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip) - ([Alternatif 1](https://drive.google.com/file/d/1O0TPNvRAi7uvLB2SzDILIwZZ85RP3N7S/view) - [Alternatif 2](https://mega.nz/file/v4xl2Apb#6AGV3bVzSWuGLpx7ShUSJmsuBakTLoKkQ_w_47ANTPo))
 
 
