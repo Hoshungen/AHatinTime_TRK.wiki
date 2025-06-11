@@ -61,6 +61,7 @@ _Kullanıcıların okumasına gerek yok, kendim için yazdım_
 | Roulette Event | Çark Etkinliği |
 |  |  |
 | Pon(s) | Top(lar) |
+| Rift Pon(s) | Yarık Top(ları) |
 | Relic | Kalıntı |
 | Snatcher Token | Snatcher Jetonu |
 | Snatcher Tokens | Snatcher Jetonları |
