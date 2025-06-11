@@ -69,8 +69,8 @@ diğer
 * **BANA TIKLA** yazan seçeneğe tıkla
 ![1](https://github.com/user-attachments/assets/4d7746be-eecc-4852-9c50-d690cbbae3d1)
 
-* **BANA TIKLA** yazan seçeneğe tıkla
+* **BANA TIKLA** yazan kutuya tıkla
 ![2](https://github.com/user-attachments/assets/0ef71c6b-709a-41e0-9a8d-552bd6cc87bc)
 
-* **Dil Ayarını Değiştirmek için buraya tıklayın** yazan seçeneğe tıkla, **Türkçe**'yi seç
+* **Dil Ayarını Değiştirmek için buraya tıklayın** yazan alana tıkla, **Türkçe**'yi seç
 ![3](https://github.com/user-attachments/assets/1dd1b389-631a-498a-a181-0f3540fe1813)
