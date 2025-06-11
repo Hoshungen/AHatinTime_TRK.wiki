@@ -206,34 +206,3 @@ Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Eğ
 * **%100** - Oyun ayarlarından Türkçe dilini seçtiysen bu işlemi yapma. Aynı işlemin alternatif yöntemidir
 * * Oyun dilini oyun ayarlarından değiştirmek istemiyorsan Steam'da *Başlatma Ayarları* kısmına **`-language=TRK`** yazabilirsin
 * * * Classes dosyası ve Localization klasöründe hangi format kullanılıyorsa
-
-* **%25** - Eski Sürümlerle kullanılmak isteniyorsa: İndirdiğiniz eski çevirinin içindeki Localization dosyasını silin, en güncel çeviriyi indirip içindeki Localization klasörünü eski çeviri klasörüne taşıyın. Dosya sonundaki uzantılar ve klasör başlığı formatla uyumlu olmalı buna göre düzenlemeniz lazım. Eski Localization dosyalarını kullanmayın
-
-* **BİLGİ** - Eski TRK Çevirileri Hangi Dosyalarda Sorun Yaşatıyordu?
-* * Alpine Skyline'ın bazı metinlerini tanımıyordu
-* * **contract_deathwish**'in tüm metinlerini tanımıyordu
-* * **Modların açıklamaları** ve mod kullandığı metinler görünmüyordu
-* * **Vanessa's Curse**'nin başlıkları görünmüyordu
-* * Günlük (**Hat_Diary**) görünmüyordu
-* * Bazı Collectibles'lar ve Bazı metinler
-
-* Beta Sürümleri testi
-* * version 1.0 = Modlar desteklenmiyor, "ÖöÜüÇç" harfleri destekleniyor
-* * pre_dlc1 = Oyun açılmadı
-* * pre_dlc2 = Oyun açılmadı
-* * dlc2_may12 = Modlar devre dışı bırakılmış
-* * tcplink = Kare Harfler, Türkçe seçilemiyor
-
-* Neden Oyunun Eski Sürümleri için Çeviri Çıkartmıyorum
-* * Metinlerde Türkçe karakterler eksik çıkıyor
-* * Eski sürümlerin Fontlarını ve Dokularını çeviremeyeceğim
-* * Aynı anda 3 sürüm çıkartıp bunları aynı anda güncellemek zor olacak
-* * Oyunun güncel ve eski sürümleri farklı çeviriler kullanıyor
-* * Oyun halen güncelleme alıyor
-* * Enerjimi ve Zamanımı güncel çeviri için harcamak istiyorum
-
-* Çeviri Hata Tekrarı
-* * Oyun yükleme ekranında istenmeyen küçük harflerin görünmesi için BÜYÜK harfler yerine "Bu Şekilde" kullanın
-* * Çevirideki Kare harf hatası yaratmak için CookedPC klasörüne başka ad ver
-* * Localization dosyalarında Encoding sorunu oluşturmak için: Formatı UTF-8 veya ANSI yap
-* * Eski TRK format hatasını oluşturmak için LANGUAGE_CODE bölümüne oyunun desteklemediği rastgele 3 harf koy
