@@ -1,5 +1,10 @@
 _Kullanıcıların okumasına gerek yok, kendim için yazdım_
 
+## Diğer
+* // // Tekil Mod
+* // /// Alt-Section
+* // //// Yorum --
+
 ## Kullanım Sözlüğü
 
 | İngilizce | Türkçe |
