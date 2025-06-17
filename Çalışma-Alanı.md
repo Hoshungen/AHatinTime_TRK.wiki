@@ -2,6 +2,7 @@ _Kullanıcıların okumasına gerek yok, kendim için yazdım_
 
 ## Diğer
 * Oyun **ÖöÜüÇçIı** harflerini desteklerken **ĞğŞşİ** harflerini desteklemiyor
+* * Bazı yerlerde ı harfini de desteklemiyor
 * ---
 * Format: Mod Başlığı - Mod ID
 * // /
