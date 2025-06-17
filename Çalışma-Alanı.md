@@ -1,7 +1,10 @@
 _Kullanıcıların okumasına gerek yok, kendim için yazdım_
 
 ## Diğer
+* Oyun **ÖöÜüÇçIı** harflerini desteklerken **ĞğŞşİ** harflerini desteklemiyor
+* ---
 * Format: Mod Başlığı - Mod ID
+* // /
 * // // Tekil Mod
 * // /// Alt-Section
 * // //// Yorum --
