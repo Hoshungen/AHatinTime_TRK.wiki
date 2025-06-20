@@ -9,7 +9,7 @@ _AHIT Türkçe Çevirinin Wiki sayfasına hoş geldiniz_
 
 ## Mod Özellikleri
 _A Hat in Time Türkçe Çeviri modu_, oyunun menü, diyalog, sınırlı zaman etkinlik metinlerini; dokuları ve bazı popüler modları Türkçeye çevirir.
-* Türkçe Fontlar eklenmiştir
+* Türkçe Fontlar eklenmiştir, Türkçe harflerin hepsini destekler
 * Doku Çevirileri eklenmiştir
 * Metinler Türkçeye çevrilmiştir
 * * Ana Oyun ve Tüm DLC'ler (Seal the Deal, Nyakuza Metro, Vanessa's Curse) çevrilmiştir
