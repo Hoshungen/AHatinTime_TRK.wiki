@@ -8,11 +8,18 @@ _İndirme linki aşağıdadır_
 ## ZIP Sürümü
 GOG gibi Steam dışı bir platformda kullanacaksan takip et
 1. [Dosyayı indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip) - ([Drive](https://drive.google.com/file/d/1O0TPNvRAi7uvLB2SzDILIwZZ85RP3N7S/view) - [MEGA](https://mega.nz/file/XpAkjbJD#hgmQQWT2nUXE7hIZYmFi9i3Pwx_uftxMkPCrD0ErdjI))
-
-
-
 2. ZIP'teki **TurkceCeviri** klasörünü **`HatinTime\HatinTimeGame\Mods`** dizinine çıkart
 3. Türkçe yazılara tıkla ([Rehber](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
+
+## ZIP INT Sürümü
+Fontun desteklenmediği, Mod desteği olmayan sürümler için çıkartılmıştır. Türkçe Font, Doku ve Mod çevirileri desteklenmez. NOT: Metinler sürüme bağlı olarak İngilizce görünebilir
+1. [Dosyayı indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/download/25.6.20/TurkceCeviri_INTFormati.zip)
+### Modlar Destekleniyorsa
+2. ZIP'teki **TurkceCeviri_INTFormati** klasörünü **`HatinTime\HatinTimeGame\Mods`** dizinine çıkart
+
+### Modlar Desteklenmiyorsa
+2. Oyunun kurulu olduğu yeri aç, **`HatinTime\HatinTimeGame`** dizinine gel, Localization (oyun) dosyalarının yedeğini al
+3. ZIP içindeki TurkceCeviri_INTFormati klasörünü aç, **Localization** klasörünü az önce geldiğin **`HatinTime\HatinTimeGame`** dizine çıkart, dosyaların hepsini değiştir
 
 ***
 ***
