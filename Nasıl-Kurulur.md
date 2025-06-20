@@ -22,7 +22,7 @@ Fontun desteklenmediği, Mod desteği olmayan sürümler için çıkartılmışt
 * 2 - Oyunun kurulu olduğu yeri aç
 * 2.3 - **`HatinTime\HatinTimeGame`** dizinine gel
 * 2.4 - Localization (oyun) dosyalarının yedeğini al
-* ---
+* - -
 * 3 - ZIP içindeki TurkceCeviri_INTFormati klasörünü aç
 * 3.1 - **Localization** klasörünü az önce geldiğin **`HatinTime\HatinTimeGame`** dizine çıkart
 * 3.2 - dosyaların hepsini değiştir
