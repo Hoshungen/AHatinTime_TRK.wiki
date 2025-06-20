@@ -20,9 +20,10 @@ _A Hat in Time Türkçe Çeviri modu_, oyunun menü, diyalog, sınırlı zaman e
 * Oyunun kendisinde olmayan bazı metinler bulunup çeviriye eklenmiştir
 
 ### INT Sürümü Hakkında
-* Bu dağıtım oyunun eski sürümlerine hitap eder. (Oyununuz **EĞER** eski sürüm **İSE** bunu kullanın! Oyunun güncel sürümleri için Doku destekli çeviriyi indirin)
+* Bu dağıtım oyunun eski sürümlerine hitap eder. (Oyununuz **EĞER** eski sürüm**SE** bunu kullanın! Oyunun güncel sürümleri için Doku destekli çeviriyi indirin)
 * * Özellikle Mod desteği olmayan ve Türkçe Harfleri desteklemeyen oyun sürümleri için çıkartılmıştır
 * Sadece Metinleri Türkçeye çevirir
+* * Metinlerin tamamı çevrilmiştir (Tüm DLC'ler ve Zaman Sınırlı Etkinlikler)
 * Türkçe harfleri kısmen destekler
 * * Desteklenen: ÖöÜüÇç
 * * Desteklenmeyen: ŞşĞğİ
