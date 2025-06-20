@@ -14,7 +14,7 @@ _A Hat in Time Türkçe Çeviri modu_, oyunun menü, diyalog, sınırlı zaman e
 * Metinler Türkçeye çevrilmiştir
 * * Ana Oyun ve Tüm DLC'ler (Seal the Deal, Nyakuza Metro, Vanessa's Curse) çevrilmiştir
 * * * Arayüz, Menüler, Diyaloglar
-* * Sınırlı Zaman Etkinlikleri (Yaz, Kış)
+* * Sınırlı Zaman (Yaz-Kış) Etkinlikleri
 * * Atölyedeki bazı Popüler Modlar çevrildi
 * Mod çevirileri desteklenmektedir
 * Oyunun kendisinde olmayan bazı metinler bulunup çeviriye eklenmiştir
