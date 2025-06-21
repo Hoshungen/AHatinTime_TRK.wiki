@@ -41,3 +41,12 @@ Steam kullanmıyorum, bu çeviriyi kullanabilir miyim?
 INT Sürümünü Kimler Kullanmalı?
 > _Oyun sürümü eski olanlar (2017-20) 
 Nostalji yapmak isteyenler kullanmalı, Modlar desteklenmiyorsa, indirilen çeviriyi ve fontu oyun algılamıyorsa kullanılmalıdır_
+
+## tl;dr
+### normal dağıtım
+* metin, doku, mod, font çevirileri
+* güncel ve yeni oyun sürümleri için
+
+### int
+* sadece metin çevirileri
+* eski oyun sürümleri için
