@@ -26,3 +26,12 @@ Türkçe Fontun desteklenmediği, Mod desteği olmayan sürümler için çıkart
 * 3 - ZIP içindeki TurkceCeviri_INTFormati klasörünü aç
 * 4 - **Localization** klasörünü az önce geldiğin **`HatinTime\HatinTimeGame`** dizine çıkart
 * 5 - dosyaların hepsini değiştir
+
+
+
+## tl;dr
+int
+1. [indir bunu](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/TurkceCeviri_INTFormati.zip)
+2. zipi **`HatinTimeGame/Mods`** dizinine çıkart
+* oyun modları desteklemiyorsa önce oyunun kurulu olduğu dizindeki Localization klasörünü yedekle
+* sonra zipteki Localization klasörünü **`HatinTime/HatinTimeGame`** dizinine çıkart, hepsini değiştir
