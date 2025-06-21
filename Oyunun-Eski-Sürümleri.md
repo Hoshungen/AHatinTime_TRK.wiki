@@ -12,10 +12,7 @@ Oyunun eski sürümleri için çıkartılan 2 çeviri dağıtımı var: INT ve I
 * * 2017 sürümünde ı harfi desteklenmiyor
 * Türkçe Font, Doku, Mod çevirilerini desteklemez
 
-### int 2017
-* sadece metin çevirileri içeriyor
-* oyunun **2017 (version 1.0)** sürümü için
-
+## Özellik Tablosu
 |              | Normal Dağıtım | INT Formatı | INT 2017 |
 |     :---     | :---: | :---: | :---: |
 | Metinler     | ✓ | ✓ | ✓* |
@@ -47,3 +44,7 @@ int
 2. zipi **`HatinTimeGame/Mods`** dizinine çıkart
 * oyun modları desteklemiyorsa önce oyunun kurulu olduğu dizindeki Localization klasörünü yedekle
 * sonra zipteki Localization klasörünü **`HatinTime/HatinTimeGame`** dizinine çıkart, hepsini değiştir
+
+int 2017
+* sadece metin çevirileri içeriyor
+* oyunun **2017 (version 1.0)** sürümü için
