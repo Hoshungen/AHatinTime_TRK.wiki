@@ -81,7 +81,8 @@ diğer
 int
 1. [indir bunu](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/TurkceCeviri_INTFormati.zip)
 2. zipi **`HatinTimeGame/Mods`** dizinine çıkart
-* oyun modları desteklemiyorsa Localization dosyasını **`HatinTime/HatinTimeGame`** dizinine çıkart
+* oyun modları desteklemiyorsa önce oyunun kurulu olduğu dizindeki Localization klasörünü yedekle
+* sonra zipteki Localization klasörünü **`HatinTime/HatinTimeGame`** dizinine çıkart
 
 ## Resimli Anlatım
 * **BANA TIKLA** yazan seçeneğe tıkla
