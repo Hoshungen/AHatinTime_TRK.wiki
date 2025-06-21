@@ -10,3 +10,19 @@ Oyunun eski sürümleri için çıkartılan 2 çeviri dağıtımı var: INT ve I
 | Harfler      | ✓ | O | – |
 | Dokular      | ✓ | – | – |
 | Mod Çevirileri | ✓ | – | – |
+
+# Nasıl Yüklenir?
+## INT Sürümü
+Türkçe Fontun desteklenmediği, Mod desteği olmayan sürümler için çıkartılmıştır. Türkçe Font, Doku ve Mod çevirileri desteklenmez. NOT: Metinler oyun sürümüne bağlı olarak İngilizce görünebilir (Başka bir zaman bu çevirileri ekleyeceğim)
+* 1 - [Dosyayı indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/download/25.6.20/TurkceCeviri_INTFormati.zip)
+* 2 - ZIP'teki **TurkceCeviri_INTFormati** klasörünü **`HatinTime\HatinTimeGame\Mods`** dizinine çıkart
+
+
+### INT 2017 Dağıtımı (version 1.0)
+* 1 - Oyunun kurulu olduğu yeri aç
+* 2 - **`HatinTime\HatinTimeGame`** dizinine gel
+* 2.1 - Localization (oyun) dosyalarının yedeğini al
+* - -
+* 3 - ZIP içindeki TurkceCeviri_INTFormati klasörünü aç
+* 4 - **Localization** klasörünü az önce geldiğin **`HatinTime\HatinTimeGame`** dizine çıkart
+* 5 - dosyaların hepsini değiştir
