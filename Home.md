@@ -57,10 +57,13 @@ Nostalji yapmak isteyenler kullanmalı, Modlar desteklenmiyorsa, indirilen çevi
 | Mod Çevirileri | ✓ | – |
 
 ## tl;dr
+* tüm metinler çevrildi
+* dlclerin hepsi çevrildi
+
 ### normal dağıtım
 * metin, doku, mod, font çevirileri içeriyor
-* güncel oyun sürümü için
+* oyunun **güncel** sürümü için
 
 ### int
 * sadece metin çevirileri içeriyor
-* eski oyun sürümü için
+* oyunun **eski** sürümü için
