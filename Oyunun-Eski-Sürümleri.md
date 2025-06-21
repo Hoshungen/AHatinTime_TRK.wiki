@@ -1,5 +1,17 @@
 Oyunun eski sürümleri için çıkartılan 2 çeviri dağıtımı var: INT ve INT 2017
 
+### INT Sürümü Hakkında
+* Bu dağıtım oyunun eski sürümlerine hitap eder. (Oyununuz **EĞER** eski sürüm**SE** bunu kullanın! Oyunun güncel sürümleri için Doku destekli çeviriyi indirin)
+* * Özellikle Mod desteği olmayan ve Türkçe Harfleri desteklemeyen oyun sürümleri için çıkartılmıştır
+* Sadece Metinleri Türkçeye çevirir
+* * Metinlerin tamamı çevrilmiştir (Tüm DLC'ler ve Zaman Sınırlı Etkinlikler)
+* Türkçe harfleri kısmen destekler
+* * Desteklenen: ÖöÜüÇç
+* * Desteklenmeyen: ŞşĞğİ
+* * Bazen Sorunlu: ı
+* * 2017 sürümünde ı harfi desteklenmiyor
+* Türkçe Font, Doku, Mod çevirilerini desteklemez
+
 ### int 2017
 * sadece metin çevirileri içeriyor
 * oyunun **2017 (version 1.0)** sürümü için
