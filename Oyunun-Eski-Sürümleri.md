@@ -36,6 +36,9 @@ Türkçe Fontun desteklenmediği, Mod desteği olmayan sürümler için çıkart
 * 4 - **Localization** klasörünü az önce geldiğin **`HatinTime\HatinTimeGame`** dizine çıkart
 * 5 - dosyaların hepsini değiştir
 
+### int
+* sadece metin çevirileri içeriyor
+* oyunun **eski** sürümü için
 
 
 ## tl;dr
