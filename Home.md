@@ -44,17 +44,17 @@ Nostalji yapmak isteyenler kullanmalı, Modlar desteklenmiyorsa, indirilen çevi
 
 ## Özellik Tablosu
 | Simge | Anlamı |
-| ------------- | ------------- |
+| :---: | :--- |
 | ✓ | Tam Destekliyor |
 | O | Kısmen Destekliyor|
 | — | Desteklemiyor |
 
 | Özellikler  | Normal Dağıtım | INT  |
-| ------------- | ------------- | ------------- |
-| Metin Çevirisi | ✓ | ✓ |
-| Türkçe Harfler | ✓ | O |
-| Doku Çevirisi  | ✓ | — |
-| Mod Çevirileri | ✓ | — |
+| :--- | :---: | :---: |
+| Metin Çevirileri | ✓ | ✓ |
+| Türkçe Harfler   | ✓ | O |
+| Doku Çevirileri  | ✓ | — |
+| Mod Çevirileri   | ✓ | — |
 
 ## tl;dr
 ### normal dağıtım
