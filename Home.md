@@ -1,4 +1,4 @@
-_AHIT Türkçe Çevirinin Wiki sayfasına hoş geldiniz_
+* _AHIT Türkçe Çevirinin Wiki sayfasına hoş geldiniz_
 
 # Konu Başlıkları
 - Mod Özellikleri ([Aşağıda](https://github.com/Hoshungen/AHatinTime_TRK/wiki#mod-özellikleri))
@@ -59,8 +59,8 @@ Nostalji yapmak isteyenler kullanmalı, Modlar desteklenmiyorsa, indirilen çevi
 ## tl;dr
 ### normal dağıtım
 * metin, doku, mod, font çevirileri içeriyor
-* güncel ve yeni oyun sürümleri için
+* güncel oyun sürümü için
 
 ### int
 * sadece metin çevirileri içeriyor
-* eski oyun sürümleri için
+* eski oyun sürümü için
