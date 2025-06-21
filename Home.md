@@ -50,11 +50,5 @@ Nostalji yapmak isteyenler kullanmalı, Modlar desteklenmiyorsa, indirilen çevi
 ## tl;dr
 * tüm metinler çevrildi
 * dlclerin hepsi çevrildi
-
-### normal dağıtım
 * metin, doku, mod, font çevirileri içeriyor
 * oyunun **güncel** sürümü için
-
-### int
-* sadece metin çevirileri içeriyor
-* oyunun **eski** sürümü için
