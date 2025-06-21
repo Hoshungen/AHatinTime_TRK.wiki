@@ -1,3 +1,5 @@
+BU SAYFAYI DÜZENLEYECEĞİM
+
 * Oyunun eski sürümleri için çıkartılan 2 çeviri dağıtımı var: INT ve INT 2017.
 * Güncel bir sürüm kullanıyorsanız INT dağıtımını yüklememelisiniz. Sadece oyunun eski sürümlerinde kullanılmalıdır. Steam ve GOG güncel sürümleri kullanır, farklı platformlardan indirdiğiniz de büyük olasılıkla güncel sürümdür.
 
