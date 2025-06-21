@@ -42,6 +42,20 @@ INT Sürümünü Kimler Kullanmalı?
 > _Oyun sürümü eski olanlar (2017-20) 
 Nostalji yapmak isteyenler kullanmalı, Modlar desteklenmiyorsa, indirilen çeviriyi ve fontu oyun algılamıyorsa kullanılmalıdır_
 
+## Özellik Tablosu
+| Simge | Anlamı |
+| ------------- | ------------- |
+| ✓ | Tam Destekliyor |
+| O | Kısmen Destekliyor|
+| — | Desteklemiyor |
+
+| Özellikler  | Normal Dağıtım | INT  |
+| ------------- | ------------- | ------------- |
+| Metin Çevirisi | ✓ | ✓ |
+| Türkçe Harfler | ✓ | O |
+| Doku Çevirisi  | ✓ | — |
+| Mod Çevirileri | ✓ | — |
+
 ## tl;dr
 ### normal dağıtım
 * metin, doku, mod, font çevirileri içeriyor
