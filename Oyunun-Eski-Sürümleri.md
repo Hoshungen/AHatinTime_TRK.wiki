@@ -1,4 +1,11 @@
-Oyunun eski sürümleri için çıkartılan 2 çeviri dağıtımı var: INT ve INT 2017
+* Oyunun eski sürümleri için çıkartılan 2 çeviri dağıtımı var: INT ve INT 2017.
+* Güncel bir sürüm kullanıyorsanız INT dağıtımını yüklememelisiniz. Sadece oyunun eski sürümlerinde kullanılmalıdır. Steam ve GOG güncel sürümleri kullanır, farklı platformlardan indirdiğiniz de büyük olasılıkla güncel sürümdür.
+
+## Hangi Sürümü Kullanmalıyım?
+1. İlk önce oyununuzun hangi çeviriyi desteklediğini bulun. Öncelikle ZIP dosyasından Doku çevirilerinin olduğu güncel dağıtımı indirin ve oyununuz kapalıyken Mods klasörüne taşıyın.
+2. Türkçe açıklamalar sizi yönlendirecektir, onları takip edin. Dil (English) seçmeden önce Türkçe Harf Testi aşağıda görünecek eğer tüm harfleri görebiliyorsanız çeviriyi kullanmaya başlayabilirsiniz. Başka bir işlem yapmanıza gerek yoktur, sorun yaşamıyorsanız bu paragraftan sonrasını da okumanıza gerek yok
+3. Harfleri göremiyorsanız oyununuzu yeniden başlatın, Wiki'deki Yaşanabilecek Sorunlar başlığına göz atın. Çözümleri denemenize rağmen sorununuz çözülmediğinden eminseniz INT dağıtımını kullanın
+4. ı harflerini kare görüyorsanız 2017 sürümünü indirin
 
 ### INT Sürümü Hakkında
 * Bu dağıtım oyunun eski sürümlerine hitap eder. (Oyununuz **EĞER** eski sürüm**SE** bunu kullanın! Oyunun güncel sürümleri için Doku destekli çeviriyi indirin)
