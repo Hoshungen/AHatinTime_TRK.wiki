@@ -13,12 +13,21 @@ Oyunun eski sürümleri için çıkartılan 2 çeviri dağıtımı var: INT ve I
 * Türkçe Font, Doku, Mod çevirilerini desteklemez
 
 ## Özellik Tablosu
+## Özellik Tablosu
+| Simge | Anlamı |
+| :---: | :--- |
+| ✓ | Tam Destekliyor |
+| O | Kısmen Destekliyor|
+| – | Desteklemiyor |
+
 |              | Normal Dağıtım | INT Formatı | INT 2017 |
 |     :---     | :---: | :---: | :---: |
 | Metinler     | ✓ | ✓ | ✓* |
 | Harfler      | ✓ | O | – |
 | Dokular      | ✓ | – | – |
 | Mod Çevirileri | ✓ | – | – |
+
+* _*_ Bazı metinler çevrilemiyor
 
 # Nasıl Yüklenir?
 ## INT Sürümü
