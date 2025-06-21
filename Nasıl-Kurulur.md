@@ -78,6 +78,11 @@ diğer
 2. zipi **`HatinTimeGame/Mods`** dizinine çıkart
 3. oyundan Türkçeyi seç
 
+int
+1. [indir bunu](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/TurkceCeviri_INTFormati.zip)
+2. zipi **`HatinTimeGame/Mods`** dizinine çıkart
+* oyun modları desteklemiyorsa Localization dosyasını **`HatinTime/HatinTimeGame`** dizinine çıkart
+
 ## Resimli Anlatım
 * **BANA TIKLA** yazan seçeneğe tıkla
 ![1](https://github.com/user-attachments/assets/4d7746be-eecc-4852-9c50-d690cbbae3d1)
