@@ -50,12 +50,14 @@ Nostalji yapmak isteyenler kullanmalı, Modlar desteklenmiyorsa, indirilen çevi
 | O | Kısmen Destekliyor|
 | – | Desteklemiyor |
 
-|              | Normal Dağıtım | INT Formatı |
-|     :---     | :---: | :---: |
-| Metinler     | ✓ | ✓ |
-| Harfler      | ✓ | O |
-| Dokular      | ✓ | – |
-| Mod Çevirileri | ✓ | – |
+|              | Normal Dağıtım | INT Formatı | INT 2017 |
+|     :---     | :---: | :---: | :---: |
+| Metinler     | ✓ | ✓ | ✓* |
+| Harfler      | ✓ | O | – |
+| Dokular      | ✓ | – | – |
+| Mod Çevirileri | ✓ | – | – |
+
+* _*_ Bazı metinler çevrilebilir değil
 
 ## tl;dr
 * tüm metinler çevrildi
