@@ -49,11 +49,11 @@ Nostalji yapmak isteyenler kullanmalı, Modlar desteklenmiyorsa, indirilen çevi
 | O | Kısmen Destekliyor|
 | – | Desteklemiyor |
 
-| Özellikler | Normal Dağıtım | INT Formatı |
-| :--- | :---: | :---: |
-| Metinler | ✓ | ✓ |
-| Harfler  | ✓ | O |
-| Dokular  | ✓ | – |
+|              | Normal Dağıtım | INT Formatı |
+|     :---     | :---: | :---: |
+| Metinler     | ✓ | ✓ |
+| Harfler      | ✓ | O |
+| Dokular      | ✓ | – |
 | Mod Çevirileri | ✓ | – |
 
 ## tl;dr
