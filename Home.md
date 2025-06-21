@@ -57,7 +57,7 @@ Nostalji yapmak isteyenler kullanmalı, Modlar desteklenmiyorsa, indirilen çevi
 | Dokular      | ✓ | – | – |
 | Mod Çevirileri | ✓ | – | – |
 
-* _*_ Bazı metinler çevrilebilir değil
+* _*_ Bazı metinler çevrilemiyor
 
 ## tl;dr
 * tüm metinler çevrildi
