@@ -47,14 +47,14 @@ Nostalji yapmak isteyenler kullanmalı, Modlar desteklenmiyorsa, indirilen çevi
 | :---: | :--- |
 | ✓ | Tam Destekliyor |
 | O | Kısmen Destekliyor|
-| — | Desteklemiyor |
+| – | Desteklemiyor |
 
 | Özellikler | Normal Dağıtım | INT Formatı |
 | :--- | :---: | :---: |
 | Metin Çevirileri | ✓ | ✓ |
 | Türkçe Harfler   | ✓ | O |
-| Doku Çevirileri  | ✓ | — |
-| Mod Çevirileri   | ✓ | — |
+| Doku Çevirileri  | ✓ | – |
+| Mod Çevirileri   | ✓ | – |
 
 ## tl;dr
 ### normal dağıtım
