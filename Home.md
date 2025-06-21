@@ -51,10 +51,10 @@ Nostalji yapmak isteyenler kullanmalı, Modlar desteklenmiyorsa, indirilen çevi
 
 | Özellikler | Normal Dağıtım | INT Formatı |
 | :--- | :---: | :---: |
-| Metin Çevirileri | ✓ | ✓ |
-| Türkçe Harfler   | ✓ | O |
-| Doku Çevirileri  | ✓ | – |
-| Mod Çevirileri   | ✓ | – |
+| Metinler | ✓ | ✓ |
+| Harfler  | ✓ | O |
+| Dokular  | ✓ | – |
+| Mod Çevirileri | ✓ | – |
 
 ## tl;dr
 ### normal dağıtım
