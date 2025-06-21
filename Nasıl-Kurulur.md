@@ -62,6 +62,8 @@ _Çeviriyi kurduysanız_
 * **ÇEVİRİNİN ESKİ SÜRÜMLERİNİ KULLANMAYIN.**
 * Yoksa [Bu 2 Hata ile Karşılaşabilirsin](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Yaşanabilecek-Sorunlar,-Çözüm-Önerileri#soruna-göre-çözüm-önerileri)
 
+* Veya INT dağıtımını tercih edebilirsin
+
 * [Nasıl Kurarsın?](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#zip-sürümü)
 
 ***
