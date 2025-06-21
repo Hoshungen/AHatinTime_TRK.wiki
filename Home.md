@@ -44,9 +44,9 @@ Nostalji yapmak isteyenler kullanmalı, Modlar desteklenmiyorsa, indirilen çevi
 
 ## tl;dr
 ### normal dağıtım
-* metin, doku, mod, font çevirileri
+* metin, doku, mod, font çevirileri içeriyor
 * güncel ve yeni oyun sürümleri için
 
 ### int
-* sadece metin çevirileri
+* sadece metin çevirileri içeriyor
 * eski oyun sürümleri için
