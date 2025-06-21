@@ -28,6 +28,7 @@ _A Hat in Time Türkçe Çeviri modu_, oyunun menü, diyalog, sınırlı zaman e
 * * Desteklenen: ÖöÜüÇç
 * * Desteklenmeyen: ŞşĞğİ
 * * Bazen Sorunlu: ı
+* * 2017 sürümünde ı harfi desteklenmiyor
 * Türkçe Font, Doku, Mod çevirilerini desteklemez
 
 ## Soru Cevap
