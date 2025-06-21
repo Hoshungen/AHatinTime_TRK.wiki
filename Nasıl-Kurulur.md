@@ -11,7 +11,7 @@ GOG gibi Steam dışı bir platformda kullanacaksan takip et
 2. ZIP'teki **TurkceCeviri** klasörünü **`HatinTime\HatinTimeGame\Mods`** dizinine çıkart
 3. Türkçe yazılara tıkla ([Rehber](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
 
-## ZIP INT Sürümü
+## INT Sürümü
 Türkçe Fontun desteklenmediği, Mod desteği olmayan sürümler için çıkartılmıştır. Türkçe Font, Doku ve Mod çevirileri desteklenmez. NOT: Metinler oyun sürümüne bağlı olarak İngilizce görünebilir (Başka bir zaman bu çevirileri ekleyeceğim)
 * 1 - [Dosyayı indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/download/25.6.20/TurkceCeviri_INTFormati.zip)
 ### Modlar Destekleniyorsa
