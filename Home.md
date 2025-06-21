@@ -49,7 +49,7 @@ Nostalji yapmak isteyenler kullanmalı, Modlar desteklenmiyorsa, indirilen çevi
 | O | Kısmen Destekliyor|
 | — | Desteklemiyor |
 
-| Özellikler  | Normal Dağıtım | INT  |
+| Özellikler | Normal Dağıtım | INT Formatı |
 | :--- | :---: | :---: |
 | Metin Çevirileri | ✓ | ✓ |
 | Türkçe Harfler   | ✓ | O |
