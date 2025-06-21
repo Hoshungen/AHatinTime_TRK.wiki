@@ -70,7 +70,3 @@ Nostalji yapmak isteyenler kullanmalı, Modlar desteklenmiyorsa, indirilen çevi
 ### int
 * sadece metin çevirileri içeriyor
 * oyunun **eski** sürümü için
-
-### int 2017
-* sadece metin çevirileri içeriyor
-* oyunun **2017 (version 1.0)** sürümü için
