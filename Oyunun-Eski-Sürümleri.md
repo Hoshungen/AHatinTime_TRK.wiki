@@ -35,11 +35,12 @@ BU SAYFAYI DÜZENLEYECEĞİM
 |              | Normal Dağıtım | INT Formatı | INT 2017 |
 |     :---     | :---: | :---: | :---: |
 | Metinler     | ✓ | ✓ | ✓* |
-| Harfler      | ✓ | O | – |
+| Harfler      | ✓ | O | O** |
 | Dokular      | ✓ | – | – |
 | Mod Çevirileri | ✓ | – | – |
 
 * _*_ Bazı metinler çevrilemiyor
+* _**_ ı harfi desteklenmiyor
 
 # Nasıl Yüklenir?
 ## INT Sürümü
