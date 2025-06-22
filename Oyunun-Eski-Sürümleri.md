@@ -43,7 +43,7 @@ BU SAYFAYI DÜZENLEYECEĞİM
 ### Hangi Harfler Destekleniyor?
 Oyunun Eski Sürümleri için:
 * Desteklenen: ÖöÜüÇçı
-* Desteklenmeyen: ŞşĞğİ (Doku çevirileri Türkçe harflerin tamamını destekliyor)
+* Desteklenmeyen: ŞşĞğİ (Türkçe Font Türkçe harflerin tamamını destekliyor)
 * Desteklenmeyen (2017 - version 1.0): ı
 
 # Nasıl Yüklenir?
