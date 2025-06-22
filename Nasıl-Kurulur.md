@@ -46,23 +46,13 @@ _Çeviriyi kurduysanız_
 * **ÇEVİRİNİN ESKİ SÜRÜMLERİNİ KULLANMAYIN.**
 * Yoksa [Bu 2 Hata ile Karşılaşabilirsin](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Yaşanabilecek-Sorunlar,-Çözüm-Önerileri#soruna-göre-çözüm-önerileri)
 
-* Veya INT dağıtımını tercih edebilirsin
+* Veya [Oyunun Eski Sürümleri için](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Oyunun-Eski-Sürümleri) INT dağıtımını tercih edebilirsin
 
 * [Nasıl Kurarsın?](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#zip-sürümü)
 
 ***
 ***
 ***
-
-## tl; dr
-steam
-1. [buna abone ol](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
-2. oyundan Türkçeyi seç
-
-diğer
-1. [indir bunu](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
-2. zipi **`HatinTimeGame/Mods`** dizinine çıkart
-3. oyundan Türkçeyi seç
 
 ## Resimli Anlatım
 * **BANA TIKLA** yazan seçeneğe tıkla
@@ -73,3 +63,13 @@ diğer
 
 * **Dil Ayarını Değiştirmek için buraya tıklayın** yazan alana tıkla, **Türkçe**'yi seç
 ![3](https://github.com/user-attachments/assets/1dd1b389-631a-498a-a181-0f3540fe1813)
+
+## tl; dr
+steam
+1. [buna abone ol](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
+2. oyundan Türkçeyi seç
+
+diğer
+1. [indir bunu](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
+2. zipi **`HatinTimeGame/Mods`** dizinine çıkart
+3. oyundan Türkçeyi seç
