@@ -16,8 +16,6 @@ BU SAYFAYI DÜZENLEYECEĞİM
 * Sadece Metinleri Türkçeye çevirir
 * * Metinlerin tamamı çevrilmiştir (Tüm DLC'ler ve Zaman Sınırlı Etkinlikler)
 * Türkçe harfleri kısmen destekler
-* * Desteklenen: ÖöÜüÇç
-* * Desteklenmeyen: ŞşĞğİ
 * * Bazı Yerlerde Küçük Görünüyor: ı
 * Türkçe Font, Doku, Mod çevirilerini desteklemez
 
@@ -41,6 +39,12 @@ BU SAYFAYI DÜZENLEYECEĞİM
 
 * _*_ Bazı metinler çevrilemiyor
 * _**_ ı harfi desteklenmiyor
+
+### Hangi Harfler Destekleniyor?
+Oyunun Eski Sürümleri için:
+* Desteklenen: ÖöÜüÇçı
+* Desteklenmeyen: ŞşĞğİ (Doku çevirileri Türkçe harflerin tamamını destekliyor)
+* Desteklenmeyen (2017 - version 1.0): ı
 
 # Nasıl Yüklenir?
 ## INT Sürümü
