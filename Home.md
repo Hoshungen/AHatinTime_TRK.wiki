@@ -24,7 +24,7 @@ Steam kullanmıyorum, bu çeviriyi kullanabilir miyim?
 > _Elbette, çeviriyi GOG ve farklı platformlardan indirdiğiniz oyunun güncel sürümlerinde de kullanabilirsiniz._
 
 Çeviriyi oyunun eski sürümlerinde kullanabilir miyim?
-> _Çeviri oyunun eski sürümlerinde (2017-20) istendiği gibi çalışmamaktadır, bu yüzden eski sürümlerde bu çeviriyi kullanmanızı önermiyorum. Güncel oyunu edinemeyecekseniz, çeviri oyununuzla çalışmıyor**SA EĞER** [Bu Çeviri Dağıtımını](https://github.com/Hoshungen/AHatinTime_TRK/releases/download/25.6.20/TurkceCeviri_INTFormati.zip) deneyebilirsiniz. Ancak Türkçe Font, Dokular ve Mod çevirileri desteklen**MEZ** ve oyunun sürüm aralığı çok geniş olduğundan İngilizce metinlerle karşılaşabilirsiniz. (İlerleyen zamanlarda bu metinleri çeviriye aktarabilirim)_
+> _Çeviri oyunun eski sürümlerinde (2017-20) istendiği gibi çalışmamaktadır, bu yüzden eski sürümlerde bu çeviriyi kullanmanızı önermiyorum. Güncel oyunu edinemeyecekseniz, çeviri oyununuzla çalışmıyor**SA EĞER** [Bu Çeviri Dağıtımını](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Oyunun-Eski-Sürümleri) deneyebilirsiniz. Ancak Türkçe Font, Dokular ve Mod çevirileri desteklen**MEZ** ve oyunun sürüm aralığı çok geniş olduğundan İngilizce metinlerle karşılaşabilirsiniz. (İlerleyen zamanlarda bu metinleri çeviriye aktarabilirim)_
 
 INT Sürümünü Kimler Kullanmalı?
 > _Oyun sürümü eski olanlar (2017-20), 
