@@ -27,19 +27,19 @@ BU SAYFAYI DÜZENLEYECEĞİM
 
 |              | Normal Dağıtım | INT Formatı | INT 2017 |
 |     :---     | :---: | :---: | :---: |
-| Metinler     | ✓ | ✓ | ✓* |
-| Harfler      | ✓ | O | O** |
+| Metinler     | ✓ | ✓ | ✓<sup>*</sup> |
+| Harfler      | ✓ | O | O<sup>**</sup> |
 | Dokular      | ✓ | – | – |
 | Mod Çevirileri | ✓ | – | – |
 
-* _*_ Bazı metinler çevrilemiyor
-* _**_ ı harfi desteklenmiyor
+* <sup>*</sup> Bazı metinler çevrilemiyor
+* <sup>**</sup> ı harfi desteklenmiyor
 
 ### Hangi Harfler Destekleniyor?
 Oyunun Eski Sürümleri için:
-* Desteklenen: ÖöÜüÇçı
-* Desteklenmeyen: ŞşĞğİ (Türkçe Font Türkçe harflerin tamamını destekliyor)
-* Desteklenmeyen (2017 - version 1.0): ı
+* **Desteklenen:** ```ÖöÜüÇçı```
+* **Desteklenmeyen:** ```ŞşĞğİ```
+* **Desteklenmeyen (2017 - version 1.0):** ```ı```
 
 # Nasıl Yüklenir?
 ## INT Sürümü
