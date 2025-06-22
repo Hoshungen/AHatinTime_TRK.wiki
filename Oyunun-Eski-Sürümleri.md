@@ -15,14 +15,9 @@ BU SAYFAYI DÜZENLEYECEĞİM
 * * Özellikle Mod desteği olmayan ve Türkçe Harfleri desteklemeyen oyun sürümleri için çıkartılmıştır
 * Sadece Metinleri Türkçeye çevirir
 * * Metinlerin tamamı çevrilmiştir (Tüm DLC'ler ve Zaman Sınırlı Etkinlikler)
-* Türkçe harfleri kısmen destekler
-* * Bazı Yerlerde Küçük Görünüyor: ı
+* Türkçe harfleri kısmen destekler ([Bakınız](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Oyunun-Eski-Sürümleri#hangi-harfler-destekleniyor))
 * Türkçe Font, Doku, Mod çevirilerini desteklemez
 
-### INT 2017
-* ı harfi desteklenmiyor
-
-## Özellik Tablosu
 ## Özellik Tablosu
 | Simge | Anlamı |
 | :---: | :--- |
