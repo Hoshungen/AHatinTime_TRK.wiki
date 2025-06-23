@@ -174,6 +174,8 @@ _Kullanıcıların okumasına gerek yok, kendim için yazdım_
 ## Çevrilemeyen Metinler
 Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Eğer bu sorunlar giderilirse çevirisi yapılabilecektir. NOT: Oyunu veya modderları yermek/kötüleme amaçlı değil, aksine hataları göstererek (gelecek güncellemelerde) bu hataların düzeltilmesine yardımcı olmaktır
 
+* * Baykuş Trenindeki Cinayet bölümünde boş bırakılan adlar, Maiden name, Utandığın Uzuv gibi - murder bölümünde BUTT, AUNTIE gibi sözcükler
+
 * Camera Badge yazısı
 ![Camera Badge](https://github.com/user-attachments/assets/ec98ff27-3587-4f30-a89a-932f3a81191b)
 
