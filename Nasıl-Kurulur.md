@@ -1,7 +1,12 @@
-_İndirme linki aşağıdadır_
+_İndirme bağlantısı aşağıdadır_
+
+## İndirme Bağlantıları
+* [Steam Atölyesi](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
+* [GOG ve Diğer Platformlar için](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
 
 # Nasıl Kurulur
 ## Steam
+Oyun kapalıyken kur
 1. [Atölyeden **Abone Ol**](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
 2. Türkçe yazılara tıkla ([Rehber](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
 
