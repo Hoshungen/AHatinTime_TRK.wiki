@@ -1,4 +1,4 @@
-_İndirme Linkleri ve Nasıl Kurulur_
+_İndirme Bağlantıları ve Nasıl Kurulur_
 
 ## İndirme Bağlantıları
 * [Steam Atölyesi](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
