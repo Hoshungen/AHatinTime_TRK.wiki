@@ -14,7 +14,7 @@
 * Metinler Türkçeye çevrilmiştir (Arayüz, Menüler, Diyaloglar)
 * * Ana Oyun ve Tüm DLC'ler (Seal the Deal, Nyakuza Metro, Vanessa's Curse) çevrilmiştir
 * * Sınırlı Zaman (Yaz-Kış) Etkinlikleri
-* * Atölyedeki bazı Popüler Modlar
+* * [Atölyedeki Bazı Modlar](https://steamcommunity.com/sharedfiles/filedetails/?id=3508994356)
 * Mod çevirileri desteklenmektedir
 * Oyunun kendisinde olmayan bazı metinler bulunup çeviriye eklenmiştir
 
