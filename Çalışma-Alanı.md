@@ -52,6 +52,7 @@ _Kullanıcıların okumasına gerek yok, kendim için yazdım_
 | Toilet of Doom | Felaket Tuvaleti | contracts, HatinTimeGame |
 |  |  |
 | Alpine-s | Alpin-ler |
+| Alpine Pompous Crow(s) | Cafcaflı Alpin Karga(ları) |
 | Twilight Bell | Alacakaranlık Çanı |
 | Twilight Path | Alacakaranlık Yolu |
 | Negative Dweller Bell(s) | Negatif Boyut Çan(ları) |
