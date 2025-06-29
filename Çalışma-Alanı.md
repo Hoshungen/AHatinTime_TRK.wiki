@@ -91,6 +91,7 @@ _Kullanıcıların okumasına gerek yok, kendim için yazdım_
 | Online Party | Çevrimiçi Parti |
 | Sticker | Çıkartma |
 | Lv. | Svy. |
+| Some Girl | Kızın Biri |
 
 ### Karakterlerin Şapkalı Çocuğa Hitap Şekilleri
 
