@@ -3,6 +3,7 @@
 
 # Konu Başlıkları
 - Mod Özellikleri ([Aşağıda](https://github.com/Hoshungen/AHatinTime_TRK/wiki#mod-özellikleri))
+- [Ekran Görüntüleri](https://imgur.com/a/hat-time-t-rk-e-eviri-modu-9HCm0fN)
 - [İndirmeler & Nasıl Kurulur?]( https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur)
 - [Yaşanabilecek Sorunlar ve Çözüm Önerileri](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Yaşanabilecek-Sorunlar,-Çözüm-Önerileri)
 
