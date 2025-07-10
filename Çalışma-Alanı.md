@@ -217,3 +217,5 @@ Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Eğ
 * **%100** - Oyun ayarlarından Türkçe dilini seçtiysen bu işlemi yapma. Aynı işlemin alternatif yöntemidir
 * * Oyun dilini oyun ayarlarından değiştirmek istemiyorsan Steam'da *Başlatma Ayarları* kısmına **`-language=TRK`** yazabilirsin
 * * * Classes dosyası ve Localization klasöründe hangi format kullanılıyorsa
+* * Mod Kökenli Sorunlar
+* * * Mod List HUD Tweaks (2925941286), TV'deki Vanessa'nın Laneti açıklamasını İngilizce gösteriyor
