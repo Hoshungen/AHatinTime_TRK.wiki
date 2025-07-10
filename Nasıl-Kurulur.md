@@ -1,6 +1,6 @@
 _İndirme Bağlantıları ve Nasıl Kurulur_
 
-# Hangi Sürümü Kullanmalıyım?
+# Hangi Dağıtımı Kullanmalıyım?
 [Bu Bağlantıya Tıklayın](https://forms.gle/pAgNJwbYVFR8n2r88)
 
 ## İndirme Bağlantıları
