@@ -1,7 +1,7 @@
 _İndirme Bağlantıları ve Nasıl Kurulur_
 
 # Hangi Sürümü Kullanmalıyım?
-[Bu Bağlantıyı İzleyin](https://forms.gle/pAgNJwbYVFR8n2r88)
+[Bu Bağlantıya Tıklayın](https://forms.gle/pAgNJwbYVFR8n2r88)
 
 ## İndirme Bağlantıları
 * [Steam Atölyesi](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
