@@ -99,3 +99,4 @@ Kullanıcının biri bu sorunu yaşadığından söz etmiş ancak yazının çı
 * Son Bölümü defalarca bitirdim
 * Yardım/Destek modunu açıp defalarca hasar aldım
 * Oyunun diğer bölümlerinde çeviriyi test ettim
+* Oyunu çeviri moduyla tamamen bitirdim ancak çökme, donma gibi hatalara rastlamadım. Fakat sorunla karşılaşırsanız lütfen bildirin, gözden kaçan yerler olabilir
