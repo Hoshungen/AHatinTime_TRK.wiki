@@ -5,18 +5,19 @@ _İndirme Bağlantıları ve Nasıl Kurulur_
 
 ## İndirme Bağlantıları
 * [Steam Atölyesi](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
+* [Steam Atölyesi Ekstra](https://steamcommunity.com/sharedfiles/filedetails/?id=3530404153)
 * [GOG ve Diğer Platformlar için](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
 
 # Nasıl Kurulur
 ## Steam
 Oyun kapalıyken kur
-1. [Atölyeden **Abone Ol**](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
+1. [Atölyeden iki moda **Abone Ol**](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
 2. Türkçe yazılara tıkla ([Rehber](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
 
 ## ZIP Sürümü
 GOG gibi Steam dışı bir platformda kullanacaksan takip et
 1. [Dosyayı indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip) - ([Drive Alternatifi](https://drive.google.com/file/d/1O0TPNvRAi7uvLB2SzDILIwZZ85RP3N7S/view))
-2. ZIP'teki **TurkceCeviri** klasörünü **`HatinTime\HatinTimeGame\Mods`** dizinine çıkart
+2. ZIP'teki **TurkceCeviri** ve **TurkceCeviriEkstra** klasörünü **`HatinTime\HatinTimeGame\Mods`** dizinine çıkart
 3. Türkçe yazılara tıkla ([Rehber](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
 
 ***
@@ -35,7 +36,7 @@ Seçmeniz gereken butonlar Türkçedir
 _Çeviriyi kurduysanız_
 * Steam
 * * Oyun açıkken çeviriyi yükleme, çalışırken kurduysan oyununu yeniden başlat
-* * Aynı anda 2 çeviri modu kurma. Steam'den abone olduysan ZIP dosyasını indirme, kurduysan Mods'tan TurkceCeviri'yi kaldır
+* * Steam'den abone olduysan ZIP dosyasını indirme, aynı anda 2'sini de (ZIP, Steam) kurduysan Mods'tan TurkceCeviri'yi kaldır
 * ZIP
 * * Oyunun ve çevirinin güncel sürümünü kullan
 * * ZIP dağıtımını daha önce indirdiysen, çevirinin güncel olup olmadığını kontrol et. [Releases](https://github.com/Hoshungen/AHatinTime_TRK/releases) kısmında güncel sürüm numarasını bulabilirsin
@@ -74,10 +75,10 @@ _Çeviriyi kurduysanız_
 
 ## tl; dr
 steam
-1. [buna abone ol](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
+1. [ikisine abone ol](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
 2. oyundan Türkçeyi seç
 
 diğer
 1. [indir bunu](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
-2. zipi **`HatinTimeGame/Mods`** dizinine çıkart
+2. zip içindekileri **`HatinTimeGame/Mods`** dizinine çıkart
 3. oyundan Türkçeyi seç
