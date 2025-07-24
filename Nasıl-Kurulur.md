@@ -6,7 +6,9 @@ _İndirme Bağlantıları ve Nasıl Kurulur_
 ## İndirme Bağlantıları
 * [Steam Atölyesi](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
 * [Steam Atölyesi Ekstra](https://steamcommunity.com/sharedfiles/filedetails/?id=3530404153)
-* [GOG ve Diğer Platformlar için](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
+* GOG ve Diğer Platformlar için
+* * [GitHub'tan indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
+* * [Drive Alternatifi](https://drive.google.com/file/d/1O0TPNvRAi7uvLB2SzDILIwZZ85RP3N7S/view)
 
 # Nasıl Kurulur
 ## Steam
