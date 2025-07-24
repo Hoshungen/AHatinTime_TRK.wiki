@@ -11,7 +11,7 @@ _İndirme Bağlantıları ve Nasıl Kurulur_
 # Nasıl Kurulur
 ## Steam
 Oyun kapalıyken kur
-1. [Atölyeden iki moda **Abone Ol**](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
+1. [Atölyeden modlara **Abone Ol**](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
 2. Türkçe metinlere tıkla ([Rehber](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
 
 ## ZIP Sürümü
