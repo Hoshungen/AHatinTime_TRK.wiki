@@ -77,7 +77,7 @@ _Çeviride hatalar yaşıyorsanız_
 
 ## tl; dr
 steam
-1. [ikisine abone ol](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
+1. [modlara abone ol](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
 2. oyundan Türkçeyi seç
 
 diğer
