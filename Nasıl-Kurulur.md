@@ -33,25 +33,27 @@ Seçmeniz gereken butonlar Türkçedir ([Resimli Rehber](https://github.com/Hosh
 - Çeviriyi kullanmaya başlayabilirsiniz
 
 ## Kontrol Listesi
-_Çeviriyi kurduysanız_
+_Çeviride hatalar yaşıyorsanız_
 * Steam
-* * Oyun açıkken çeviriyi yükleme, çalışırken kurduysan oyununu yeniden başlat
-* * Steam'den abone olduysan ZIP dosyasını indirme, aynı anda 2'sini de (ZIP, Steam) kurduysan Mods'tan TurkceCeviri'yi kaldır
+* * Oyun açıkken çeviriyi yüklemeyin. Kare harflere rastlarsınız
+* * * Oyun çalışırken kurduysan oyununu yeniden başlat
+* * Steam'den abone olduysan ZIP dosyasını indirme/kurma
+* * * Aynı anda 2 mod kurduysan Mods'tan klasörleri kaldır
 * ZIP
 * * Oyunun ve çevirinin güncel sürümünü kullan
-* * ZIP dağıtımını daha önce indirdiysen, çevirinin güncel olup olmadığını kontrol et. [Releases](https://github.com/Hoshungen/AHatinTime_TRK/releases) kısmında güncel sürüm numarasını bulabilirsin
+* * ZIP dağıtımını daha önce indirdiysen, çevirinin güncel olup olmadığını kontrol et. GitHub Ana Sayfasında veya [Releases](https://github.com/Hoshungen/AHatinTime_TRK/releases) kısmında güncel sürüm numarasını bulabilirsin
 * Oyun İçi
-* * Ayarlardan Türkçe seçeneğini bul ve seç
+* * Ayarlardan Türkçe seçeneğini bul ve seç. Seçtiysen başka işlem yapmana gerek yok
 
 ### Sürüme Nasıl Bakılır
 **Sürüm Formatı:** (`YIL . AY . GÜN`) (`25 . 12 . 30`)
-* İndirdiğin sürümü oyun içinden menü seçeneklerindeki Modlar kısmından **Türkçe Çeviri**ye tıklarsan görebilirsin
+* İndirdiğin sürümü oyun içinden menü seçeneklerindeki Modlar kısmından **Türkçe Çeviri Modu**na tıklarsan görebilirsin
 * * Veya **TurkceCeviri**'deki **modinfo.ini** dosyasında **`version="`** kısmını aratıp görebilirsin
-* Güncel sürümd olduğunuzu görmek için Releases ile indirdiğiniz modinfo dosyasıyla karşılaştırabilirsiniz
-* NOT: Çeviri eski oyun sürümlerini (2019-17) desteklemez
+* Güncel sürümü kullandığınızdan emin olmak için Releases'ten indirdiğiniz **modinfo** dosyasıyla karşılaştırabilirsiniz
+* NOT: Çeviri eski oyun sürümlerini (2020-17) desteklemez
 
 ### ÖZELLİKLE ZIP FORMATINDA İNDİRENLER İÇİN
-* **Çeviriyi oyunun eski ((2017-2019 ve Beta)) sürümlerinde kullanacaksanız** bu **ÇEVİRİYİ KULLANMAYIN**
+* **Çeviriyi oyunun eski ((2017-2020)) sürümlerinde kullanacaksanız** bu **ÇEVİRİYİ KULLANMAYIN**
 * **ÇEVİRİNİN ESKİ SÜRÜMLERİNİ KULLANMAYIN.**
 * Yoksa [Bu 2 Hata ile Karşılaşabilirsin](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Yaşanabilecek-Sorunlar,-Çözüm-Önerileri#soruna-göre-çözüm-önerileri)
 
