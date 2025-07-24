@@ -12,13 +12,13 @@ _İndirme Bağlantıları ve Nasıl Kurulur_
 ## Steam
 Oyun kapalıyken kur
 1. [Atölyeden iki moda **Abone Ol**](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
-2. Türkçe metinlere tıkla ([Resimli Rehber](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
+2. Türkçe metinlere tıkla ([Rehber](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
 
 ## ZIP Sürümü
 GOG ve diğer platformlarda kullanacaksan izle
 1. [Dosyayı indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip) - ([Drive Alternatifi](https://drive.google.com/file/d/1O0TPNvRAi7uvLB2SzDILIwZZ85RP3N7S/view))
 2. ZIP'teki klasörleri (**TurkceCeviri**, **TurkceCeviriEkstra**) **`HatinTime\HatinTimeGame\Mods`** dizinine çıkart
-3. Türkçe metinlere tıkla ([Resimli Rehber](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
+3. Türkçe metinlere tıkla ([Rehber](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
 
 ***
 ***
@@ -26,7 +26,7 @@ GOG ve diğer platformlarda kullanacaksan izle
 
 ## Xtra
 ### Oyun içi Yapılacak
-Seçmeniz gereken butonlar Türkçedir ([Resimli Rehber](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
+Seçmeniz gereken butonlar Türkçedir ([Resimli Rehber](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nas%C4%B1l-Kurulur#resimli-anlat%C4%B1m))
 - **BANA TIKLA** yazanlara tıkla
 - **Dil Ayarını Buradan Değiştiriyorsunuz** yazısına tıkla
 - En altta **Türkçe** seçeneğini bul ve tıkla
