@@ -77,6 +77,13 @@ _Çeviride hatalar yaşıyorsanız_
 * **Dil Ayarını Değiştirmek için buraya tıklayın** yazan alana tıkla, **Türkçe**'yi seç
 ![3](https://github.com/user-attachments/assets/1dd1b389-631a-498a-a181-0f3540fe1813)
 
+## Yükleme Dizinleri
+### Steam
+- Steam Atölyesinden abone olun (~~Yine de bulunsun: C:\Program Files (x86)\Steam\steamapps\common\HatinTime\HatinTimeGame\Mods~~)
+
+### GOG
+- C:\GOG Games\A Hat in Time\HatinTimeGame\Mods
+
 ## tl; dr
 steam
 1. [modlara abone ol](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
