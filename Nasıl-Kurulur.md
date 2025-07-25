@@ -79,7 +79,7 @@ _Çeviride hatalar yaşıyorsanız_
 
 ## Yükleme Dizinleri
 ### Steam
-- Steam Atölyesinden abone olun (~~Yine de bulunsun: C:\Program Files (x86)\Steam\steamapps\common\HatinTime\HatinTimeGame\Mods~~)
+- Steam Atölyesinden abone olun
 
 ### GOG
 - C:\GOG Games\A Hat in Time\HatinTimeGame\Mods
