@@ -1,12 +1,17 @@
 ### Çeviri Durumu
 * Oyundaki metinlerin hepsi Türkçeye çevrildi
+* * Oyunda metin dosyalarında olmayıp çevrilemeyen metinler var. Diğer diller de aynı sorunu yaşamış
+* * Modların çeviri dosyaları müthiş dağınıklık olusturduğu için modları ayırdım. Birden fazla farklı metin dosyası kullanan modlar için yaptım. Ana oyu, Âtıl çeviriler ile modların metinlerini aynı anda düzenlemek çok zorlaştırıyordu ve her cook ettiğimde bana fazladan zaman kaybettiriyordu (Mod Fontlar, Mod Dokular)
 * 100'den fazla atölye modunu Türkçeleştirdim
-* * Bazı modların çevirisine devam ediyorum ancak öncelikli değil
-* * Bu çevirileri test ederken bazı metinlerin doğru görünmesini engelleyen modlara rastladım ve bunları düzelttim
+* * Bazı modların çevirisine devam ediyorum ancak öncelikli değil. Çevirisini bitirdiğim modları çevirdiğim modlar kısmından bulabilirsiniz. Şu an 2 mod çevirisine devam edebilirim
+* * Bu çevirileri test ederken bazı metinlerin doğru görünmesini engelleyen modlara rastladım ve bunları düzelttim ancak bazı modlar bu sorunu yaşatabilir, dikkat!
 * Doku çevirilerine devam ediyorum, 200'den fazla dokuyu Türkçeye çevirdim
+* * Bir dokuyu aktardığım zaman oyunda test ediyorum. Görünmeyen yerler varsa bunları not alıp daha sonra bunlara yoğunlaşıyorum. Kısmen çevirdiğim yerler varsa placeholder olarak aktarıp daha sonra uygun bir şekilde güncelliyorum
 * * Bunların bazıları oyunda görünmüyordu bu yüzden bunları düzeltmeye çabaladım ve artık bu dokular daha doğru görünüyor ancak tamamen göstermeyi başaramadım
 * * Dokularını çevirdiğim halde oyunda hatalı görünen bazı dokuları düzelttim
 * * Oyundaki dokuların tamamını çevirme hedefim var
-* Oyunu bu çeviriyle bitirdim, buna Son İstekler dahildi
+* Oyunu bu çeviriyle bitirdim, buna Son İstekler dahildi. Buna göre iyileştirmeler yaptım/yapıyorum
 * * Playtest yaparken Alpin Semalarındaki bölge başlıkları hatalı görünüyormuş. Bunu gördükten sonra düzelttim
 * * Metin Çevirilerini iyileştirdim ve metinlerin görselliğini düşünerek hizalandırdım. Özellikle Son ve Subcon Ormanı bölümleri bundan muzdaripti
+* Çeviri modunu sık güncellediğimden dolayı oyun güncelleme alana kadar güncellemek istemiyorum
+* * Oyunu bu çeviriyle oynayanlar olduğu için güncelleme yapacaksam bunu gece saatlerinde yapmaya özen gösteriyorum
