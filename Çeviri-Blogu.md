@@ -15,3 +15,16 @@
 * * Metin Çevirilerini iyileştirdim ve metinlerin görselliğini düşünerek hizalandırdım. Özellikle Son ve Subcon Ormanı bölümleri bundan muzdaripti
 * Çeviri modunu sık güncellediğimden dolayı oyun güncelleme alana kadar güncellemek istemiyorum
 * * Oyunu bu çeviriyle oynayanlar olduğu için güncelleme yapacaksam bunu gece saatlerinde yapmaya özen gösteriyorum
+
+* Bazı metinler oyunun içinde iyi görünmüyordu ve yükleme ekranlarında taşıyordu, bunları çevirirken bölümlerinde özelliklerini göz önünde bulundurdum
+* * Mafya Kasabasını; Şehri olarak, Kraliçe Vanessa'nın Malikanesini; Köşkü olarak kullandım...
+
+* Dilimize daha uyumlu ve doğal olması için Türkçeleştirdim
+* * Dead Bird Studio gibi sözcükleri Dead Bird Stüdyosu veya Mafia'yı Mafya olarak kullandım... Bu kullanımı Doku çevirilerinde de görebilirsiniz
+* Sözcüklerin anlam kaybı yaşamamasına özen gösterdim. Örneğin, Hat Kid'i Şapkalı Çocuk olarak çevirdim ancak Timmy'nin adı olduğu gibi kaldı
+* * Hat Kid -> Şapkalı Çocuk
+* * Mafia Town -> Mafya Kasabası -> Mafya Şehri
+* * Dead Bird Studio -> Dead Bird Stüdyosu -> ~~Ölü Kuş~~ Stüdyosu
+* * Alpine Skyline -> Alpin Gökhattı/Ufukları/Silüeti -> Alpin Semaları
+* * haliBUT -> çAMukA
+* * gibi...
