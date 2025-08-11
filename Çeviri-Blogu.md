@@ -1,6 +1,6 @@
 ### Çeviri Durumu
 * Oyundaki metinlerin hepsi Türkçeye çevrildi
-* * Oyunda metin dosyalarında olmayıp çevrilemeyen metinler var. Diğer diller de aynı sorunu yaşamış
+* * Oyunda metin dosyalarında olmayıp çevrilemeyen metinler var. Diğer dillerde de aynı sorun bulunuyor
 * * Modların çeviri dosyaları müthiş dağınıklık olusturduğu için modları ayırdım. Birden fazla farklı metin dosyası kullanan modlar için yaptım. Ana oyu, Âtıl çeviriler ile modların metinlerini aynı anda düzenlemek çok zorlaştırıyordu ve her cook ettiğimde bana fazladan zaman kaybettiriyordu (Mod Fontlar, Mod Dokular)
 * 100'den fazla atölye modunu Türkçeleştirdim
 * * Bazı modların çevirisine devam ediyorum ancak öncelikli değil. Çevirisini bitirdiğim modları çevirdiğim modlar kısmından bulabilirsiniz. Şu an 2 mod çevirisine devam edebilirim
@@ -38,3 +38,5 @@
 * Şu ana kadar hata bildiren bir kullanıcı olmadı ama bazı hatalara rastlayıp bunları düzelttim. Daha önceden bildirilen sorunlar artık yaşanmıyor. Unutmadan, oyundayken mod yüklenmemeli, kare harflerle karşılaşan kişiler oyununu yeniden başlatmalı. Eski oyun ve çeviri sürümlerini kullanmayın. Çeviri Steam, GOG gibi platformların güncel oyun sürümleriyle çalışır, sorun yaşarsanız lütfen belirtin
 
 * Oyunu çeviriyle tamamen bitirdim ve rastladığım hataları düzelttim/düzeltiyorum. Hata bulursanız gelecek güncellemeyle bu hataları düzeltebilirim
+
+* Doku çevirilerini artık bölüme göre kontrol ediyorum
