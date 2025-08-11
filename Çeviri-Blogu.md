@@ -28,3 +28,13 @@
 * * Alpine Skyline -> Alpin Gökhattı/Ufukları/Silüeti -> Alpin Semaları
 * * haliBUT -> çAMukA
 * * gibi...
+
+* Oyunda bulunan fontları Türkçeleştirdim ve bazı harflerini yeniden düzenledim bu sayede en iyi okunabilirliği elde etmeye çalıştım. Örneğin varsayılan fonttaki Ü Ö İ gibi harflerin noktaları taşıyordu ve iyi görünmüyordu, özellikle kalıntılarda ve yükleme ekranlarında bu tarz istenmeyen durumlar vardı. Bu font ile bu sorunların önüne geçmiş oldum. Almancada bu tür harfler kalıntılarda yoktu
+
+* Oyunun çeviri dosyaları ile modların kullandığı dosyaları ayırarak kargaşanın önüne geçmeye çalıştım. Aynı zamanda mod fontları ve mod dokuları ayrı pakette sundum
+
+* Mod ve Ana oyunun çevirilerini eskiden olduğu gibi birleştirebilirim ancak böyle durmasını daha iyi buluyorum. Kullanıcıların geri bildirimine göre değişiklik yapabilirim
+
+* Şu ana kadar hata bildiren bir kullanıcı olmadı ama bazı hatalara rastlayıp bunları düzelttim. Daha önceden bildirilen sorunlar artık yaşanmıyor. Unutmadan, oyundayken mod yüklenmemeli, kare harflerle karşılaşan kişiler oyununu yeniden başlatmalı. Eski oyun ve çeviri sürümlerini kullanmayın. Çeviri Steam, GOG gibi platformların güncel oyun sürümleriyle çalışır, sorun yaşarsanız lütfen belirtin
+
+* Oyunu çeviriyle tamamen bitirdim ve rastladığım hataları düzelttim/düzeltiyorum. Hata bulursanız gelecek güncellemeyle bu hataları düzeltebilirim
