@@ -19,7 +19,7 @@ Oyun kapalıyken kur
 ## ZIP Sürümü
 GOG ve diğer platformlarda kullanacaksan izle
 1. [Dosyayı indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip) - ([Drive Alternatifi](https://drive.google.com/file/d/1O0TPNvRAi7uvLB2SzDILIwZZ85RP3N7S/view))
-2. ZIP'teki klasörleri (**TurkceCeviri**, **TurkceCeviriEkstra**) **`HatinTime\HatinTimeGame\Mods`** dizinine çıkart
+2. ZIP'teki klasörü oyunun kurulu olduğu dizine çıkart (HatinTime'ın olduğu dizine) ((**`HatinTime\HatinTimeGame\Mods`**))
 3. Türkçe metinlere tıkla ([Rehber](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
 
 ***
