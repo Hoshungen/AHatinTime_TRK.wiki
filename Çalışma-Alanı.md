@@ -214,6 +214,8 @@ Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Eğ
 ## Arşiv, Gereksiz, Yine de Bulunsun
 **UYARI:** Çeviri modu oyun deneyimini arttırmak için var, baltalamak için değil. Uğraşınız sonuç vermeyebilir Burada kastedilen-anlatılan şeyleri ne yaptığınızı biliyorsanız uygulayın. Yoksa denemeyin!
 
+* Başlatma Ayarı: -language=TRK
+
 * **%100** - Oyun ayarlarından Türkçe dilini seçtiysen bu işlemi yapma. Aynı işlemin alternatif yöntemidir
 * * Oyun dilini oyun ayarlarından değiştirmek istemiyorsan Steam'da *Başlatma Ayarları* kısmına **`-language=TRK`** yazabilirsin
 * * * Classes dosyası ve Localization klasöründe hangi format kullanılıyorsa
