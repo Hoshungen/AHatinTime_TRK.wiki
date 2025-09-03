@@ -208,6 +208,7 @@ Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Eğ
 * Tutorial
 ![VCurse_Tuto](https://github.com/user-attachments/assets/5cf75a09-24f5-4161-8167-756610c56cfe)
 
+* Credits/Kapanış kısmında
 
 ***
 
