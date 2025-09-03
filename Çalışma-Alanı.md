@@ -173,6 +173,7 @@ _Kullanıcıların okumasına gerek yok, kendim için yazdım_
 Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Eğer bu sorunlar giderilirse çevirisi yapılabilecektir. NOT: Oyunu veya modderları yermek/kötüleme amaçlı değil, aksine hataları göstererek (gelecek güncellemelerde) bu hataların düzeltilmesine yardımcı olmaktır
 
 * * Baykuş Trenindeki Cinayet bölümünde boş bırakılan adlar, Maiden name, Utandığın Uzuv gibi - murder bölümünde AUNTIE gibi sözcükler
+* * Kuzey Kutbuna Yolculuk bölümünde KARGA Ajanlarının konuşmalarında (DESTINATION)
 
 * Camera Badge yazısı
 ![Camera Badge](https://github.com/user-attachments/assets/ec98ff27-3587-4f30-a89a-932f3a81191b)
@@ -218,7 +219,8 @@ Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Eğ
 * Başlatma Ayarı: -language=TRK
 
 * **%100** - Oyun ayarlarından Türkçe dilini seçtiysen bu işlemi yapma. Aynı işlemin alternatif yöntemidir
+* * Bu yöntemi ilk kez oynayacak kullanıcılar için öneriyorum çünkü oyunu yüklediğinizde oyundan Türkçe yapmanız gerekiyor. Bu ayarla oyunu başlattıktan sonra bu başlangıç ayarını kaldırabilirsiniz
 * * Oyun dilini oyun ayarlarından değiştirmek istemiyorsan Steam'da *Başlatma Ayarları* kısmına **`-language=TRK`** yazabilirsin
-* * * Classes dosyası ve Localization klasöründe hangi format kullanılıyorsa
 * * Mod Kökenli Sorunlar
-* * * Mod List HUD Tweaks (2925941286), TV'deki Vanessa'nın Laneti açıklamasını İngilizce gösteriyor
+* * * Mod List HUD Tweaks (2925941286): TV'deki Vanessa'nın Laneti açıklamasını İngilizce gösteriyor
+* * * * Bir mod 'Son' bölümünde MuGirl ile kapışmadan önceki Fake Ending'te metinlerin İngilizce görünmesine neden olmuştu
