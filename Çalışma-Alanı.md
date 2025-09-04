@@ -1,5 +1,14 @@
 _Kullanıcıların okumasına gerek yok_
 
+## Hedef ve Planlarım
+- Güncelleme gelene kadar çeviri modunu güncellememek
+- Yeni dokular ekleyebilirim
+- Yarım bıraktığım dokuları tamamlayabilirim
+- Ekran görüntülerini güncelleyebilirim
+- %30 ilerlemeye kadar çevirimi yeniden test edebilirim, Alpin Semalarındaki Bölge Başlıklarını, Oyunun Metin çevirilerini ve Dokularını da yeniden kontrol etmek istiyorum
+- Atölye sayfasındaki ve GitHub'taki açıklamaları sadeleştirebilirim
+
+
 ## Detaylı Bilgiler
 * Modları Türkçeleştirmek için Türkçe Çeviri Ekstra modu kurulmalıdır
 * Modların çeviri desteği metin dosyasında bulunan metinlerle sınırlıdır ve bu nedenle bazı modlar tam çevrilemiyor
