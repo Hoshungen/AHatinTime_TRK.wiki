@@ -1,4 +1,11 @@
-_Kullanıcıların okumasına gerek yok, kendim için yazdım_
+_Kullanıcıların okumasına gerek yok_
+
+## Detaylı Bilgiler
+* Modları Türkçeleştirmek için Türkçe Çeviri Ekstra modu kurulmalıdır
+* Modların çeviri desteği metin dosyasında bulunan metinlerle sınırlıdır ve bu nedenle bazı modlar tam çevrilemiyor
+* GitHub'ta çevrilemeyen metinleri görebilirsiniz
+* Bazı modlar çevrilmiş metinlerin İngilizce gözükmesine neden olabilir
+* Etkinlik modlarında Türkçe görünmeyen yerlere rastlayabilirsiniz
 
 * ---
 * Format: Mod Başlığı - Mod ID
