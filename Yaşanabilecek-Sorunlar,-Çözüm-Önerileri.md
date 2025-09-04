@@ -4,7 +4,8 @@ _Çeviriyi kullanırken sorun(lar) yaşayanlara yol göstermek amaçlı yazılm�
 
 ## Sadece Soru İşaretli Harfler, Font değişti
 * **Olasılık 1**: Oyun çalışırken yüklemiş olabilirsin, oyununu yeniden başlat. Oyun çalışırken yüklenirse Metinler resimdeki gibi görünüyor
-* **Olasılık 2**: Oyunun eski (2017-2019) sürümünü kullanıyorsun ve oyun çeviriyi tanımıyor, çeviri oyunun güncel sürümleriyle sorunsuz çalışır
+* **Olasılık 2**: Oyun çalışırken çeviri modu güncellenmiş olabilir. Oyununuzu yeniden başlatın
+* **Olasılık 3**: Oyunun eski (2017-2019) sürümünü kullanıyorsun ve oyun çeviriyi tanımıyor, çeviri oyunun güncel sürümleriyle sorunsuz çalışır
 ![CookedPC](https://github.com/user-attachments/assets/e38b8864-caf6-4a5a-9271-b26992e33c95)
 
 ### Rastgele Semboller ve Kare Soru İşaretli Harfler
