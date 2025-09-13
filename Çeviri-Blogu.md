@@ -1,10 +1,21 @@
+### Blog
+* Oyun eskiden Türkçe format sorunu yaşatıyordu ancak bu durum artık tamamen düzeldi
+* Oyunu çeviri moduyla tamamen bitirdim, metinler olması gerektiği gibi görünüyor. Bazı Türkçe dokular İngilizce görünebilir. Materyallerini eklesem dahi sorun yaşatmaya devam ediyor, bu sorun beni aşıyor (AlwaysLoaded ile çözülebileceğini düşünüyorum)
+* Çökme hatalarıyla ve Soru-Kare işaretli harflerle karşılaşmadım. Ancak yeni eklediğim birkaç dokuda (2025) kamerayla çekim yaparken çökme sorunu yaşandığını keşfettim ve bu sorunu tamamen çözdüm
+* Yükleme Ekranlarındaki ve Toplanabilir Eşyalardaki küçük-büyük harf sorununa geçici çözüm ürettim. Bu sorunu çözümlemeyi denedim ancak işe yaramadı
+* Son İsteklerdeki bitirme ekranında çıkan yazıyı düzelttim ancak oyun içinde test edemedim
+* Eşya edinildiğinde görünen eksik metinleri tamamen düzelttim
+* Yeni doku çevirileri eklemeyi planlıyorum, 200 hatta 250'den fazla dokuyu çevirmiştim. 80 tane doku kaldı
+* Co-op modu oyun kolu gerektirdiğinden test edemedim
+* Mod çevirisiyle ilgili şu an planım bulunmuyor, istek olursa ilgilenebilirim. 110~ mod çevirisi yapmıştım
+
 ### Çeviri Durumu
-* Oyundaki metinlerin hepsi Türkçeye çevrildi
+* Oyundaki metinler Türkçeye çevrildi
 * * Oyunda metin dosyalarında olmayıp çevrilemeyen metinler var. Diğer dillerde de aynı sorun bulunuyor
 * * Modların çeviri dosyaları müthiş dağınıklık olusturduğu için modları ayırdım. Birden fazla farklı metin dosyası kullanan modlar için yaptım. Ana oyu, Âtıl çeviriler ile modların metinlerini aynı anda düzenlemek çok zorlaştırıyordu ve her cook ettiğimde bana fazladan zaman kaybettiriyordu (Mod Fontlar, Mod Dokular)
 * 100'den fazla atölye modunu Türkçeleştirdim
 * * Bazı modların çevirisine devam ediyorum ancak öncelikli değil. Çevirisini bitirdiğim modları çevirdiğim modlar kısmından bulabilirsiniz. Şu an 2 mod çevirisine devam edebilirim
-* * Bu çevirileri test ederken bazı metinlerin doğru görünmesini engelleyen modlara rastladım ve bunları düzelttim ancak bazı modlar bu sorunu yaşatabilir, dikkat!
+* * Bu çevirileri test ederken bazı metinlerin doğru görünmesini engelleyen modlara rastladım ve bunları düzelttim ancak bazı modlar bu sorunu yaşatabilir, dikkat etmenizde fayda var
 * Doku çevirilerine devam ediyorum, 200'den fazla dokuyu Türkçeye çevirdim
 * * Bir dokuyu aktardığım zaman oyunda test ediyorum. Görünmeyen yerler varsa bunları not alıp daha sonra bunlara yoğunlaşıyorum. Kısmen çevirdiğim yerler varsa placeholder olarak aktarıp daha sonra uygun bir şekilde güncelliyorum
 * * Bunların bazıları oyunda görünmüyordu bu yüzden bunları düzeltmeye çabaladım ve artık bu dokular daha doğru görünüyor ancak tamamen göstermeyi başaramadım
