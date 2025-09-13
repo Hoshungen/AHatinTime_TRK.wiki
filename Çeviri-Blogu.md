@@ -8,6 +8,8 @@
 * Yeni doku çevirileri eklemeyi planlıyorum, 200 hatta 250'den fazla dokuyu çevirmiştim. 80 tane doku kaldı
 * Co-op modu oyun kolu gerektirdiğinden test edemedim
 * Mod çevirisiyle ilgili şu an planım bulunmuyor, istek olursa ilgilenebilirim. 110~ mod çevirisi yapmıştım
+* Alpin Semalarındaki Bölge Başlıkları küçük görünüyordu bu sorunu düzelttim ve noktalı harfleri hizaladım
+* Mafya Şehrini, Mafya Kasabası olarak değiştirdim. Önceki fontta yükleme ekranında taşıyordu, artık taşmadığı için uygun şekilde düzelttim, bazı dokuları da bu şekilde değiştirdim
 
 ### Çeviri Durumu
 * Oyundaki metinler Türkçeye çevrildi
