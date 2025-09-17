@@ -32,7 +32,7 @@ INT Sürümünü Kimler Kullanmalı?
 Nostalji yapmak isteyenler kullanmalı, Modlar desteklenmiyorsa, indirilen çeviriyi ve fontu oyun algılamıyorSA kullanılmalıdır_
 
 ## Not
-* Bu modu başka bir yere yüklemeyin
+* Bu modu başka bir yere yükleyemezsiniz
 * Bu modu kâr etme amacıyla satamazsınız
 * Bazı sitelerin çevirinin eski sürümlerini yanlış bilgilerle, yeniymiş gibi paylaşıma sunduklarından, eksik bilgi vererek, modumuzu kaynak göstermeden, kendilerininmiş gibi paylaştıklarından dolayı **Türkçe Font, Doku Çevirilerinin olduğu Kaynak Dosyaları** kaldırdım. Ancak modu Steam Atölyesinden veya paylaştığım İndirme Bağlantılarından indirip kullanabilirsiniz. Anlayışınız için teşekkür ederim
 
