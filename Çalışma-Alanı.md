@@ -84,8 +84,11 @@ _Kullanıcıların okumasına gerek yok_
 | Icon Reveal event | Simge Belirmesi etkinliği |
 | Roulette Event | Çark Etkinliği |
 |  |  |
-| Pon(s) | Top(lar) |
+| Pon(s) | Top(lar) | (Yeşil Toplar) |
+| Heart Pon(s) | Can Top(ları) |
 | Rift Pon(s) | Yarık Top(ları) |
+| Energy Pon(s) | Enerji Top(ları) |
+|  |  |
 | Relic | Kalıntı |
 | Snatcher Token | Snatcher Jetonu |
 | Snatcher Tokens | Snatcher Jetonları |
