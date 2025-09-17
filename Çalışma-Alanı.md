@@ -34,7 +34,7 @@ _Kullanıcıların okumasına gerek yok_
 | HUB | Salon |
 | Chapter | Bölüm |
 | Act | Perde |
-| Contract | 1: Sözleşme 2: Anlaşma |
+| Contract | Sözleşme |
 | Deathwish | Son İstek |
 | Challenge Road | Meydan Okuma |
 | Free Roam | (Özgür) Gezinti |
@@ -44,7 +44,7 @@ _Kullanıcıların okumasına gerek yok_
 | Assist Mode | Yardım Modu |
 | Leaderboard | Lider Tablosu |
 |  |  |
-| Mafia Town | Mafya Şehri |
+| Mafia Town | Mafya Kasabası |
 | Mafia of Cooks | Aşçı Mafya'lar |
 | Mafia HQ | Mafya Üssü |
 |  |  |
@@ -54,7 +54,7 @@ _Kullanıcıların okumasına gerek yok_
 | Conductor | Kondüktör |
 | Peck neck | Gaga kafa |
 | The Express Owl | Tren Baykuşu |
-| CAW (Crow Agent Watch) | KARGA (Karga Araştırma Gözlemleme Ajansı) |
+| CAW (Crow Agent Watch) | KARGA (Karga Araştırma ((Raporlama)) Gözlemleme Ajansı) |
 | fellow Express Owl | (Dost) Tren Baykuşu dostum |
 | Express Band | Tren Bandosu | scienceowls, contracts_deathwish |
 | Movie Prop | Film Dekoru |
@@ -64,20 +64,20 @@ _Kullanıcıların okumasına gerek yok_
 | Toilet of Doom | Felaket Tuvaleti | contracts, HatinTimeGame |
 |  |  |
 | Alpine-s | Alpin-ler |
-| Alpine Pompous Crow(s) | Cafcaflı Alpin Karga(ları) |
+| Alpine Pompous Crow(s) | Cafcaflı Alpin Kargası(/ları) |
 | Twilight Bell | Alacakaranlık Çanı |
 | Twilight Path | Alacakaranlık Yolu |
-| Negative Dweller Bell(s) | Negatif Boyut Çan(ları) |
+| Negative Dweller Bell(s) | Negatif Boyut Çanı(/ları) |
 | Lava Cake | Lav Keki |
 |  |  |
 |  |  |
 |  |  |
-| Nyakuza Metro  | Nyakuza Metrosu  |
+| Nyakuza Metro  | Nyakuza Metrosu |
 |  |  |
 | Yellow Overpass Station | Sarı Üstgeçit İstasyonu |
 | Green Clean Station | Temiz Yeşil İstasyonu |
 | Bluefin Tunnel | Mavi Yüzgeç Tüneli |
-| Pink Paw Manhole | Pembe Pati Rögarı|
+| Pink Paw Manhole | Pembe Pati Rögarı |
 |  |  |
 |  |  |
 | Vanessa's Curse | Vanessa'nın Laneti |
@@ -93,6 +93,14 @@ _Kullanıcıların okumasına gerek yok_
 | Yarn Ball | Yumak Topu |
 | Sprint Yarn | Koşu Yumağı |
 | Time Stopping Yarn | Zaman Durduran Yumak |
+|  |  |
+| Kid's Hat | Çocuğun Şapkası |
+| Sprint Hat | Koşu Şapkası |
+| Brewing Hat | Karışım Şapkası |
+| Ice Hat | Buz Şapkası |
+| Dweller's Mask | Orman Sakini Maskesi |
+| Time Stop Hat | Zaman Durduran Şapka //Zaman Durdurma Şapkası |
+|  |  |
 | Badge | Rozet |
 | Badge Flair | Rozet Yeteneği |
 | Prize | Ödül |
