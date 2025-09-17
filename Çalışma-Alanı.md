@@ -237,6 +237,6 @@ Bu metinler Localization dosyasında bulunmadığı için çevrilememiştir. Eğ
 * **%100** - Oyun ayarlarından Türkçe dilini seçtiysen bu işlemi yapma. Aynı işlemin alternatif yöntemidir
 * * Bu yöntemi ilk kez oynayacak kullanıcılar için öneriyorum çünkü oyunu yüklediğinizde oyundan Türkçe yapmanız gerekiyor. Bu ayarla oyunu başlattıktan sonra bu başlangıç ayarını kaldırabilirsiniz
 * * Oyun dilini oyun ayarlarından değiştirmek istemiyorsan Steam'da *Başlatma Ayarları* kısmına **`-language=TRK`** yazabilirsin
-* * Mod Kökenli Sorunlar
+* Mod Kökenli Sorunlar
 * * * Mod List HUD Tweaks (2925941286): TV'deki Vanessa'nın Laneti açıklamasını İngilizce gösteriyor
-* * * * Bir mod 'Son' bölümünde MuGirl ile kapışmadan önceki Fake Ending'te metinlerin İngilizce görünmesine neden olmuştu
+* * Bir mod 'Son' bölümünde MuGirl ile kapışmadan önceki Fake Ending'te metinlerin İngilizce görünmesine neden olmuştu
