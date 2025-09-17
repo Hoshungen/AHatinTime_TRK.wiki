@@ -135,7 +135,7 @@ _Kullanıcıların okumasına gerek yok_
 ***
 
 ## Modumu Türkçeye Nasıl Çeviririm
-Önce bir mod yapmadıysan bir mod oluştur. Bu işlemleri modunu bitirdikten sonra yaparsın. Modu test ederken INT (İngilizce-INTernational) formatıyla test etmen gerekecek çünkü herkes bu dili kullanıyor
+Önce bir mod yapmadıysan bir mod oluştur. Bu işlemleri modunu bitirdikten sonra yaparsın. Modu test ederken INT (İngilizce-**INT**ernational) formatıyla test etmen gerekecek çünkü oyunda bu dil kullanılıyor
 
 ### INT Dosyan Var
 * Kendi Yaptığın Mod Klasörünün ana klasörüne gel (modinfo.ini burada bulunur)
