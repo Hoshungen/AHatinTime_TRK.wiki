@@ -3,21 +3,23 @@ _İndirme Bağlantıları ve Nasıl Kurulur_
 # Hangi Dağıtımı Kullanmalıyım?
 [Bu Bağlantıya Tıklayın](https://forms.gle/pAgNJwbYVFR8n2r88)
 
-## İndirme Bağlantıları
-* [Steam Atölyesi](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
-* [Steam Atölyesi Ekstra](https://steamcommunity.com/sharedfiles/filedetails/?id=3530404153)
-* GOG ve Diğer Platformlar için
-* * [GitHub'tan indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
+## İndirmeler
+
+### Steam
+* [Steam Atölyesi](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900) (Ekstra Modu ile kullanın)
+
+### GOG ve Diğer Platformlar
+* * [GitHub](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
 * * [Drive Alternatifi](https://drive.google.com/file/d/1O0TPNvRAi7uvLB2SzDILIwZZ85RP3N7S/view)
 
 # Nasıl Kurulur
 ## Steam
-Oyun kapalıyken kur
+Yükleme sırasında oyununuzu kapatın
 1. [Atölyeden modlara **Abone Ol**](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
 2. Türkçe metinlere tıkla ([Rehber](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
 
 ## ZIP Sürümü
-GOG ve diğer platformlarda kullanacaksan izle
+GOG ve diğer platformlarda kullanacaksanız takip edin
 1. [Dosyayı indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip) - ([Drive Alternatifi](https://drive.google.com/file/d/1O0TPNvRAi7uvLB2SzDILIwZZ85RP3N7S/view))
 2. ZIP'teki klasörü oyunun kurulu olduğu dizine çıkart (HatinTime'ın olduğu dizine) ((**`HatinTime\HatinTimeGame\Mods`**))
 3. Türkçe metinlere tıkla ([Rehber](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
@@ -37,10 +39,9 @@ Seçmeniz gereken butonlar Türkçedir ([Resimli Rehber](https://github.com/Hosh
 ## Kontrol Listesi
 _Çeviride hatalar yaşıyorsanız_
 * Steam
-* * Oyun açıkken çeviriyi yüklemeyin. Kare harflere rastlarsınız
+* * Oyun açıkken çeviriyi yüklemeyin. Kare harf sorunu yaşarsınız
 * * * Oyun çalışırken kurduysan oyununu yeniden başlat
-* * Steam'den abone olduysan ZIP dosyasını indirme/kurma
-* * * Aynı anda 2 mod kurduysan Mods'tan klasörleri kaldır
+* * Steam'den abone olduysan ZIP dosyasını kullanma
 * ZIP
 * * Oyunun ve çevirinin güncel sürümünü kullan
 * * ZIP dağıtımını daha önce indirdiysen, çevirinin güncel olup olmadığını kontrol et. GitHub Ana Sayfasında veya [Releases](https://github.com/Hoshungen/AHatinTime_TRK/releases) kısmında güncel sürüm numarasını bulabilirsin
@@ -52,7 +53,7 @@ _Çeviride hatalar yaşıyorsanız_
 * İndirdiğin sürümü oyun içinden menü seçeneklerindeki Modlar kısmından **Türkçe Çeviri Modu**na tıklarsan görebilirsin
 * * Veya **TurkceCeviri**'deki **modinfo.ini** dosyasında **`version="`** kısmını aratıp görebilirsin
 * Güncel sürümü kullandığınızdan emin olmak için Releases'ten indirdiğiniz **modinfo** dosyasıyla karşılaştırabilirsiniz
-* NOT: Çeviri eski oyun sürümlerini (2020-17) desteklemez
+* NOT: Çeviri eski oyun sürümlerine tam destek vermez (2020-17)
 
 ### ÖZELLİKLE ZIP FORMATINDA İNDİRENLER İÇİN
 * **Çeviriyi oyunun eski ((2017-2020)) sürümlerinde kullanacaksanız** bu **ÇEVİRİYİ KULLANMAYIN**
