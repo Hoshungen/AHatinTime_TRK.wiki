@@ -19,7 +19,8 @@ Seçmeniz gereken butonlar Türkçedir ([Resimli Rehber](https://github.com/Hosh
 - **BANA TIKLA** yazanlara tıkla
 - **Dil Ayarını Buradan Değiştiriyorsunuz** yazısına tıkla
 - En altta **Türkçe** seçeneğini bul ve tıkla
-- Çeviriyi kullanmaya başlayabilirsiniz
+- Çeviriyi kullanmaya başlayabilirsiniz.
+- - Bu işlemi bir kereye mahsus yapmanız yeterlidir, mod güncelleme alsa dahi bu işlemi tekrarlamanıza gerek kalmaz
 
 ## Kontrol Listesi
 _Çeviride hatalar yaşıyorsanız_
@@ -80,7 +81,7 @@ _Çeviride hatalar yaşıyorsanız_
 ---
 
 # İndirmeler
-
+_Otomatik güncellenir_
 ### [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
 
 ## ZIP Sürümü 
