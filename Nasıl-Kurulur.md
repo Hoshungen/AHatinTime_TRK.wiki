@@ -30,7 +30,7 @@ _Çeviride hatalar yaşıyorsanız_
 * ZIP
 * * Oyunun ve çevirinin güncel sürümünü kullan
 * * ZIP dağıtımını daha önce indirdiysen, çevirinin güncel olup olmadığını kontrol et. GitHub Ana Sayfasında veya [Releases](https://github.com/Hoshungen/AHatinTime_TRK/releases) kısmında güncel sürüm numarasını bulabilirsin
-* * * İndirme linkleri en son sürümü indirir. Karmaşıklığın önüne geçmek için salt indirme bağlantılarını Steam ve ZIP başlıklarıyla iliştirdim. Gerekirse yeniden aynı şekilde paylaşırım
+* * * İndirme linkleri en son sürümü indirir
 * Oyun İçi
 * * Ayarlardan Türkçe seçeneğini bul ve seç. Seçtiysen başka işlem yapmana gerek yok
 
@@ -73,8 +73,14 @@ _Çeviride hatalar yaşıyorsanız_
 
 # İndirmeler
 
-## [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
+### [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
 
+## ZIP Sürümü 
+_GOG ve Diğer Platformlar için_
+### [Dosyayı indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
+### [Alternatif Bağlantı](https://drive.google.com/file/d/1O0TPNvRAi7uvLB2SzDILIwZZ85RP3N7S/view)
+
+---
 ---
 ---
 
