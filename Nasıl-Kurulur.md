@@ -71,7 +71,14 @@ _Çeviride hatalar yaşıyorsanız_
 ### GOG
 - C:\GOG Games\A Hat in Time\HatinTimeGame\Mods
 
-## tl; dr
+# İndirmeler
+
+## [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
+
+---
+---
+
+# tl; dr
 steam
 1. [modlara abone ol](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
 2. oyundan Türkçeyi seç
