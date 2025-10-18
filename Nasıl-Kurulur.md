@@ -81,7 +81,6 @@ _Çeviride hatalar yaşıyorsanız_
 ---
 
 # İndirmeler
-_Aşağıdaki bağlantılar her zaman güncel dosyaları indirecektir_
 
 ### Güncel Sürümler
 * [Steam Atölyesi](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
