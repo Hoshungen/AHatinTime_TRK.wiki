@@ -81,13 +81,16 @@ _Çeviride hatalar yaşıyorsanız_
 ---
 
 # İndirmeler
-_Otomatik güncellenir_
-### [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
+_Aşağıdaki bağlantılar her zaman güncel dosyaları indirecektir_
 
-## ZIP Sürümü 
-_GOG ve Diğer Platformlar için_
-### [Dosyayı indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
-### [Alternatif Bağlantı](https://drive.google.com/file/d/1O0TPNvRAi7uvLB2SzDILIwZZ85RP3N7S/view)
+### Güncel Sürümler
+* [Steam Atölyesi](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
+* [Güncel ZIP Sürümü](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
+* * [Alternatif İndirme](https://drive.google.com/file/d/1O0TPNvRAi7uvLB2SzDILIwZZ85RP3N7S/view)
+
+### Eski Sürümler
+* [INT Formatı](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/TurkceCeviri_INTFormati.zip) (Güncel Değil)
+* [INT Formatı 2017](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/TurkceCeviri_INTFormati2017.zip) (Güncel Değil)
 
 ---
 ---
