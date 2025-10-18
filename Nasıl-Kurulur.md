@@ -88,9 +88,9 @@ _Aşağıdaki bağlantılar her zaman güncel dosyaları indirecektir_
 * [Güncel ZIP Sürümü](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
 * * [Alternatif İndirme](https://drive.google.com/file/d/1O0TPNvRAi7uvLB2SzDILIwZZ85RP3N7S/view)
 
-### Eski Sürümler
-* [INT Formatı](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/TurkceCeviri_INTFormati.zip) (Güncel Değil)
-* [INT Formatı 2017](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/TurkceCeviri_INTFormati2017.zip) (Güncel Değil)
+### Eski Sürümler (25.6.20)
+* [INT Formatı](https://github.com/Hoshungen/AHatinTime_TRK/releases/25.6.20/download/TurkceCeviri_INTFormati.zip)
+* [INT Formatı 2017](https://github.com/Hoshungen/AHatinTime_TRK/releases/25.6.20/download/TurkceCeviri_INTFormati2017.zip)
 
 ---
 ---
