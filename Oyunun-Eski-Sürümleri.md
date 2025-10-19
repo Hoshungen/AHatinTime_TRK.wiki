@@ -1,13 +1,14 @@
 BU SAYFAYI DÜZENLEYECEĞİM
 
-* Steam ve GOG platformu güncel sürümleri kullanır, farklı platformlardan indirdiğiniz de büyük olasılıkla günceldir ve güncel bir sürüm kullanıyorsanız bu konuyu okumayı bırakın çünkü bu yazı oyunun eski sürümlerini kullanlara yöneliktir. Haliyle mod ile ilgili sorunlar yaşadığını düşünüyorum
-* Oyunun eski sürümleri için çıkarttığım 2 çeviri dağıtımı var: **INT** ve **INT 2017**.
-* NOT: Eski Sürümlerin hepsini teker teker test edemeyeceğim için İngilizce görünen yerler olabilir
+* Steam ve GOG platformu güncel sürümleri kullanır, farklı platformlardan indirdiğiniz de büyük olasılıkla günceldir ve güncel bir sürüm kullanıyorsanız bu konuyu okumayı bırakın çünkü bu yazı oyunun eski sürümlerini kullanlara yöneliktir.
+* En iyi deneyim için (mümkünse) güncel oyunu edinin ve güncel çeviri modunu kullanın.
+* Oyunun eski sürümünü kullananlara hitap etmek amacıyla **INT** ve **INT 2017** dağıtımlarını oluşturdum
+* **NOT:** Eski Sürümlerin hepsini teker teker test edemeyeceğim için İngilizce görünen yerler olabilir. Bunları hata olarak bildirmeyin. Metinler güncel olmayabilir.
 
 ## Hangi Sürümü Kullanmalıyım?
-1. İlk önce oyununuzun hangi çeviriyi desteklediğini bulun. Öncelikle ZIP dosyasından Doku çevirilerinin olduğu güncel dağıtımı indirin ve oyununuz kapalıyken Mods klasörüne taşıyın.
-2. Türkçe açıklamalar sizi yönlendirecektir, onları takip edin. Dil (English) seçmeden önce Türkçe Harf Testi aşağıda görünecek eğer tüm harfleri görebiliyorsanız çeviriyi kullanmaya başlayabilirsiniz. Başka bir işlem yapmanıza gerek yoktur, sorun yaşamıyorsanız bu paragraftan sonrasını da okumanıza gerek yok
-3. Harfleri göremiyorsanız oyununuzu yeniden başlatın, Wiki'deki Yaşanabilecek Sorunlar başlığına göz atın. Çözümleri denemenize rağmen sorununuz çözülmediğinden eminseniz INT dağıtımını kullanın (Burada oyununuzun eski olduğunu varsayıyorum)
+1. Önce oyununuzun hangi çeviriyi desteklediğini bulacağız bu yüzden Doku çevirilerinin olduğu güncel ZIP dağıtımını indirin ve oyununuz kapalıyken Mods klasörüne taşıyın.
+2. Türkçe açıklamalar sizi yönlendirecektir, onları takip edin. Dil (English) seçmeden önce Türkçe Harf Testi aşağıda görünecektir. Eğer tüm harfleri görebiliyorsanız çeviriyi kullanmaya başlayabilirsiniz, başka işlem yapmanıza gerek yoktur, sorunla karşılaşmadıysanız bu paragraftan sonrasını okumanıza gerek yoktur
+3. Harfleri göremiyorsanız oyununuzu yeniden başlatın, Wiki'deki Yaşanabilecek Sorunlar başlığına göz atın. Çözümleri denemenize rağmen sorununuzun çözülmediğinden eminseniz INT dağıtımını kullanın (Burada oyunun eski sürümünü kullanıdğınızı varsayıyorum)
 4. ı harflerini kare görüyorsanız 2017 sürümünü indirin
 
 ### INT Sürümü Hakkında
