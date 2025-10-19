@@ -81,6 +81,7 @@ _Çeviride hatalar yaşıyorsanız_
 ---
 
 # İndirmeler
+_Nasıl kuracağımı biliyorum diyorsanız indirmeler aşağıdadır_
 
 ### Güncel Sürümler
 * [Steam Atölyesi](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
