@@ -1,13 +1,20 @@
+# Hangi Sürümü Yüklemeliyim?
+1. Oyuna Steam'dan sahipseniz Steam Atölyesinden modlara abone olun (2 tane)
+2. Oyuna GOG ve diğer platformlarda sahipseniz ZIP sürümünü indirin
+
+* Oyunun ve Çeviri modunun güncel olduğundan emin olun
+* * Eski sürümleri kullanmanızı önermiyorum ancak oyununuz eskiyse **INT** veya **2017** sürümünü indirebilirsiniz. [Rehbere Yönlen](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Oyunun-Eski-S%C3%BCr%C3%BCmleri)
+
 ## Steam
 1. Yükleme sırasında oyununuzu kapatın
-2. [Steam Atölyesinden **Abone Olun**](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
-3. Türkçe metinlere tıkla ([Rehber](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
+2. [Steam Atölyesinden modlara **Abone Olun**](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
+3. Oyundaki Türkçe metinlere tıkla ([Nasıl Yaparım?](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
 
 ## ZIP Sürümü
 Oyuna GOG ve diğer platformlarda sahipseniz
-1. [Dosyayı indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip) - ([Alternatif Bağlantı](https://drive.google.com/file/d/1O0TPNvRAi7uvLB2SzDILIwZZ85RP3N7S/view))
+1. [Dosyayı indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
 2. ZIP'teki klasörü oyunun kurulu olduğu dizine çıkart (HatinTime'ın olduğu dizine) ((**`HatinTime\HatinTimeGame\Mods`**))
-3. Türkçe metinlere tıkla ([Rehber](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
+3. Oyundaki Türkçe metinlere tıkla ([Nasıl Yaparım?](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
 
 ***
 ***
