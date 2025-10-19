@@ -3,7 +3,7 @@
 2. Oyuna GOG ve diğer platformlarda sahipseniz ZIP sürümünü indirin
 
 * Oyunun ve Çeviri modunun güncel olduğundan emin olun
-* * Eski sürümleri kullanmanızı önermiyorum ancak oyununuz eskiyse **INT** veya **2017** sürümünü indirebilirsiniz. [Rehbere Yönlen](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Oyunun-Eski-S%C3%BCr%C3%BCmleri)
+* * Eski sürümleri kullanmanızı önermiyorum ancak oyununuz eskiyse buna Özel Sürümü indirebilirsiniz. [Rehbere Yönlen](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Oyunun-Eski-S%C3%BCr%C3%BCmleri)
 
 ## Steam
 1. Yükleme sırasında oyununuzu kapatın
