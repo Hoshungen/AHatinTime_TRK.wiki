@@ -62,6 +62,11 @@ Türkçe Fontun desteklenmediği, Mod desteği olmayan sürümler için çıkart
 * oyunun **eski** sürümü için
 
 
+## Eski Sürümler
+_25.6.20 sürümü, Türkçe karakterler kısmen desteklenir_
+* [INT Formatı](https://github.com/Hoshungen/AHatinTime_TRK/releases/download/25.6.20/TurkceCeviri_INTFormati.zip)
+* [INT Formatı 2017](https://github.com/Hoshungen/AHatinTime_TRK/releases/download/25.6.20/TurkceCeviri_INTFormati2017.zip)
+
 ## tl;dr
 int
 1. [indir bunu](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/TurkceCeviri_INTFormati.zip)
