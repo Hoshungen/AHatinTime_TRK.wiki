@@ -1,8 +1,8 @@
 BU SAYFAYI DÜZENLEYECEĞİM
 
-* Oyunun eski sürümleri için çıkartılan 2 çeviri dağıtımı var: INT ve INT 2017.
-* Güncel bir sürüm kullanıyorsanız INT dağıtımını yüklememelisiniz. Sadece oyunun eski sürümlerinde kullanılmalıdır. Steam ve GOG güncel sürümleri kullanır, farklı platformlardan indirdiğiniz de büyük olasılıkla güncel sürümdür.
-* NOT: Eski Sürümlerin hepsini tek tek test edemeyeceğim için İngilizce görünen yerler olabilir
+* Steam ve GOG platformu güncel sürümleri kullanır, farklı platformlardan indirdiğiniz de büyük olasılıkla günceldir ve güncel bir sürüm kullanıyorsanız bu konuyu okumayı bırakın çünkü bu yazı oyunun eski sürümlerini kullanlara yöneliktir. Haliyle mod ile ilgili sorunlar yaşadığını düşünüyorum
+* Oyunun eski sürümleri için çıkarttığım 2 çeviri dağıtımı var: **INT** ve **INT 2017**.
+* NOT: Eski Sürümlerin hepsini teker teker test edemeyeceğim için İngilizce görünen yerler olabilir
 
 ## Hangi Sürümü Kullanmalıyım?
 1. İlk önce oyununuzun hangi çeviriyi desteklediğini bulun. Öncelikle ZIP dosyasından Doku çevirilerinin olduğu güncel dağıtımı indirin ve oyununuz kapalıyken Mods klasörüne taşıyın.
