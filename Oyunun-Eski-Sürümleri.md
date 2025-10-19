@@ -11,11 +11,11 @@ BU SAYFAYI DÜZENLEYECEĞİM
 4. ı harflerini kare görüyorsanız 2017 sürümünü indirin
 
 ### INT Sürümü Hakkında
-* Bu dağıtım oyunun eski sürümlerine hitap eder. (Oyununuz **EĞER** eski sürüm**SE** bunu kullanın! Oyunun güncel sürümleri için Doku destekli çeviriyi indirin)
+* Bu dağıtım oyunun eski sürümlerine hitap eder. (Oyununuz **EĞER** eski sürüm **İSE** KULLANIN! Oyunun güncel sürümleri için Doku ve Font destekli çeviriyi indirin)
 * * Özellikle Mod desteği olmayan ve Türkçe Harfleri desteklemeyen oyun sürümleri için çıkartılmıştır
 * Sadece Metinleri Türkçeye çevirir
 * * Metinlerin tamamı çevrilmiştir (Tüm DLC'ler ve Zaman Sınırlı Etkinlikler)
-* Türkçe harfleri kısmen destekler ([Bakınız](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Oyunun-Eski-Sürümleri#hangi-harfler-destekleniyor))
+* Türkçe harfleri kısmen destekler ([Karşılaştırmalı Tablo](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Oyunun-Eski-Sürümleri#hangi-harfler-destekleniyor))
 * Türkçe Font, Doku, Mod çevirilerini desteklemez
 
 ## Özellik Tablosu
