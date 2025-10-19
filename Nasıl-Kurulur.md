@@ -3,7 +3,7 @@
 2. Oyuna GOG ve diğer platformlarda sahipseniz ZIP sürümünü indirin
 
 * Oyunun ve Çeviri modunun güncel olduğundan emin olun
-* * Eski sürümleri kullanmanızı önermiyorum ancak oyununuz eskiyse buna Özel Sürümü indirebilirsiniz. [Rehbere Yönlen](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Oyunun-Eski-S%C3%BCr%C3%BCmleri)
+* * Kullanmanızı önermesem de, [Oyunun Eski Sürümünü kullanıyorsanız tıklayın](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Oyunun-Eski-S%C3%BCr%C3%BCmleri)
 
 ## Steam
 1. Yükleme sırasında oyununuzu kapatın
@@ -88,14 +88,13 @@ _Çeviride hatalar yaşıyorsanız_
 ---
 
 # İndirmeler
-_Nasıl kuracağımı biliyorum diyorsanız indirmeler aşağıdadır_
 
 ### Güncel Sürümler
 * [Steam Atölyesi](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
 * [Güncel ZIP Sürümü](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
 * * [Alternatif İndirme](https://drive.google.com/file/d/1O0TPNvRAi7uvLB2SzDILIwZZ85RP3N7S/view)
 
-### Yardımcı Araçlar
+### Yardımcı
 * [Localization Dosyalarını Düzenlemek için Yardımcı Araç](https://github.com/Hoshungen/AHatinTime_TRK/blob/AnaDizin/Hoshungen's%20AHIT%20Localization%20Files%20Editing%20Helper.xml)
 
 ---
