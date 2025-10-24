@@ -35,7 +35,7 @@ _Kullanıcıların okumasına gerek yok_
 | Chapter | Bölüm |
 | Act | Perde |
 | Contract | Sözleşme |
-| Deathwish | Son İstek |
+| Deathwish | Son Dilek |
 | Challenge Road | Meydan Okuma |
 | Free Roam | (Özgür) Gezinti |
 | Co-op | Kooperatif |
