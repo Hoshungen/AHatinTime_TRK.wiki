@@ -26,12 +26,12 @@ BU SAYFAYI DÜZENLEYECEĞİM
 | O | Kısmen Destekliyor|
 | – | Desteklemiyor |
 
-|              | Normal Dağıtım | INT Formatı | INT 2017 |
-|     :---     | :---: | :---: | :---: |
-| Metinler     | ✓ | ✓ | ✓<sup>*</sup> |
-| Harfler      | ✓ | O | O<sup>**</sup> |
-| Dokular      | ✓ | – | – |
-| Mod Çevirileri | ✓ | – | – |
+|                | Normal Dağıtım | INT Formatı | INT 2017      |
+|     :---       | :---:          | :---:       | :---:         |
+| Metinler       | ✓              | ✓          | ✓<sup>*</sup> |
+| Harfler        | ✓              | O          | O<sup>**</sup> |
+| Dokular        | ✓              | –          | –              |
+| Mod Çevirileri | ✓              | –          | –              |
 
 * <sup>*</sup> Bazı metinler çevrilemiyor
 * <sup>**</sup> ı harfi desteklenmiyor
