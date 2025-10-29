@@ -1,9 +1,11 @@
-# Hangi Sürümü Yüklemeliyim?
-1. Oyuna Steam'dan sahipseniz Steam Atölyesinden modlara abone olun (2 tane)
-2. Oyuna GOG ve diğer platformlarda sahipseniz ZIP sürümünü indirin
+# Hızlı İndirmeler
+* Oyuna Steam'dan sahipseniz [Atölyeden Türkçe Çeviri Modlarını indirin](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
+* Oyuna GOG ve diğer platformlarda sahipseniz [ZIP Dağıtımını indirin](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
+* Oyunun [Eski Sürümünü kullanıyorsanız bu rehbere göz atın](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Oyunun-Eski-S%C3%BCr%C3%BCmleri)
 
-* Oyunun ve Çeviri modunun güncel olduğundan emin olun
-* * Kullanmanızı önermesem de, [Oyunun Eski Sürümünü kullanıyorsanız tıklayın](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Oyunun-Eski-S%C3%BCr%C3%BCmleri)
+---
+
+# Kurulum
 
 ## Steam
 1. Yükleme sırasında oyununuzu kapatın
