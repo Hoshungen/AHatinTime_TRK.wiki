@@ -91,10 +91,8 @@ _Çeviride hatalar yaşıyorsanız_
 
 # İndirmeler
 
-### Güncel Sürümler
-* [Steam Atölyesi](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
-* [Güncel ZIP Sürümü](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
-* * [Alternatif İndirme](https://drive.google.com/file/d/1O0TPNvRAi7uvLB2SzDILIwZZ85RP3N7S/view)
+### [Steam Atölyesi](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
+### [Güncel ZIP Sürümü](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
 
 ### Yardımcı
 * [Localization Dosyalarını Düzenlemek için Yardımcı Araç](https://github.com/Hoshungen/AHatinTime_TRK/blob/AnaDizin/Hoshungen's%20AHIT%20Localization%20Files%20Editing%20Helper.xml)
