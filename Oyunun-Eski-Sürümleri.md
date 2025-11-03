@@ -1,9 +1,11 @@
-BU SAYFAYI DÜZENLEYECEĞİM
+# Giriş
+Steam ve GOG platformu güncel sürümleri kullanır, farklı platformlardan indirdiğiniz oyununuz da büyük olasılıkla günceldir, bu yüzden güncel bir sürüm kullanıyorsanız bu konuyu okumayı bırakın çünkü bu rehber oyunun eski sürümlerini kullanlara yöneliktir.
 
-* Steam ve GOG platformu güncel sürümleri kullanır, farklı platformlardan indirdiğiniz de büyük olasılıkla günceldir ve güncel bir sürüm kullanıyorsanız bu konuyu okumayı bırakın çünkü bu yazı oyunun eski sürümlerini kullanlara yöneliktir.
-* En iyi deneyim için (mümkünse) güncel oyunu edinin ve güncel çeviri modunu kullanın.
-* Oyunun eski sürümünü kullananlara hitap etmek amacıyla **INT** ve **INT 2017** dağıtımlarını oluşturdum
-* **NOT:** Eski Sürümlerin hepsini teker teker test edemeyeceğim için İngilizce görünen yerler olabilir. Bunları hata olarak bildirmeyin. Metinler güncel olmayabilir.
+Modu doğru kurduğunuzdan eminsiniz ancak harfler halen Türkçe görünmüyorsa bu yazı size rehberlik edecektir. Vurgulamadan geçmeyeyim, en iyi deneyim için (mümkünse) güncel oyunu edinin ve güncel çeviri modunu kullanın
+
+**NOTLAR:**
+* Oyunun eski sürümünü kullananlara hitap etmek amacıyla **INT** ve **INT 2017** dağıtımlarını oluşturdum. Güncel sürümlerle bu dağıtımları kullanmayın!
+* Eski Sürümlerin hepsini teker teker test edemeyeceğim için İngilizce görünen yerler olabilir, bunları hata olarak bildirmeyin. Metinler güncel olmayabilir.
 
 ## Hangi Sürümü Kullanmalıyım?
 1. Önce oyununuzun hangi çeviriyi desteklediğini bulacağız bu yüzden Doku çevirilerinin olduğu güncel ZIP dağıtımını indirin ve oyununuz kapalıyken Mods klasörüne taşıyın.
@@ -66,5 +68,7 @@ Türkçe Fontun desteklenmediği, Mod desteği olmayan sürümler için çıkart
 
 ## Eski Sürümler için İndirmeler
 _25.6.20 sürümüdür. Oyunun **ESKİ** sürümleri içindir. Türkçe karakterler kısmen desteklenir, doku çevirileri eklenmemiştir. Ayrıntılı bilgi üstte verilmiştir_
-* [INT Formatı](https://github.com/Hoshungen/AHatinTime_TRK/releases/download/25.6.20/TurkceCeviri_INTFormati.zip)
-* [INT Formatı 2017](https://github.com/Hoshungen/AHatinTime_TRK/releases/download/25.6.20/TurkceCeviri_INTFormati2017.zip) (version 1.0)
+
+Defalarca üstünde durdum ancak yine belirteyim, oyununuz güncelse bu dağıtımları kullanmayın!
+### [INT Formatı](https://github.com/Hoshungen/AHatinTime_TRK/releases/download/25.6.20/TurkceCeviri_INTFormati.zip)
+### [INT Formatı 2017](https://github.com/Hoshungen/AHatinTime_TRK/releases/download/25.6.20/TurkceCeviri_INTFormati2017.zip) (version 1.0)
