@@ -42,11 +42,15 @@ Oyunun Eski Sürümleri için:
 * **Desteklenmeyen:** ```ŞşĞğİ```
 * **Desteklenmeyen (2017 - version 1.0):** ```ı```
 
-# Nasıl Yüklenir?
+# Kurulum
 ## INT Sürümü
 Türkçe Fontun desteklenmediği, Mod desteği olmayan sürümler için çıkartılmıştır. Türkçe Font, Doku ve Mod çevirileri desteklenmez. NOT: Metinler oyun sürümüne bağlı olarak İngilizce görünebilir (Başka bir zaman bu çevirileri ekleyeceğim)
 * 1 - [Dosyayı indir](https://github.com/Hoshungen/AHatinTime_TRK/releases/download/25.6.20/TurkceCeviri_INTFormati.zip)
 * 2 - ZIP'teki **TurkceCeviri_INTFormati** klasörünü **`HatinTime\HatinTimeGame\Mods`** dizinine çıkart
+* Oyun modları desteklemiyorsa bunu kullanmalısınız
+* Modu kurmadan önce oyunun kurulu olduğu dizindeki *Localization* klasörünü yedekleyin
+* ZIP'teki Localization klasörünü **`HatinTime/HatinTimeGame`** dizinine çıkartın, hepsini değiştirin
+
 
 
 ### INT 2017 Dağıtımı (version 1.0)
@@ -58,23 +62,9 @@ Türkçe Fontun desteklenmediği, Mod desteği olmayan sürümler için çıkart
 * 4 - **Localization** klasörünü az önce geldiğin **`HatinTime\HatinTimeGame`** dizine çıkart
 * 5 - dosyaların hepsini değiştir
 
-### int
-* sadece metin çevirileri içeriyor
-* oyunun **eski** sürümü için
 
 
-## Eski Sürümler
-_25.6.20 sürümü, Türkçe karakterler kısmen desteklenir_
+## Eski Sürümler için İndirmeler
+_25.6.20 sürümüdür. Oyunun **ESKİ** sürümleri içindir. Türkçe karakterler kısmen desteklenir, doku çevirileri eklenmemiştir. Ayrıntılı bilgi üstte verilmiştir_
 * [INT Formatı](https://github.com/Hoshungen/AHatinTime_TRK/releases/download/25.6.20/TurkceCeviri_INTFormati.zip)
-* [INT Formatı 2017](https://github.com/Hoshungen/AHatinTime_TRK/releases/download/25.6.20/TurkceCeviri_INTFormati2017.zip)
-
-## tl;dr
-int
-1. [indir bunu](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/TurkceCeviri_INTFormati.zip)
-2. zipi **`HatinTimeGame/Mods`** dizinine çıkart
-* oyun modları desteklemiyorsa önce oyunun kurulu olduğu dizindeki Localization klasörünü yedekle
-* sonra zipteki Localization klasörünü **`HatinTime/HatinTimeGame`** dizinine çıkart, hepsini değiştir
-
-int 2017
-* sadece metin çevirileri içeriyor
-* oyunun **2017 (version 1.0)** sürümü için
+* [INT Formatı 2017](https://github.com/Hoshungen/AHatinTime_TRK/releases/download/25.6.20/TurkceCeviri_INTFormati2017.zip) (version 1.0)
