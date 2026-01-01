@@ -68,7 +68,7 @@ _Kullanıcıların okumasına gerek yok_
 | Twilight Bell | Alacakaranlık Çanı |
 | Twilight Path | Alacakaranlık Yolu |
 | Negative Dweller Bell(s) | Negatif Boyut Çanı(/ları) |
-| Lava Cake | Lav Keki |
+| Lava Cake | Lav Pastası |
 |  |  |
 |  |  |
 |  |  |
@@ -111,7 +111,7 @@ _Kullanıcıların okumasına gerek yok_
 | Time Rift | Zaman Yarığı |
 | Rift Collapse | Yarık Çöküşü |
 | Controller | Oyun Kolu |
-| Online Party | Çevrimiçi Parti |
+| Online Party | Çevrim İçi Parti |
 | Sticker | Çıkartma |
 | Lv. | Svy. |
 | Some Girl | Kızın Biri |
@@ -126,7 +126,8 @@ _Kullanıcıların okumasına gerek yok_
 |  |  |  |
 | Metro Kedileri | Kid | Çocuk |
 | Metro İmparatoriçesi | Child | Çocuk |
-| Mafya NPC'leri | Child | (Şapkalı) Çocuk |
+| Mafya NPC'leri | Child, Kid with the Hat | Çocuk |
+| Mafia Boss / Mafya Patronu | Kid with the Hat | Şapkalı Çocuk |
 |  |  |  |
 | Kondüktör | Lassie | Kızım |
 | DJ Grooves | Darling | Tatlım |
@@ -134,6 +135,9 @@ _Kullanıcıların okumasına gerek yok_
 | Rozet Satıcısı | Young one | Genç |
 | Gemi Kaptanı | Pup | Delikanlı |
 | Gemideki Foklar | Miss | Hanfendi |
+
+### Notlar
+* Hat Kid, Mafia Boss ve Conductor'u özel ad olarak görüp olduğu gibi bırakmış çeviriler var. Buna uydularsa şapka, karakterlerin hitap şekillerini ve hatta diğer terimleri de değiştirmeden kullanmaları beklenirdi. Ancak bu ad ve sözcükler Türkçeye uyarlanabiliyor, ayrıca çevrildiğinde de anlamını kaybetmiyor.
 
 ***
 
