@@ -1,5 +1,5 @@
 ### Blog
-* Steam Atölye ekran gürüntülerini imgur'a taşıdım. Isteyen inceleyebilir
+* Steam Atölye ekran gürüntülerini imgur'a taşıdım. Ekran görüntülerini görmek isteyenler bu siteden inceleyebilir
 * Oyun eskiden Türkçe format sorunu yaşatıyordu ancak bu durum artık tamamen düzeldi
 * Oyunu çeviri moduyla tamamen bitirdim, metinler olması gerektiği gibi görünüyor. Bazı Türkçe dokular İngilizce görünebilir. Materyallerini eklesem dahi sorun yaşatmaya devam ediyor, bu sorun beni aşıyor (AlwaysLoaded ile çözülebileceğini düşünüyorum)
 * Çökme hatalarıyla ve Soru-Kare işaretli harflerle karşılaşmadım. Ancak yeni eklediğim birkaç dokuda (2025) kamerayla çekim yaparken çökme sorunu yaşandığını keşfettim ve bu sorunu tamamen çözdüm
@@ -54,3 +54,7 @@
 * Oyunu çeviriyle tamamen bitirdim ve rastladığım hataları düzelttim/düzeltiyorum. Hata bulursanız gelecek güncellemeyle bu hataları düzeltebilirim
 
 * Doku çevirilerini artık bölüme göre kontrol ediyorum
+
+* Metin Çevirileri, Fontlar ve Dokular tamamen el emeğiyle yapılmıştır. GenAI kullanılmamıştır.
+
+* Fontları başka kaynaklardan edindim, fontları kendim yapmadım ancak Türkçe karakterleri desteklemeyen fontlara Türkçe harfler ekledim ve düzenlemeler yaptım
