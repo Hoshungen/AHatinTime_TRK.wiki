@@ -1,4 +1,5 @@
 ### Blog
+* Link yönlendirme yaptım, bu sayede insanlar sayfadaki bağlantıların tamamını indirmek yerine tek bir linkten indirebilecekler
 * Steam Atölye ekran gürüntülerini imgur'a taşıdım. Ekran görüntülerini görmek isteyenler bu siteden inceleyebilir
 * Oyun eskiden Türkçe format sorunu yaşatıyordu ancak bu durum artık tamamen düzeldi
 * Oyunu çeviri moduyla tamamen bitirdim, metinler olması gerektiği gibi görünüyor. Bazı Türkçe dokular İngilizce görünebilir. Materyallerini eklesem dahi sorun yaşatmaya devam ediyor, bu sorun beni aşıyor (AlwaysLoaded ile çözülebileceğini düşünüyorum)
