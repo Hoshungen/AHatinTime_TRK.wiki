@@ -1,6 +1,6 @@
 # İndirmeler
 * Oyuna Steam'dan sahipseniz [Atölyeden Türkçe Çeviri Modlarını indirin](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
-* Oyuna GOG ve diğer platformlarda sahipseniz [ZIP Dağıtımını indirin](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
+* Oyuna GOG ve diğer platformlarda sahipseniz [ZIP Dağıtımını indirin](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nas%C4%B1l-Kurulur#g%C3%BCncel-zip-s%C3%BCr%C3%BCm%C3%BC)
 * Oyunun [Eski Sürümünü kullanıyorsanız bu rehbere göz atın](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Oyunun-Eski-S%C3%BCr%C3%BCmleri)
 
 ---
