@@ -47,7 +47,7 @@ Oyunun Eski Sürümleri için:
 # Kurulum
 ## INT Sürümü
 Türkçe Fontun desteklenmediği, Mod desteği olmayan sürümler için çıkartılmıştır. Türkçe Font, Doku ve Mod çevirileri desteklenmez. NOT: Metinler oyun sürümüne bağlı olarak İngilizce görünebilir (Başka bir zaman bu çevirileri ekleyeceğim)
-* 1 - [Dosyayı indir](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Oyunun-Eski-S%C3%BCr%C3%BCmleri#int-format%C4%B1)
+* 1 - [Dosyayı indir (INT Formatı)](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Oyunun-Eski-S%C3%BCr%C3%BCmleri#int-format%C4%B1)
 * 2 - ZIP'teki **TurkceCeviri_INTFormati** klasörünü **`HatinTime\HatinTimeGame\Mods`** dizinine çıkart
 * Oyun modları desteklemiyorsa bunu kullanmalısınız
 * Modu kurmadan önce oyunun kurulu olduğu dizindeki *Localization* klasörünü yedekleyin
