@@ -65,7 +65,7 @@ Steam ve GOG platformunda çeviri kusursuz çalışmaktadır
 
 ## Bilinen Sorunlar
 ### Türkçe dokular İngilizce görünebilir
-* Hata Sıklığı: Yüksek
+* Hata Sıklığı: Çok Yüksek
 * Oyundayken Ana Menüye dönerseniz veya aynı bölümü tekrar seçerseniz Türkçe dokular İngilizce görünebilir
 * Bazen Türkçe Dokular İngilizce görünebilir
 * **Örnek Hatalar:** Ana Ekranda: PRESS ANY BUTTON, Girişte: Powered by Unreal Engine, Dead Bird'de Filming in Progress gibi...
