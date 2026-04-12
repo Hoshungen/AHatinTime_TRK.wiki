@@ -14,7 +14,7 @@
 
 ## ZIP Sürümü
 Oyuna GOG ve başka platformlarda sahipseniz
-1. [Dosyayı indirin](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
+1. [Dosyayı indirin](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nas%C4%B1l-Kurulur#g%C3%BCncel-zip-s%C3%BCr%C3%BCm%C3%BC)
 2. ZIP'teki klasörü, oyunun kurulu olduğu dizine çıkartın (**HatinTime** klasörünün olduğu dizin)
 3. Oyundaki Türkçe metinlere tıklayın ([Nasıl Yaparım?](https://github.com/Hoshungen/AHatinTime_TRK/wiki/Nasıl-Kurulur#oyun-içi-yapılacak))
 
