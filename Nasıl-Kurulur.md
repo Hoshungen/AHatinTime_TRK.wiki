@@ -80,7 +80,7 @@ _Çeviride hatalar yaşıyorsanız_
 
 ## Yükleme Dizinleri
 ### Steam
-- Steam Atölyesinden abone olun
+- Steam Atölyesinden modlara abone olun, kendisi kurulacaktır
 
 ### GOG
 - C:\GOG Games\A Hat in Time\HatinTimeGame\Mods
@@ -104,14 +104,9 @@ _Çeviride hatalar yaşıyorsanız_
 # tl; dr
 steam
 1. [modlara abone ol](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
-2. oyundan Türkçeyi seç
+2. oyun ayarlarından Türkçeyi seç
 
-diğer
+zip dağıtımı
 1. [indir bunu](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
 2. zip içindekileri **`HatinTimeGame/Mods`** dizinine çıkart
 3. oyundan Türkçeyi seç
-
-### Çeviri için Yapılacaklar
-- Anlatımı sadeleştireceğim, gereksiz ayrıntıları kaldıracağım (tl; dr kadar sade olsun)
-- Tek indirme linki vereceğim
-- Hatalar ve Çözümleri metinlerini yeni başlığa aktaracağım
