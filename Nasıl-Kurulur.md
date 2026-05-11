@@ -30,6 +30,7 @@ Tıklamanız gereken butonlar Türkçedir ([Resimli Rehber](https://github.com/H
 - Tıkladığınız yerin en altında **Türkçe** seçeneğini bulun ve buna tıklayın
 - Çeviriyi kullanmaya başlayabilirsiniz.
 - - Bu işlemi bir kereye mahsus yapmanız yeterlidir, mod güncelleme alsa dahi bu işlemi tekrarlamanıza gerek kalmayacaktır
+- **Alternatif Yol:** Oyununuzu açmadan önce Steam Başlangıç ayarına **`-language=TRK`** komutunu ekleyerek oyun içi işlemi yapmaya gerek kalmazsınız
 
 ## Kontrol Listesi
 _Çeviride hatalar yaşıyorsanız_
@@ -105,8 +106,9 @@ _Çeviride hatalar yaşıyorsanız_
 steam
 1. [modlara abone ol](https://steamcommunity.com/sharedfiles/filedetails/?id=2066537900)
 2. oyun ayarlarından Türkçeyi seç
+* **alternatif:** steam başlangıç ayarına `-language=TRK` ekle
 
 zip dağıtımı
 1. [indir bunu](https://github.com/Hoshungen/AHatinTime_TRK/releases/latest/download/AHatinTimeTurkce.zip)
 2. zip içindekileri **`HatinTimeGame/Mods`** dizinine çıkart
-3. oyundan Türkçeyi seç
+3. oyun ayarlarından Türkçeyi seç
