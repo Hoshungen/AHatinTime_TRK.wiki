@@ -59,3 +59,5 @@
 * Metin Çevirileri, Fontlar ve Dokular tamamen el emeğiyle yapılmıştır. GenAI kullanılmamıştır.
 
 * Fontları başka kaynaklardan edindim, fontları kendim yapmadım ancak Türkçe karakterleri desteklemeyen fontlara Türkçe harfler ekledim ve düzenlemeler yaptım
+
+* Nasıl Kurulur'u daha da sadeleştirdim, sadece indirme linklerini koydum ve ZIP dosyasını nasıl kurulacağını anlattım. İndirme hızını arttırmak amacıyla Github yerine Google Drive bağlantısıyla değiştirdim. Detaylı açıklamaların olduğu metinleri başka bir sayfaya taşıdım. Dilerim ki kullanıcılar artık daha rahat kurulum yaparlar
